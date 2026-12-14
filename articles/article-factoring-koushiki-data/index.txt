@@ -1,18 +1,18 @@
 1:"$Sreact.fragment"
-2:I[39756,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~qeefz8.js"],"default"]
-3:I[37457,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~qeefz8.js"],"default"]
-5:I[97367,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~qeefz8.js"],"OutletBoundary"]
+2:I[339756,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default"]
+3:I[837457,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default"]
+5:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"OutletBoundary"]
 6:"$Sreact.suspense"
-9:I[97367,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~qeefz8.js"],"ViewportBoundary"]
-b:I[97367,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~qeefz8.js"],"MetadataBoundary"]
-d:I[68027,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~qeefz8.js"],"default",1]
+9:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"ViewportBoundary"]
+b:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"MetadataBoundary"]
+d:I[168027,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default",1]
 :HL["/_next/static/chunks/0waqc3a_6ewc~.css","style"]
-0:{"P":null,"c":["","articles","article-factoring-koushiki-data",""],"q":"","i":false,"f":[[["",{"children":["articles",{"children":[["slug","article-factoring-koushiki-data","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0waqc3a_6ewc~.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/01xlw8hd842-c.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/12yuf4~qeefz8.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ja","children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta",null,{"httpEquiv":"Cache-Control","content":"no-cache, no-store, must-revalidate"}],["$","meta",null,{"httpEquiv":"Pragma","content":"no-cache"}],["$","meta",null,{"httpEquiv":"Expires","content":"0"}]]}],["$","body",null,{"className":"antialiased","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com\",\"logo\":\"https://corp-factoring.com/images/logo.png\"}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com\"}"}}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L4",[["$","script","script-0",{"src":"/_next/static/chunks/09li1p762gg_s.js","async":true,"nonce":"$undefined"}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],{},null,false,null]},null,false,"$@8"]},null,false,"$@8"]},null,false,null],["$","$1","h",{"children":[null,["$","$L9",null,{"children":"$La"}],["$","div",null,{"hidden":true,"children":["$","$Lb",null,{"children":["$","$6",null,{"name":"Next.Metadata","children":"$Lc"}]}]}],null]}],false]],"m":"$undefined","G":["$d",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0waqc3a_6ewc~.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"aoDHi22GF-vc1w-0aFLy1"}
+0:{"P":null,"c":["","articles","article-factoring-koushiki-data",""],"q":"","i":false,"f":[[["",{"children":["articles",{"children":[["slug","article-factoring-koushiki-data","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0waqc3a_6ewc~.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0x.73w57rn4ou.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0i.l9589uvx0j.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ja","children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta",null,{"httpEquiv":"Cache-Control","content":"no-cache, no-store, must-revalidate"}],["$","meta",null,{"httpEquiv":"Pragma","content":"no-cache"}],["$","meta",null,{"httpEquiv":"Expires","content":"0"}]]}],["$","body",null,{"className":"antialiased","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com\",\"logo\":\"https://corp-factoring.com/images/logo.png\"}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com\"}"}}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L4",[["$","script","script-0",{"src":"/_next/static/chunks/05ls9732d7xz0.js","async":true,"nonce":"$undefined"}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],{},null,false,null]},null,false,"$@8"]},null,false,"$@8"]},null,false,null],["$","$1","h",{"children":[null,["$","$L9",null,{"children":"$La"}],["$","div",null,{"hidden":true,"children":["$","$Lb",null,{"children":["$","$6",null,{"name":"Next.Metadata","children":"$Lc"}]}]}],null]}],false]],"m":"$undefined","G":["$d",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0waqc3a_6ewc~.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"T-7JPe3uf8YigUKx_E_0T"}
 e:[]
 8:"$We"
-f:I[70119,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~qeefz8.js","/_next/static/chunks/09li1p762gg_s.js"],"Header"]
-10:I[22016,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~qeefz8.js","/_next/static/chunks/09li1p762gg_s.js"],""]
-11:Tbedb,<p>当サイトでは、掲載しているファクタリング会社59社の公式サイトの表示を、主に2026年10月14日から11月10日にかけて確認した記録をもとに、9つの項目について社数で集計しました（一部の会社の入金・対象・契約方法の記録は、それより前の確認日です。各表に記載しています）。アンケートや利用者の体験談ではなく、各社が公式サイトに自ら表示している手数料・入金スピード・対象・必要書類などの記載を、同じ基準で区分して数えたものです。なお、KKTは公式サイトのリニューアルで3社間の対応（3社間も選べる）と債権譲渡登記（原則不要）の記載が加わったため、この2項目と個人事業主の表は、2026年12月4日に確認した公式の記載で数えています（KKTの最新の記載は<a href="/companies/kkt/">KKTのページ</a>）。</p>
+f:I[70119,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/05ls9732d7xz0.js"],"Header"]
+10:I[522016,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/05ls9732d7xz0.js"],""]
+11:Tc030,<p>当サイトでは、掲載しているファクタリング会社59社の公式サイトの表示を、主に2026年10月14日から11月10日にかけて確認した記録をもとに、9つの項目について社数で集計しました（一部の会社の入金・対象・契約方法の記録は、それより前の確認日です。各表に記載しています）。アンケートや利用者の体験談ではなく、各社が公式サイトに自ら表示している手数料・入金スピード・対象・必要書類などの記載を、同じ基準で区分して数えたものです。なお、KKTは公式サイトのリニューアルで3社間の対応（3社間も選べる）と債権譲渡登記（原則不要）の記載が加わったため、この2項目と個人事業主の表は、2026年12月4日に確認した公式の記載で数えています（KKTの最新の記載は<a href="/companies/kkt/">KKTのページ</a>）。</p>
 <blockquote>
 <p><strong>集計結果の要点（母数はいずれも当サイト掲載の59社）</strong></p>
 <ul>
@@ -21,7 +21,7 @@ f:I[70119,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~
 <li>3社間ファクタリングに対応すると記載している会社は37社、2社間に対応すると記載している会社は50社でした</li>
 <li>最短入金の表示は、「60分以内」が13社、「60分超〜6時間」が11社、時間の表示のない「最短即日」が16社で、公式内のページによって最短の表示が異なる会社が12社ありました</li>
 <li>対象に個人事業主またはフリーランスを含むと記載している会社は39社、法人のみと記載している会社は10社でした</li>
-<li>土日祝の審査・入金について「可」と記載している会社は3社、受付・相談のみなど条件付きの会社は14社でした</li>
+<li>土日祝の審査・入金について「可」と記載している会社は4社、受付・相談のみなど条件付きの会社は14社でした</li>
 <li>公式に挙げている必要書類の数は「3点」が20社で最も多く、一覧の記載がない会社が8社ありました</li>
 <li>債権譲渡登記をしない、または留保できると記載している会社は26社、債権譲渡登記の扱いについて記載のない会社は28社でした</li>
 </ul>
@@ -328,8 +328,8 @@ f:I[70119,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~
 </ul>
 <p>「含む」の39社の中にも、条件を付けている会社があります。たとえばJTCは個人事業主について取引先の承諾が必要、RFD株式会社は売掛先が法人の場合、OLTAはフリーランスについて開業届の提出が条件と記載しています。個人事業主の方向けの一覧は<a href="/articles/article-factoring-kojin-jigyonushi/">個人事業主が使えるファクタリング会社</a>でご案内しています。</p>
 <h2>6. 土日祝の審査・入金</h2>
-<p><strong>母数：59社／数え方：公式サイトの土日祝の審査・入金についての記載を当サイトが区分した値（「可」「条件付き」「不可」「公式に記載なし」）。条件付きのうち公式内で表記が異なる会社は別に数える／確認日：2026年10月31日〜11月10日（リコーリース・アクセルファクターの区分は11月7日に見直し）</strong></p>
-<p><img src="/images/articles/charts/donichi.svg" alt="土日祝の審査・入金の横棒グラフ（母数59社）。可3社、条件付き（受付・相談のみ、土曜のみなど）9社、条件付き（公式内で表記が異なる）5社、不可26社、公式に記載なし16社" width="460" height="432"></p>
+<p><strong>母数：59社／数え方：公式サイトの土日祝の審査・入金についての記載を当サイトが区分した値（「可」「条件付き」「不可」「公式に記載なし」）。条件付きのうち公式内で表記が異なる会社は別に数える／確認日：2026年10月31日〜11月10日（リコーリース・アクセルファクターの区分は11月7日、CoolPayの区分は12月14日に見直し）</strong></p>
+<p><img src="/images/articles/charts/donichi.svg" alt="土日祝の審査・入金の横棒グラフ（母数59社）。可4社、条件付き（受付・相談のみ、土曜のみなど）9社、条件付き（公式内で表記が異なる）5社、不可26社、公式に記載なし15社" width="460" height="432"></p>
 <p>図：下の表の社数を棒の長さで示したもの（当サイト掲載59社）</p>
 <table>
 <thead>
@@ -341,7 +341,7 @@ f:I[70119,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~
 <tbody>
 <tr>
 <td>可（土日祝も審査・入金を行うと記載）</td>
-<td>3社</td>
+<td>4社</td>
 </tr>
 <tr>
 <td>条件付き（受付・相談のみ、土曜のみなど）</td>
@@ -357,7 +357,7 @@ f:I[70119,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~
 </tr>
 <tr>
 <td>公式に記載なし</td>
-<td>16社</td>
+<td>15社</td>
 </tr>
 <tr>
 <td>合計</td>
@@ -366,13 +366,13 @@ f:I[70119,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~
 </tbody>
 </table>
 <ul>
-<li>可：ペイトナー・ラボル・みんなのファクタリング</li>
+<li>可：ペイトナー・ラボル・みんなのファクタリング・CoolPay（年末年始は除くと記載）</li>
 <li>条件付き：ベストファクター・PMG・マネーフォワード 早期入金・メンターキャピタル・えんナビ・JTC・セーフトラスト・ファクタリングZERO（土曜は営業）・事業資金エージェント（土曜は受付）</li>
 <li>条件付き（公式内で表記が異なる）：いーばんく・うりかけ堂・買速・GoodPlus・JBL（会社案内などは土日祝の契約・振込に対応、ヘッダーの受付時間は平日9:00〜19:00）</li>
 <li>不可：ビートレーディング・PayToday・日本中小企業金融サポート機構・トップ・マネジメント・インボイスファクター・株式会社No.1・エーストラスト・ファクタリングのTRY・MSFJ・レバンタ・トラストゲートウェイ・バイオン・OLTA・GMO BtoB早払い・ネクストワン・KKT・西日本ファクター・建設Pay・ビジペイ・Chatwork 先払い・三菱ＵＦＪファクター・メドレー早期資金サポート・ソクデル・JPS・FPSメディカル（アクリーティブ）・プログレス</li>
-<li>公式に記載なし：QuQuMo・アクセルファクター・FREENANCE・¥Today・ファクタープラン・RFD株式会社・アウル経済・インボイスPay・カイポケ早期入金・CoolPay・エスコム・ウィット・けんせつくん・ファクターズ・リコーリース・スリーエス</li>
+<li>公式に記載なし：QuQuMo・アクセルファクター・FREENANCE・¥Today・ファクタープラン・RFD株式会社・アウル経済・インボイスPay・カイポケ早期入金・エスコム・ウィット・けんせつくん・ファクターズ・リコーリース・スリーエス</li>
 </ul>
-<p>「不可」は、公式の営業時間・定休日などの記載から、当サイトが土日祝の審査・入金を行わないと区分した会社です。電話の受付時間を平日と示しているだけで、営業日・定休日や土日祝の扱いの記載がない会社は「公式に記載なし」に数えています。この26社の中には、Webやメールの申込みは24時間受け付けていて、審査・入金を翌営業日に行う会社が含まれます。また「可」の3社でも、ラボルは公式のよくある質問で平日の営業時間より対応が遅くなる場合があると説明しています。週末に資金が必要な場合の考え方は<a href="/articles/article-factoring-donichi/">土日祝に対応するファクタリング会社</a>でご案内しています。</p>
+<p>「不可」は、公式の営業時間・定休日などの記載から、当サイトが土日祝の審査・入金を行わないと区分した会社です。電話の受付時間を平日と示しているだけで、営業日・定休日や土日祝の扱いの記載がない会社は「公式に記載なし」に数えています。この26社の中には、Webやメールの申込みは24時間受け付けていて、審査・入金を翌営業日に行う会社が含まれます。また「可」の4社でも、ラボルは公式のよくある質問で平日の営業時間より対応が遅くなる場合があると説明しています。CoolPayは公式のよくあるご質問で「土日・祝日も審査と入金を行っています（年末年始は除きます）」とし、追加の審査が発生した場合などは入金できない場合もあるとしています（2026年12月14日確認）。週末に資金が必要な場合の考え方は<a href="/articles/article-factoring-donichi/">土日祝に対応するファクタリング会社</a>でご案内しています。</p>
 <h2>7. 公式に挙げている必要書類の数</h2>
 <p><strong>母数：59社／数え方：公式サイトの必要書類の一覧に挙がっている書類の点数（当サイトが一覧から数えた値。審査時と契約時を分けて書いている会社は審査時の点数）／確認日：2026年10月31日〜11月10日</strong></p>
 <p><img src="/images/articles/charts/hitsuyou-shorui.svg" alt="公式に挙げている必要書類の数の横棒グラフ（母数59社）。2点13社、3点20社、4点9社、5点以上9社、公式に一覧の記載なし8社" width="460" height="432"></p>
@@ -506,7 +506,7 @@ f:I[70119,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~
 <ul>
 <li>公式に下限の率だけを示し、上限を表示していない会社が多くあります（下限のみ17社、率を公表していない・個別査定11社）。上限を表示している会社でも、審査により上限を超える場合があるという注記や「程度」という表現が付いていることがあります</li>
 <li>最短入金は40社が当日中の表示ですが、その多くは書類がそろっている場合などの条件付きで、公式のよくある質問で平均や通常の日数を別に説明している会社もあります</li>
-<li>土日祝に審査・入金まで行うと記載している会社は3社で、受付や相談だけを土日祝に行う会社と分けて確かめる必要があります</li>
+<li>土日祝に審査・入金まで行うと記載している会社は4社で、受付や相談だけを土日祝に行う会社と分けて確かめる必要があります</li>
 <li>同じ会社の公式サイトの中で、ページによって手数料・入金・対象・土日祝・オンライン契約の表示が異なる例が、項目ごとに3〜12社ありました。申込みの前には、利用する条件について会社に直接ご確認ください。</li>
 </ul>
 <h3>本記事の数字を引用する場合</h3>
@@ -574,6 +574,6 @@ A: 主に2026年10月14日から11月10日にかけて、当サイトが各社�
 43:["$","$L10",null,{"href":"/content-policy/","className":"text-blue-100/80 hover:text-white transition","children":"記事の制作ポリシー"}]
 44:["$","div",null,{"className":"border-t border-white/15 pt-6 text-center","children":["$","p",null,{"className":"text-blue-100/80 text-sm","children":"© 2026 ファクタリング比較ナビ. All rights reserved."}]}]
 a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-45:I[27201,["/_next/static/chunks/01xlw8hd842-c.js","/_next/static/chunks/12yuf4~qeefz8.js"],"IconMark"]
+45:I[27201,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"IconMark"]
 7:null
 c:[["$","title","0",{"children":"ファクタリング会社59社の公式表示を集計しました（2026年11月版）｜手数料・入金・対象・必要書類｜ファクタリング比較ナビ"}],["$","meta","1",{"name":"description","content":"当サイト掲載のファクタリング会社59社について、公式サイトの表示（主に2026年10月14日〜11月10日に確認）をもとに、2社間手数料の下限・上限の公開・3社間の対応・最短入金・個人事業主の可否・土日祝・必要書類の数・オンライン完結・債権譲渡登記の9項目を社数で集計しました。母数と数え方を表ごとに記載しています。"}],["$","meta","2",{"name":"keywords","content":"ファクタリング,法人,おすすめ,比較,手数料,審査,即日"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://corp-factoring.com/articles/article-factoring-koushiki-data/"}],["$","meta","5",{"property":"og:title","content":"ファクタリング会社59社の公式表示を集計しました（2026年11月版）｜手数料・入金・対象・必要書類｜ファクタリング比較ナビ"}],["$","meta","6",{"property":"og:description","content":"当サイト掲載のファクタリング会社59社について、公式サイトの表示（主に2026年10月14日〜11月10日に確認）をもとに、2社間手数料の下限・上限の公開・3社間の対応・最短入金・個人事業主の可否・土日祝・必要書類の数・オンライン完結・債権譲渡登記の9項目を社数で集計しました。母数と数え方を表ごとに記載しています。"}],["$","meta","7",{"property":"og:url","content":"https://corp-factoring.com/articles/article-factoring-koushiki-data/"}],["$","meta","8",{"property":"og:image","content":"https://corp-factoring.com/og-default.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"ファクタリング比較ナビ"}],["$","meta","12",{"property":"og:type","content":"article"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"ファクタリング会社おすすめ比較15選【法人向け】手数料・即日入金・審査で選ぶ"}],["$","meta","15",{"name":"twitter:description","content":"ファクタリング会社の手数料・審査・入金スピードを、公式サイトの情報をもとに比較しています。"}],["$","meta","16",{"name":"twitter:image","content":"https://corp-factoring.com/og-default.png"}],["$","link","17",{"rel":"icon","href":"/icon.png?icon.17d9g_7ysl2ux.png","sizes":"512x512","type":"image/png"}],["$","$L45","18",{}]]
