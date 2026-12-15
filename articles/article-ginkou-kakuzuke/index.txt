@@ -1,0 +1,218 @@
+1:"$Sreact.fragment"
+2:I[339756,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default"]
+3:I[837457,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default"]
+5:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+9:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"ViewportBoundary"]
+b:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"MetadataBoundary"]
+d:I[168027,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default",1]
+:HL["/_next/static/chunks/0pjpdi0s9j1mc.css","style"]
+0:{"P":null,"c":["","articles","article-ginkou-kakuzuke",""],"q":"","i":false,"f":[[["",{"children":["articles",{"children":[["slug","article-ginkou-kakuzuke","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0pjpdi0s9j1mc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0x.73w57rn4ou.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0i.l9589uvx0j.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ja","children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta",null,{"httpEquiv":"Cache-Control","content":"no-cache, no-store, must-revalidate"}],["$","meta",null,{"httpEquiv":"Pragma","content":"no-cache"}],["$","meta",null,{"httpEquiv":"Expires","content":"0"}]]}],["$","body",null,{"className":"antialiased","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com\",\"logo\":\"https://corp-factoring.com/images/logo.png\"}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com\"}"}}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L4",[["$","script","script-0",{"src":"/_next/static/chunks/16pabsu137r7v.js","async":true,"nonce":"$undefined"}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],{},null,false,null]},null,false,"$@8"]},null,false,"$@8"]},null,false,null],["$","$1","h",{"children":[null,["$","$L9",null,{"children":"$La"}],["$","div",null,{"hidden":true,"children":["$","$Lb",null,{"children":["$","$6",null,{"name":"Next.Metadata","children":"$Lc"}]}]}],null]}],false]],"m":"$undefined","G":["$d",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0pjpdi0s9j1mc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"WQs3YwLcFkf8av1oIXI1U"}
+e:[]
+8:"$We"
+f:I[70119,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],"Header"]
+10:I[522016,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],""]
+11:T327c,<p>融資の場面でいう銀行の格付けとは、<strong>銀行が融資先の会社ごとに、信用リスクの程度に応じて社内で付ける「信用格付」</strong>のことです。銀行はこの格付けにもとづいて、融資先を正常先、要注意先、破綻懸念先、実質破綻先、破綻先に区分しています。</p>
+<p>「銀行の格付け」という言葉は、格付会社が銀行自体の信用力を評価したものを指す場合もあります。この記事では融資先としての自社に付く格付けを中心に説明し、銀行自体の格付けの調べ方は後半でご案内します（2026年12月16日確認）。</p>
+<hr>
+<h2>2種類の「銀行の格付け」の違い</h2>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>銀行が融資先に付ける格付け</th>
+<th>格付会社が銀行に付ける格付け</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>評価する側</td>
+<td>融資をする銀行</td>
+<td>信用格付業者（日本格付研究所、格付投資情報センターなど）</td>
+</tr>
+<tr>
+<td>評価される側</td>
+<td>融資を受ける会社</td>
+<td>銀行や銀行持株会社</td>
+</tr>
+<tr>
+<td>使い道</td>
+<td>融資の判断、自己査定、貸倒引当金の計算</td>
+<td>投資家や預金者などが信用力を知る材料</td>
+</tr>
+<tr>
+<td>確認する方法</td>
+<td>取引銀行の担当者に、評価の内容や課題を尋ねる</td>
+<td>格付会社や銀行のウェブサイトの公表内容を見る</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>債務者区分の定義</h2>
+<p>金融庁は、2019年12月の資料で、自己査定の枠組みを「原則として、信用格付を行い、信用格付に基づき債務者区分を行った上で」債権を分類するものと整理しています。区分の定義は次のとおりです。</p>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>定義（金融庁の資料の要旨）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>正常先</td>
+<td>業況が良好で、財務内容にも特段の問題がない</td>
+</tr>
+<tr>
+<td>要注意先</td>
+<td>金利減免・棚上げなど貸出条件に問題がある、元本返済や利息支払が事実上延滞している、業況が低調または不安定、財務内容に問題があるなど、今後の管理に注意を要する</td>
+</tr>
+<tr>
+<td>要管理先</td>
+<td>要注意先のうち、債権の全部または一部が要管理債権（3か月以上延滞債権または貸出条件緩和債権）である</td>
+</tr>
+<tr>
+<td>破綻懸念先</td>
+<td>経営破綻の状況にはないが経営難の状態にあり、経営改善計画などの進捗が芳しくなく、今後、経営破綻に陥る可能性が大きい</td>
+</tr>
+<tr>
+<td>実質破綻先</td>
+<td>法的・形式的な経営破綻の事実はないが、深刻な経営難で再建の見通しがなく、実質的に破綻に陥っている</td>
+</tr>
+<tr>
+<td>破綻先</td>
+<td>破産、清算、民事再生、会社更生、手形交換所の取引停止処分などにより経営破綻に陥っている</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://www.fsa.go.jp/common/law/yushidp_final.pdf">金融庁「検査マニュアル廃止後の融資に関する検査・監督の考え方と進め方」別紙（PDF）</a>（2026年12月16日確認）</p>
+<p>要管理先は要注意先の内訳に当たります。それぞれの区分に当たる融資が全国の銀行にいくらあるかは、<a href="/articles/article-furyou-saiken/">不良債権とは</a>に掲載しています。</p>
+<h3>「10段階」などの段階数は銀行ごとに異なる</h3>
+<p>債務者区分より細かい格付けの段階数や点数の配分は、各銀行が自ら定めています。金融庁の旧検査マニュアルも、業務の規模や特性に照らして適切な信用格付制度を整備しているか、信用格付が債務者区分と整合的かを確認する内容で、全国共通の点数表を定めたものではありませんでした。</p>
+<p>出典：<a href="https://www.fsa.go.jp/news/22/sonota/20100908-2/12.pdf">金融庁「金融検査マニュアル新旧対照表（格付制度の見直し）」（PDF）</a>（2026年12月16日確認）</p>
+<hr>
+<h2>格付けで見られる項目</h2>
+<p>旧検査マニュアルは、信用格付を「債務者の財務内容」「信用格付業者による格付」「信用調査機関の情報」などにもとづいて付けるものとしていました。中小企業については、金融庁の2019年の資料が、財務状況だけでなく次の点を総合的に勘案して判断すると示しています。</p>
+<ul>
+<li>技術力、販売力、成長性</li>
+<li>代表者などの役員に対する報酬の支払状況</li>
+<li>代表者などの収入状況や資産内容</li>
+<li>保証状況と保証能力</li>
+</ul>
+<p>会社の決算が赤字でも、役員報酬の水準や代表者の資産によって実態が異なるためです。代表者から会社への貸付金などがある場合は、決算書と合わせて金融機関に説明してください。</p>
+<hr>
+<h2>格付けが下がるきっかけになること</h2>
+<p>中小機構のJ-Net21は、返済の延滞が度重なると、うっかりミスであっても、金融機関内部の信用格付制度のルール上、自動的に低い区分に格付けされる可能性があると説明しています。また、格付けが下がると金融機関は貸倒引当金を積む必要があり、金融機関の側も格付けの低下を望んでいないとしています。</p>
+<table>
+<thead>
+<tr>
+<th>起こり得ること</th>
+<th>避けるための対応</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>口座の残高不足による延滞</td>
+<td>返済日の前に残高を確認し、入金日がずれる場合は事前に連絡する</td>
+</tr>
+<tr>
+<td>決算書の提出の遅れ</td>
+<td>申告後すぐに提出し、減益や赤字の理由を書面で説明する</td>
+</tr>
+<tr>
+<td>返済条件の変更</td>
+<td>経営改善計画書と資金繰り表を用意し、延滞する前に相談する</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://j-net21.smrj.go.jp/solution/qa/financeqa/Q0260.html">J-Net21「メインバンクとの関係づくりのポイントについて教えてください。」</a>（2026年12月16日確認）。対応は当サイトが整理したものです。</p>
+<hr>
+<h2>経営改善計画によって区分が上がる条件</h2>
+<p>金融庁の資料は、計画の策定による区分の見直しを次のように示しています。</p>
+<table>
+<thead>
+<tr>
+<th>計画の種別</th>
+<th>見直しの内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>合理的かつ実現可能性の高い経営改善計画（合実計画）</td>
+<td>破綻懸念先 → 要注意先</td>
+</tr>
+<tr>
+<td>実現可能性の高い抜本的な経営再建計画（実抜計画）</td>
+<td>要管理先 → その他の要注意先</td>
+</tr>
+</tbody>
+</table>
+<p>計画書を提出すれば必ず区分が変わるものではなく、監督指針などの要件に沿って各金融機関が判断します。計画づくりの費用の補助は<a href="/articles/article-souki-keiei-kaizen-keikaku/">早期経営改善計画策定支援とは</a>で説明しています。</p>
+<h3>資本とみなされる借入金</h3>
+<p>同じ資料は、十分な資本的性質が認められる借入金について、新規の融資でも既存の借入金を転換した場合でも、負債ではなく資本とみなすことができるとしています。債務超過の会社では、資本性ローンの利用が評価に影響する場合があります。</p>
+<hr>
+<h2>金融検査マニュアルの廃止後の扱い</h2>
+<p>金融検査マニュアルは2019年12月に廃止されました。金融庁は、マニュアルの運用のもとで、債務者の実態よりも形式を重視する債務者区分がなされる傾向が生じたと振り返っています。一方、廃止後も、定着している実務を否定せず、現在の債務者区分を出発点にするとしています。</p>
+<p>出典：<a href="https://www.fsa.go.jp/singi/singi_kinyu/soukai/siryou/2020_0217/41.pdf">金融庁「検査マニュアル廃止後の検査・監督の進め方について」（PDF）</a>、<a href="https://www.fsa.go.jp/common/law/yushidp_final.pdf">「検査マニュアル廃止後の融資に関する検査・監督の考え方と進め方」（PDF）</a>（2026年12月16日確認）</p>
+<p>そのため、廃止後も債務者区分という考え方は残っています。違いは、過去の実績や担保だけでなく、将来のキャッシュフローにもとづく返済可能性に着目する金融機関の取組みを妨げない方針が示された点です。</p>
+<hr>
+<h2>銀行自体の格付けを調べる方法</h2>
+<p>日本で信用格付業を行う会社は、金融庁に登録されています。2026年10月27日現在の登録は8社です。</p>
+<ul>
+<li>株式会社日本格付研究所</li>
+<li>ムーディーズ・ジャパン株式会社、ムーディーズSFジャパン株式会社</li>
+<li>S&#x26;Pグローバル・レーティング・ジャパン株式会社、S&#x26;PグローバルSFジャパン株式会社</li>
+<li>株式会社格付投資情報センター</li>
+<li>フィッチ・レーティングス・ジャパン株式会社</li>
+<li>Kroll Bond Rating Agency Japan株式会社</li>
+</ul>
+<p>出典：<a href="https://www.fsa.go.jp/menkyo/menkyoj/shinyoukakuduke.pdf">金融庁「信用格付業者登録一覧」（PDF）</a>（2026年12月16日確認）</p>
+<p>個別の銀行の格付けは、格付会社のウェブサイトや、銀行の投資家向け情報のページで確認してください。格付会社によって記号と基準が異なるため、違う会社の格付けをそのまま比べることはできません。当サイトでは、個別の銀行の格付けは掲載していません。</p>
+<hr>
+<h2>よくある質問</h2>
+<p><strong>Q: 自社の格付けを銀行に教えてもらえますか？</strong>
+A: 開示を義務付ける規定は、今回確認した資料にはありませんでした。格付けそのものではなく、「融資の判断で課題になっている財務の項目」を担当者に尋ねると、改善する点を確認しやすくなります。</p>
+<p><strong>Q: 赤字になると要注意先になりますか？</strong>
+A: 赤字だけで自動的に決まるものではありません。定義では、業況が低調または不安定、財務内容に問題があるなど、今後の管理に注意を要するかどうかで判断します。中小企業では技術力や代表者の資産なども勘案されます。</p>
+<p><strong>Q: ファクタリングを利用すると格付けは下がりますか？</strong>
+A: 利用したことだけで区分が決まるという基準は、金融庁の資料にはありません。融資への影響は<a href="/articles/article-factoring-ginkou-yuushi-eikyou/">ファクタリングの利用と銀行融資への影響</a>をご覧ください。</p>
+<p><strong>Q: どの銀行でも同じ格付けになりますか？</strong>
+A: 格付けの制度は銀行ごとに定めるため、同じ会社でも異なる場合があります。</p>
+<hr>
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.fsa.go.jp/common/law/yushidp_final.pdf">金融庁「検査マニュアル廃止後の融資に関する検査・監督の考え方と進め方」（2019年12月・PDF）</a></li>
+<li><a href="https://www.fsa.go.jp/singi/singi_kinyu/soukai/siryou/2020_0217/41.pdf">金融庁「検査マニュアル廃止後の検査・監督の進め方について」（2020年2月・PDF）</a></li>
+<li><a href="https://www.fsa.go.jp/news/22/sonota/20100908-2/12.pdf">金融庁「金融検査マニュアル新旧対照表（格付制度の見直し）」（PDF）</a></li>
+<li><a href="https://www.fsa.go.jp/menkyo/menkyoj/shinyoukakuduke.pdf">金融庁「信用格付業者登録一覧」（PDF）</a></li>
+<li><a href="https://j-net21.smrj.go.jp/solution/qa/financeqa/Q0260.html">J-Net21「メインバンクとの関係づくりのポイントについて教えてください。」</a></li>
+</ul>
+<p>2026年12月16日確認。</p>
+<hr>
+<h2>関連記事</h2>
+<ul>
+<li><a href="/articles/article-furyou-saiken/">不良債権とは｜3つの区分と全国銀行の残高</a></li>
+<li><a href="/articles/article-ginkou-yushi-shinsa/">銀行融資の審査で見られる点と必要書類</a></li>
+<li><a href="/articles/article-akaji-keiei/">赤字経営とは</a></li>
+<li><a href="/articles/article-souki-keiei-kaizen-keikaku/">早期経営改善計画策定支援とは</a></li>
+</ul>
+4:["$","div",null,{"className":"min-h-screen bg-gray-50","children":[["$","$Lf",null,{}],["$","header",null,{"className":"page-head","children":["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-4 pb-9 sm:pb-11","children":[["$","nav",null,{"className":"crumbs mb-7","children":[["$","$L10",null,{"href":"/","children":"ホーム"}]," > ",["$","$L10",null,{"href":"/articles","children":"コラム"}],[" > ",["$","$L10",null,{"href":"/topics/kojin","children":"個人事業主・フリーランス"}]]," > ",["$","span",null,{"className":"text-gray-600","children":["銀行の格付けとは｜融資先に付ける信用格付と債務者区分6つの定","..."]}]]}],["$","p",null,{"className":"page-label mb-3","children":"個人事業主・フリーランス"}],["$","h1",null,{"className":"text-[23px] sm:text-[30px] font-bold text-ink leading-[1.5] tracking-[0.01em] mb-5","children":"銀行の格付けとは｜融資先に付ける信用格付と債務者区分6つの定義、見直しの条件"}],["$","div",null,{"className":"flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-gray-500","children":[["$","span",null,{"className":"num","children":["更新日: ","2026年12月16日"]}],["$","span",null,{"className":"bg-white border border-line text-ink/80 text-xs font-medium px-2.5 py-0.5 rounded-sm","children":"銀行 格付け, 信用格付, 債務者区分, 銀行格付け 融資"}]]}]]}]}],["$","main",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 pb-10","children":[["$","article",null,{"children":[null,["$","div",null,{"className":"prose prose-gray max-w-none prose-headings:text-gray-900 prose-headings:font-bold prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:pb-2 prose-h2:border-b prose-h2:border-gray-200 prose-h3:text-lg prose-h3:mt-8 prose-h3:mb-3 prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-4 prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-gray-900 prose-ul:my-4 prose-li:text-gray-700 prose-table:border-collapse prose-th:bg-gray-100 prose-th:p-3 prose-td:p-3 prose-td:border prose-td:border-gray-200 prose-blockquote:border-l-4 prose-blockquote:border-blue-400 prose-blockquote:bg-blue-50 prose-blockquote:p-4 prose-blockquote:rounded-r-lg prose-hr:my-8","dangerouslySetInnerHTML":{"__html":"$11"}}]]}],false,"$L12","$L13",false,false,"$L14","$L15"]}],"$L16","$L17","$L18","$L19"]}]
+:HL["/images/logo-88.webp","image"]
+12:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-5","children":"おすすめファクタリング会社"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L10","labol",{"href":"/companies/labol","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"ラボル"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","10%"," ／ ","最短30分"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L10","paytoday",{"href":"/companies/paytoday","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"PayToday"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","1%〜9.5%"," ／ ","最短30分"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L10","support-kinyu",{"href":"/companies/support-kinyu","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"日本中小企業金融サポート機構"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","1.5%〜（上限は要問い合わせ）"," ／ ","最短3時間"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}]]}]]}]
+13:["$","div",null,{"className":"mt-12 bg-[#1B3A5C] rounded-md p-8 text-white text-center","children":[["$","h2",null,{"className":"text-xl font-bold mb-3","children":"条件に合うファクタリング会社を診断できます"}],["$","p",null,{"className":"text-blue-200 mb-6 text-sm","children":"いくつかの質問に回答すると、条件に合うファクタリング会社を表示します"}],["$","$L10",null,{"href":"/#diagnosis","className":"inline-block bg-cta text-white px-8 py-3 rounded-md font-bold text-sm hover:bg-cta-hover transition","children":"無料診断を始める →"}]]}]
+14:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-4","children":"関連記事"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L10","article-kojin-shikin-chotatsu",{"href":"/articles/article-kojin-shikin-chotatsu","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"個人事業主 資金調達, 個人事業主 融資"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"個人事業主の資金調達と融資｜公庫・制度融資・共済・補助金・売掛金を書類で比べる"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-sogyo-yushi",{"href":"/articles/article-sogyo-yushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"創業融資, 開業資金, 制度融資"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"創業融資と開業資金｜日本公庫・自治体の制度融資の条件と必要額の見積もり方"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-kariire-risoku-keisan",{"href":"/articles/article-kariire-risoku-keisan","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"借入 利息 計算, 借入金 利息 計算方法, 融資 利息 計算"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"借入の利息の計算方法｜日割り計算・元金均等と元利均等の違いと利息制限法の上限を試算で確認"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-proper-yushi",{"href":"/articles/article-proper-yushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"プロパー融資, プロパー融資 とは, プロパー融資 保証協会 違い"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"プロパー融資とは｜保証付き融資との違い・向いている会社と審査で見られる点"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-touza-kashikoshi",{"href":"/articles/article-touza-kashikoshi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"当座貸越, 当座貸越 とは, 当座貸越 金利"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"当座貸越とは｜仕組みと金利の平均・手形貸付や証書貸付との違い・保証制度の要件"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-unten-shikin-yushi",{"href":"/articles/article-unten-shikin-yushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"運転資金 融資, 運転資金 借入, 増加運転資金"}],"$L1a","$L1b"]}]]}]]}]
+15:["$","div",null,{"className":"mt-8 text-center space-x-6","children":[["$","$L10",null,{"href":"/topics/kojin","className":"text-[#1B3A5C] hover:underline text-sm font-medium transition","children":["個人事業主・フリーランス","の記事一覧を見る →"]}],["$","$L10",null,{"href":"/articles","className":"text-gray-500 hover:text-gray-700 text-sm transition","children":"← コラム一覧に戻る"}]]}]
+16:["$","footer",null,{"className":"bg-ink text-white py-12 mt-16 border-t border-white/10","children":["$","div",null,{"className":"container mx-auto px-4 max-w-6xl","children":[["$","div",null,{"className":"grid md:grid-cols-4 gap-8 mb-8","children":[["$","div",null,{"children":[["$","div",null,{"className":"flex items-center gap-2.5 mb-4","children":[["$","img",null,{"src":"/images/logo-88.webp","alt":"ファクタリング比較ナビ ロゴ","className":"w-11 h-11","width":"44","height":"44"}],["$","span",null,{"className":"text-lg font-bold text-white","children":"ファクタリング比較ナビ"}]]}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed","children":"法人・個人事業主向けのファクタリング会社を、手数料・審査・入金スピードの観点から比較する情報サイトです。各社の公式サイトで公開されている情報をもとに掲載しています。"}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"サイトマップ"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L10",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"ランキング"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#comparison","className":"text-blue-100/80 hover:text-white transition","children":"比較表"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#diagnosis","className":"text-blue-100/80 hover:text-white transition","children":"診断ツール"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/fees","className":"text-blue-100/80 hover:text-white transition","children":"手数料比較"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles","className":"text-blue-100/80 hover:text-white transition","children":"コラム"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/kiso","className":"text-blue-100/80 hover:text-white transition","children":"基礎知識・審査・法律"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/hikaku","className":"text-blue-100/80 hover:text-white transition","children":"比較・おすすめ"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/gyoushu","className":"text-blue-100/80 hover:text-white transition","children":"業種別ファクタリング"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/kojin","className":"text-blue-100/80 hover:text-white transition","children":"個人事業主・フリーランス"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/guide/trouble/","className":"text-blue-100/80 hover:text-white transition","children":"トラブル・法務ガイド"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#faq","className":"text-blue-100/80 hover:text-white transition","children":"よくある質問"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/about/","className":"text-blue-100/80 hover:text-white transition","children":"運営者情報"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"人気コラム"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-toha","className":"text-blue-100/80 hover:text-white transition","children":"ファクタリングとは？"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-merit-demerit","className":"text-blue-100/80 hover:text-white transition","children":"メリット・デメリット"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/fees/","className":"text-blue-100/80 hover:text-white transition","children":"手数料の相場・比較"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"おすすめ15選"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-sokujitsu","className":"text-blue-100/80 hover:text-white transition","children":"即日対応15選"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-kuchikomi","className":"text-blue-100/80 hover:text-white transition","children":"口コミ・評判"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"お問い合わせ"}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed mb-4","children":"掲載内容に関するご質問・ご指摘は、こちらからお問い合わせください。"}],["$","$L10",null,{"href":"/#contact","className":"inline-block border border-white/40 text-white px-6 py-2.5 rounded-md font-bold text-sm hover:bg-white/10 transition","children":"お問い合わせ"}]]}]]}],["$","div",null,{"className":"border-t border-white/15 pt-6 pb-2","children":["$","div",null,{"className":"flex flex-wrap justify-center gap-4 text-sm","children":[["$","$L10",null,{"href":"/terms/","className":"text-blue-100/80 hover:text-white transition","children":"利用規約"}],"$L1c","$L1d","$L1e","$L1f"]}]}],"$L20"]}]}]
+17:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://corp-factoring.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"コラム\",\"item\":\"https://corp-factoring.com/articles/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"個人事業主・フリーランス\",\"item\":\"https://corp-factoring.com/topics/kojin/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"銀行の格付けとは｜融資先に付ける信用格付と債務者区分6つの定義、見直しの条件\",\"item\":\"https://corp-factoring.com/articles/article-ginkou-kakuzuke/\"}]}"}}]
+18:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"銀行の格付けとは｜融資先に付ける信用格付と債務者区分6つの定義、見直しの条件\",\"description\":\"銀行の格付けとは｜融資先に付ける信用格付と債務者区分6つの定義、見直しの条件について、公式情報や公的資料をもとに解説しています。\",\"dateModified\":\"2026-12-16\",\"author\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com/about\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://corp-factoring.com/images/logo.png\"}},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://corp-factoring.com/articles/article-ginkou-kakuzuke\"}}"}}]
+19:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"自社の格付けを銀行に教えてもらえますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"開示を義務付ける規定は、今回確認した資料にはありませんでした。格付けそのものではなく、「融資の判断で課題になっている財務の項目」を担当者に尋ねると、改善する点を確認しやすくなります。\"}},{\"@type\":\"Question\",\"name\":\"赤字になると要注意先になりますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"赤字だけで自動的に決まるものではありません。定義では、業況が低調または不安定、財務内容に問題があるなど、今後の管理に注意を要するかどうかで判断します。中小企業では技術力や代表者の資産なども勘案されます。\"}},{\"@type\":\"Question\",\"name\":\"ファクタリングを利用すると格付けは下がりますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"利用したことだけで区分が決まるという基準は、金融庁の資料にはありません。融資への影響は[ファクタリングの利用と銀行融資への影響](/articles/article-factoring-ginkou-yuushi-eikyou/)をご覧ください。\"}},{\"@type\":\"Question\",\"name\":\"どの銀行でも同じ格付けになりますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"格付けの制度は銀行ごとに定めるため、同じ会社でも異なる場合があります。\"}}]}"}}]
+1a:["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"運転資金の融資｜公庫・保証付き融資の限度額と返済期間、必要額の決め方"}]
+1b:["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]
+1c:["$","span",null,{"className":"text-white/30","children":"|"}]
+1d:["$","$L10",null,{"href":"/privacy/","className":"text-blue-100/80 hover:text-white transition","children":"プライバシーポリシー"}]
+1e:["$","span",null,{"className":"text-white/30","children":"|"}]
+1f:["$","$L10",null,{"href":"/content-policy/","className":"text-blue-100/80 hover:text-white transition","children":"記事の制作ポリシー"}]
+20:["$","div",null,{"className":"border-t border-white/15 pt-6 text-center","children":["$","p",null,{"className":"text-blue-100/80 text-sm","children":"© 2026 ファクタリング比較ナビ. All rights reserved."}]}]
+a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+21:I[27201,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"IconMark"]
+7:null
+c:[["$","title","0",{"children":"銀行の格付けとは｜融資先に付ける信用格付と債務者区分6つの定義、見直しの条件｜ファクタリング比較ナビ"}],["$","meta","1",{"name":"description","content":"銀行の格付けとは、融資先の信用リスクの程度に応じて銀行が社内で付ける信用格付です。正常先から破綻先までの債務者区分の定義、格付けで見られる財務と定性の項目、経営改善計画で区分が上がる条件、銀行自体の格付けとの違いを金融庁の資料で整理しました。"}],["$","meta","2",{"name":"keywords","content":"ファクタリング,法人,おすすめ,比較,手数料,審査,即日"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://corp-factoring.com/articles/article-ginkou-kakuzuke/"}],["$","meta","5",{"property":"og:title","content":"銀行の格付けとは｜融資先に付ける信用格付と債務者区分6つの定義、見直しの条件｜ファクタリング比較ナビ"}],["$","meta","6",{"property":"og:description","content":"銀行の格付けとは、融資先の信用リスクの程度に応じて銀行が社内で付ける信用格付です。正常先から破綻先までの債務者区分の定義、格付けで見られる財務と定性の項目、経営改善計画で区分が上がる条件、銀行自体の格付けとの違いを金融庁の資料で整理しました。"}],["$","meta","7",{"property":"og:url","content":"https://corp-factoring.com/articles/article-ginkou-kakuzuke/"}],["$","meta","8",{"property":"og:image","content":"https://corp-factoring.com/og-default.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"ファクタリング比較ナビ"}],["$","meta","12",{"property":"og:type","content":"article"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"ファクタリング会社おすすめ比較15選【法人向け】手数料・即日入金・審査で選ぶ"}],["$","meta","15",{"name":"twitter:description","content":"ファクタリング会社の手数料・審査・入金スピードを、公式サイトの情報をもとに比較しています。"}],["$","meta","16",{"name":"twitter:image","content":"https://corp-factoring.com/og-default.png"}],["$","link","17",{"rel":"icon","href":"/icon.png?icon.17d9g_7ysl2ux.png","sizes":"512x512","type":"image/png"}],["$","$L21","18",{}]]
