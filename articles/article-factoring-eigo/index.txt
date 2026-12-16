@@ -1,0 +1,282 @@
+1:"$Sreact.fragment"
+2:I[339756,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default"]
+3:I[837457,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default"]
+5:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+9:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"ViewportBoundary"]
+b:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"MetadataBoundary"]
+d:I[168027,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default",1]
+:HL["/_next/static/chunks/0pjpdi0s9j1mc.css","style"]
+0:{"P":null,"c":["","articles","article-factoring-eigo",""],"q":"","i":false,"f":[[["",{"children":["articles",{"children":[["slug","article-factoring-eigo","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0pjpdi0s9j1mc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0x.73w57rn4ou.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0i.l9589uvx0j.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ja","children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta",null,{"httpEquiv":"Cache-Control","content":"no-cache, no-store, must-revalidate"}],["$","meta",null,{"httpEquiv":"Pragma","content":"no-cache"}],["$","meta",null,{"httpEquiv":"Expires","content":"0"}]]}],["$","body",null,{"className":"antialiased","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com\",\"logo\":\"https://corp-factoring.com/images/logo.png\"}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com\"}"}}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L4",[["$","script","script-0",{"src":"/_next/static/chunks/16pabsu137r7v.js","async":true,"nonce":"$undefined"}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],{},null,false,null]},null,false,"$@8"]},null,false,"$@8"]},null,false,null],["$","$1","h",{"children":[null,["$","$L9",null,{"children":"$La"}],["$","div",null,{"hidden":true,"children":["$","$Lb",null,{"children":["$","$6",null,{"name":"Next.Metadata","children":"$Lc"}]}]}],null]}],false]],"m":"$undefined","G":["$d",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0pjpdi0s9j1mc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"JrMw_VUpwCVLFLM_xGtyV"}
+e:[]
+8:"$We"
+f:I[70119,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],"Header"]
+10:I[522016,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],""]
+11:T32db,<p>ファクタリングは英語で<strong>factoring</strong>と書きます。売掛金は<strong>accounts receivable</strong>（または<strong>receivables</strong>）、売掛金を買い取る会社は<strong>factor</strong>です。「売掛金をファクタリング会社に売却する」は <em>sell accounts receivable to a factor</em> と表します。</p>
+<p>契約書では、売掛金の売り手を client や transferor、取引先を customer や debtor と書くことがあり、日本語の「顧客」と取り違えやすい点に注意が必要です。この記事では、国際機関のモデル法とアメリカの公的な手引きで使われている用語を対訳表にまとめました（2026年12月16日確認）。</p>
+<hr>
+<h2>基本の用語の対訳</h2>
+<table>
+<thead>
+<tr>
+<th>日本語</th>
+<th>英語</th>
+<th>使われ方・意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ファクタリング</td>
+<td>factoring</td>
+<td>売掛金を第三者に売って現金化を早める取引</td>
+</tr>
+<tr>
+<td>ファクタリング会社</td>
+<td>factor</td>
+<td>売掛金を買い取る側</td>
+</tr>
+<tr>
+<td>利用会社（売掛金の売り手）</td>
+<td>client</td>
+<td>OCCの手引きでの呼び方</td>
+</tr>
+<tr>
+<td>売掛先</td>
+<td>customer</td>
+<td>OCCの手引きでの呼び方。third partyとも書かれる</td>
+</tr>
+<tr>
+<td>売掛金</td>
+<td>accounts receivable</td>
+<td>会計や融資で使う表現</td>
+</tr>
+<tr>
+<td>債権（売掛金を含む）</td>
+<td>receivable</td>
+<td>契約にもとづいて金銭の支払いを受ける権利</td>
+</tr>
+<tr>
+<td>将来債権</td>
+<td>future receivable</td>
+<td>譲渡の契約をした後に発生する、または取得する債権</td>
+</tr>
+<tr>
+<td>償還請求権あり</td>
+<td>with recourse</td>
+<td>回収できないときに売り手へ請求できる</td>
+</tr>
+<tr>
+<td>償還請求権なし</td>
+<td>without recourse</td>
+<td>回収できない危険を買い手が負う</td>
+</tr>
+<tr>
+<td>売掛金年齢表</td>
+<td>aging schedule</td>
+<td>取引先別に残高と延滞の状況を示す表</td>
+</tr>
+<tr>
+<td>売掛債権担保融資</td>
+<td>asset-based lending（ABL）</td>
+<td>売掛金や在庫などを担保とする融資</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/accts-rec-inventory-financing/pub-ch-accts-rec-inventory-financing.pdf">OCC「Comptroller's Handbook: Accounts Receivable and Inventory Financing」（英語・PDF）</a>、<a href="https://www.unidroit.org/wp-content/uploads/2023/10/UNIDROIT-Model-Law-on-Factoring-En-PDF-version.pdf">UNIDROIT「Model Law on Factoring」（英語・PDF）</a>（2026年12月16日確認）。日本語訳は当サイトによるものです。</p>
+<p>OCCは、アメリカの国法銀行などを監督する通貨監督庁（Office of the Comptroller of the Currency）です。UNIDROITは私法の統一を目的とする国際機関で、2023年5月にファクタリングのモデル法を採択しました。</p>
+<hr>
+<h2>「client」と「customer」を取り違えない</h2>
+<table>
+<thead>
+<tr>
+<th>立場</th>
+<th>OCCの手引き</th>
+<th>UNIDROITのモデル法</th>
+<th>日本の契約書でよく使う言葉</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>売掛金を売る会社</td>
+<td>client</td>
+<td>transferor</td>
+<td>譲渡人、甲、利用者</td>
+</tr>
+<tr>
+<td>売掛金を買う会社</td>
+<td>factor</td>
+<td>transferee</td>
+<td>譲受人、乙</td>
+</tr>
+<tr>
+<td>代金を支払う会社</td>
+<td>customer</td>
+<td>debtor</td>
+<td>第三債務者、売掛先</td>
+</tr>
+</tbody>
+</table>
+<p>日本語で「お客様」と書くと、ファクタリング会社から見た利用会社を指すことが多いのに対し、英語の手引きのcustomerは売掛先です。英文の契約書では、最初の定義条項（Definitions）で誰を指すかを確認してください。</p>
+<hr>
+<h2>種類を表す英語</h2>
+<table>
+<thead>
+<tr>
+<th>英語</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>discount factoring</td>
+<td>支払期日より前に、割り引いた金額で買い取る方式。日本で一般的な、期日前に資金を受け取る取引に近い</td>
+</tr>
+<tr>
+<td>maturity factoring</td>
+<td>買取代金を支払期日に支払う方式</td>
+</tr>
+<tr>
+<td>international factoring</td>
+<td>国をまたぐ売掛金を対象とするファクタリング</td>
+</tr>
+<tr>
+<td>non-recourse factoring</td>
+<td>売掛先が払えない場合の危険を買い手が負う取引</td>
+</tr>
+<tr>
+<td>recourse factoring</td>
+<td>回収できないときに売り手が負担する取引</td>
+</tr>
+</tbody>
+</table>
+<p>上の2つの説明は、OCCの手引きの分類によります。同じ手引きは、ファクタリングを「通常は償還請求権なし（usually without recourse）」で売掛金を直接買い取るものと説明しています。日本では、償還請求権のある契約は貸付けと判断される場合があるため、英文の契約で with recourse と書かれているときは特に注意が必要です。考え方は<a href="/articles/article-factoring-shoufuri/">償還請求権とは</a>で説明しています。</p>
+<h3>「2社間」「3社間」は言葉で補う</h3>
+<p>2社間・3社間という分け方は、今回確認した2つの資料の用語にはありませんでした。直訳の two-party factoring だけでは伝わらないことがあるため、売掛先に通知するかどうかを文章で補います。</p>
+<ul>
+<li>2社間：<em>The customer is not notified of the sale of the receivables.</em>（売掛金の売却は売掛先に通知されません）</li>
+<li>3社間：<em>The customer is notified and pays the factor directly.</em>（売掛先に通知し、売掛先はファクタリング会社に直接支払います）</li>
+</ul>
+<p>OCCの手引きでは、担保に入れた売掛金の支払いを銀行へ直接するよう取引先に知らせることを notification、知らせないことを non-notification と呼んでいます。</p>
+<hr>
+<h2>債権譲渡の契約と通知で使う英語</h2>
+<table>
+<thead>
+<tr>
+<th>日本語</th>
+<th>モデル法の英語</th>
+<th>条文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>譲渡契約</td>
+<td>transfer agreement</td>
+<td>第2条・第5条</td>
+</tr>
+<tr>
+<td>真正な譲渡（売買）</td>
+<td>outright transfer</td>
+<td>第2条</td>
+</tr>
+<tr>
+<td>担保目的の譲渡</td>
+<td>security transfer</td>
+<td>第2条</td>
+</tr>
+<tr>
+<td>譲渡の通知</td>
+<td>notification of a transfer</td>
+<td>第22条・第25条</td>
+</tr>
+<tr>
+<td>支払先の指示</td>
+<td>payment instruction</td>
+<td>第22条・第25条</td>
+</tr>
+<tr>
+<td>回収金など</td>
+<td>proceeds</td>
+<td>第2条・第6条</td>
+</tr>
+<tr>
+<td>相殺の権利</td>
+<td>rights of set-off</td>
+<td>第21条・第27条</td>
+</tr>
+</tbody>
+</table>
+<p>モデル法の第21条は、売り手が契約の時点で「売掛金を譲渡する権利があること」「ほかに譲渡していないこと」「債務者に抗弁や相殺の権利がないこと」を表明する内容です。一方、債務者の支払能力までは表明しないとしています。架空の売掛金を売ることや二重譲渡は、この表明に反する行為です。</p>
+<p>モデル法は各国が法律を作るときのひな形で、日本の取引にそのまま適用されるものではありません。日本法では、債権譲渡を債務者や第三者に主張するための要件を<a href="https://laws.e-gov.go.jp/law/129AC0000000089">民法第467条</a>が定めています。</p>
+<hr>
+<h2>そのまま使える例文</h2>
+<p>当サイトが作成した文例です。契約書や正式な通知に使う場合は、弁護士などの確認を受けてください。</p>
+<h3>海外の本社や株主に説明する</h3>
+<blockquote>
+<p>We sold accounts receivable of JPY 5 million to a factoring company without recourse. The fee was JPY 250,000, and we received JPY 4.75 million on December 10.</p>
+</blockquote>
+<p>（500万円の売掛金を、償還請求権なしでファクタリング会社に売却しました。手数料は25万円で、12月10日に475万円を受け取りました）</p>
+<h3>借入ではないことを伝える</h3>
+<blockquote>
+<p>This is a sale of receivables, not a loan. It is not recorded as borrowings on our balance sheet.</p>
+</blockquote>
+<p>（これは売掛金の売買であり、借入ではありません。貸借対照表の借入金には計上していません）</p>
+<p>会計処理は契約の内容と適用する会計基準で変わるため、この文を使う前に経理担当者や監査人に確認してください。</p>
+<h3>英語を使う取引先に支払先の変更を知らせる</h3>
+<blockquote>
+<p>Please be advised that we have transferred the receivables under Invoice No. 1234 to ABC Factoring Co., Ltd. Please make payment directly to the bank account stated in the attached notice.</p>
+</blockquote>
+<p>（請求書番号1234の売掛金をABCファクタリング株式会社に譲渡しました。添付の通知に記載した口座へ直接お支払いください）</p>
+<p>支払先の変更を装う詐欺と疑われないよう、取引先の担当者が知っている連絡先から電話などでも伝えてください。</p>
+<hr>
+<h2>海外との取引で使う場合</h2>
+<p>海外の取引先への売掛金は、国内向けのファクタリングでは対象外になることがあります。ジェトロは、国際ファクタリングについて、各国のファクタリング会社が連携する組織としてFCIを挙げ、輸入者の信用調査と支払いの保証を含む仕組みを案内しています。流れと費用は<a href="/articles/article-factoring-kokusai/">国際ファクタリングとは</a>に掲載しています。</p>
+<p>出典：<a href="https://www.jetro.go.jp/world/qa/04A-010713.html">ジェトロ「国際ファクタリングの仕組み：日本」</a>（2026年12月16日確認）</p>
+<hr>
+<h2>よくある質問</h2>
+<p><strong>Q: ファクタリングとファイナンスは英語でどう違いますか？</strong>
+A: financingは資金を調達すること全般を指し、融資も含みます。factoringは売掛金を売る取引に限った言葉です。借入と区別したいときは sale of receivables と補うと伝わりやすくなります。</p>
+<p><strong>Q: 「請求書買取」は英語で何と言いますか？</strong>
+A: OCCの手引きは、売掛金を買い取ることを purchase receivables と表しています。請求書を強調する場合は purchase of invoices と書けますが、買い取る対象は請求書という紙ではなく、代金を受け取る権利です。</p>
+<p><strong>Q: ファクタリング手数料の英語は何ですか？</strong>
+A: factoring fee と書けば伝わります。OCCの手引きは、factorが売掛金を割り引いた金額（at a discount）で買うと説明しているため、契約書では discount という語で書かれている場合もあります。</p>
+<p><strong>Q: 給与ファクタリングは英語で何と言いますか？</strong>
+A: 対応する一般的な英語は、今回の資料では確認できませんでした。日本では、給与を対象とした買取りをうたう取引は貸金業に当たるとされているため、事業者の売掛金のfactoringとは分けて説明してください。詳しくは<a href="/articles/article-factoring-kyuuryo-chigai/">ファクタリングと給料ファクタリングの違い</a>をご覧ください。</p>
+<hr>
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.unidroit.org/wp-content/uploads/2023/10/UNIDROIT-Model-Law-on-Factoring-En-PDF-version.pdf">UNIDROIT「Model Law on Factoring」（英語・PDF）</a></li>
+<li><a href="https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/accts-rec-inventory-financing/pub-ch-accts-rec-inventory-financing.pdf">OCC「Comptroller's Handbook: Accounts Receivable and Inventory Financing」（英語・PDF）</a></li>
+<li><a href="https://www.jetro.go.jp/world/qa/04A-010713.html">ジェトロ「国際ファクタリングの仕組み：日本」</a></li>
+<li><a href="https://laws.e-gov.go.jp/law/129AC0000000089">e-Gov法令検索「民法」第467条</a></li>
+</ul>
+<p>2026年12月16日確認。</p>
+<hr>
+<h2>関連記事</h2>
+<ul>
+<li><a href="/articles/article-factoring-toha/">ファクタリングとは</a></li>
+<li><a href="/articles/article-factoring-kokusai/">国際ファクタリングとは</a></li>
+<li><a href="/articles/article-factoring-shurui/">ファクタリングの種類</a></li>
+<li><a href="/articles/article-factoring-saiken-touki/">ファクタリングの債権譲渡登記とは</a></li>
+</ul>
+4:["$","div",null,{"className":"min-h-screen bg-gray-50","children":[["$","$Lf",null,{}],["$","header",null,{"className":"page-head","children":["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-4 pb-9 sm:pb-11","children":[["$","nav",null,{"className":"crumbs mb-7","children":[["$","$L10",null,{"href":"/","children":"ホーム"}]," > ",["$","$L10",null,{"href":"/articles","children":"コラム"}],[" > ",["$","$L10",null,{"href":"/topics/kiso","children":"基礎知識・審査・法律"}]]," > ",["$","span",null,{"className":"text-gray-600","children":["ファクタリングの英語表記は「factoring」｜契約で使う","..."]}]]}],["$","p",null,{"className":"page-label mb-3","children":"基礎知識・審査・法律"}],["$","h1",null,{"className":"text-[23px] sm:text-[30px] font-bold text-ink leading-[1.5] tracking-[0.01em] mb-5","children":"ファクタリングの英語表記は「factoring」｜契約で使う用語の対訳と通知の例文"}],["$","div",null,{"className":"flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-gray-500","children":[["$","span",null,{"className":"num","children":["更新日: ","2026年12月16日"]}],["$","span",null,{"className":"bg-white border border-line text-ink/80 text-xs font-medium px-2.5 py-0.5 rounded-sm","children":"ファクタリング 英語, factoring 意味, 売掛金 譲渡 英語"}]]}]]}]}],["$","main",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 pb-10","children":[["$","article",null,{"children":[null,["$","div",null,{"className":"prose prose-gray max-w-none prose-headings:text-gray-900 prose-headings:font-bold prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:pb-2 prose-h2:border-b prose-h2:border-gray-200 prose-h3:text-lg prose-h3:mt-8 prose-h3:mb-3 prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-4 prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-gray-900 prose-ul:my-4 prose-li:text-gray-700 prose-table:border-collapse prose-th:bg-gray-100 prose-th:p-3 prose-td:p-3 prose-td:border prose-td:border-gray-200 prose-blockquote:border-l-4 prose-blockquote:border-blue-400 prose-blockquote:bg-blue-50 prose-blockquote:p-4 prose-blockquote:rounded-r-lg prose-hr:my-8","dangerouslySetInnerHTML":{"__html":"$11"}}]]}],false,"$L12","$L13",false,false,"$L14","$L15"]}],"$L16","$L17","$L18","$L19"]}]
+:HL["/images/logo-88.webp","image"]
+12:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-5","children":"おすすめファクタリング会社"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L10","owl-keizai",{"href":"/companies/owl-keizai","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"アウル経済"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","1%〜10%"," ／ ","最短即日（公式LP「通常即日から数日程度」）"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L10","invoice-pay",{"href":"/companies/invoice-pay","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"インボイスPay"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","2.5%〜10%"," ／ ","最短即日"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L10","kaipoke-early",{"href":"/companies/kaipoke-early","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"カイポケ早期入金"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","0.96%〜（上限は要問い合わせ）"," ／ ","最短5営業日（請求から）"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}]]}]]}]
+13:["$","div",null,{"className":"mt-12 bg-[#1B3A5C] rounded-md p-8 text-white text-center","children":[["$","h2",null,{"className":"text-xl font-bold mb-3","children":"条件に合うファクタリング会社を診断できます"}],["$","p",null,{"className":"text-blue-200 mb-6 text-sm","children":"いくつかの質問に回答すると、条件に合うファクタリング会社を表示します"}],["$","$L10",null,{"href":"/#diagnosis","className":"inline-block bg-cta text-white px-8 py-3 rounded-md font-bold text-sm hover:bg-cta-hover transition","children":"無料診断を始める →"}]]}]
+14:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-4","children":"関連記事"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L10","article-factoring-shurui",{"href":"/articles/article-factoring-shurui","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 種類, ファクタリング 種類 違い"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"ファクタリングの種類｜2社間・3社間、買取型・保証型、一括・診療報酬・でんさいの違いと根拠の条文"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-po-finance-hikaku",{"href":"/articles/article-po-finance-hikaku","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"注文書ファクタリング POファイナンス, POファイナンス 注文書担保融資, 発注段階 資金化"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"注文書ファクタリングとPOファイナンスの違い｜見積書・発注段階で資金化する方法を比較"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-factoring-kenshu-mae",{"href":"/articles/article-factoring-kenshu-mae","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 検収前, 支払期日 未定 ファクタリング, 検収前 請求書 資金化"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"検収前・支払期日未定の請求書はファクタリングできる？条件と代替策"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-factoring-chuumonsho",{"href":"/articles/article-factoring-chuumonsho","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 注文書, 注文書 資金化, 注文書 ファクタリング 仕組み"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"注文書ファクタリングとは｜仕組み・手数料・対応会社を解説"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-factoring-shourai-saiken",{"href":"/articles/article-factoring-shourai-saiken","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 将来債権, 将来債権 ファクタリング 仕組み"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"将来債権ファクタリングとは｜仕組み・法的根拠・対応会社を解説"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-factoring-non-recourse",{"href":"/articles/article-factoring-non-recourse","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":["$L1a","$L1b","$L1c"]}]]}]]}]
+15:["$","div",null,{"className":"mt-8 text-center space-x-6","children":[["$","$L10",null,{"href":"/topics/kiso","className":"text-[#1B3A5C] hover:underline text-sm font-medium transition","children":["基礎知識・審査・法律","の記事一覧を見る →"]}],["$","$L10",null,{"href":"/articles","className":"text-gray-500 hover:text-gray-700 text-sm transition","children":"← コラム一覧に戻る"}]]}]
+16:["$","footer",null,{"className":"bg-ink text-white py-12 mt-16 border-t border-white/10","children":["$","div",null,{"className":"container mx-auto px-4 max-w-6xl","children":[["$","div",null,{"className":"grid md:grid-cols-4 gap-8 mb-8","children":[["$","div",null,{"children":[["$","div",null,{"className":"flex items-center gap-2.5 mb-4","children":[["$","img",null,{"src":"/images/logo-88.webp","alt":"ファクタリング比較ナビ ロゴ","className":"w-11 h-11","width":"44","height":"44"}],["$","span",null,{"className":"text-lg font-bold text-white","children":"ファクタリング比較ナビ"}]]}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed","children":"法人・個人事業主向けのファクタリング会社を、手数料・審査・入金スピードの観点から比較する情報サイトです。各社の公式サイトで公開されている情報をもとに掲載しています。"}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"サイトマップ"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L10",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"ランキング"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#comparison","className":"text-blue-100/80 hover:text-white transition","children":"比較表"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#diagnosis","className":"text-blue-100/80 hover:text-white transition","children":"診断ツール"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/fees","className":"text-blue-100/80 hover:text-white transition","children":"手数料比較"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles","className":"text-blue-100/80 hover:text-white transition","children":"コラム"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/kiso","className":"text-blue-100/80 hover:text-white transition","children":"基礎知識・審査・法律"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/hikaku","className":"text-blue-100/80 hover:text-white transition","children":"比較・おすすめ"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/gyoushu","className":"text-blue-100/80 hover:text-white transition","children":"業種別ファクタリング"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/kojin","className":"text-blue-100/80 hover:text-white transition","children":"個人事業主・フリーランス"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/guide/trouble/","className":"text-blue-100/80 hover:text-white transition","children":"トラブル・法務ガイド"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#faq","className":"text-blue-100/80 hover:text-white transition","children":"よくある質問"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/about/","className":"text-blue-100/80 hover:text-white transition","children":"運営者情報"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"人気コラム"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-toha","className":"text-blue-100/80 hover:text-white transition","children":"ファクタリングとは？"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-merit-demerit","className":"text-blue-100/80 hover:text-white transition","children":"メリット・デメリット"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/fees/","className":"text-blue-100/80 hover:text-white transition","children":"手数料の相場・比較"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"おすすめ15選"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-sokujitsu","className":"text-blue-100/80 hover:text-white transition","children":"即日対応15選"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-kuchikomi","className":"text-blue-100/80 hover:text-white transition","children":"口コミ・評判"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"お問い合わせ"}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed mb-4","children":"掲載内容に関するご質問・ご指摘は、こちらからお問い合わせください。"}],["$","$L10",null,{"href":"/#contact","className":"inline-block border border-white/40 text-white px-6 py-2.5 rounded-md font-bold text-sm hover:bg-white/10 transition","children":"お問い合わせ"}]]}]]}],["$","div",null,{"className":"border-t border-white/15 pt-6 pb-2","children":["$","div",null,{"className":"flex flex-wrap justify-center gap-4 text-sm","children":[["$","$L10",null,{"href":"/terms/","className":"text-blue-100/80 hover:text-white transition","children":"利用規約"}],"$L1d","$L1e","$L1f","$L20"]}]}],"$L21"]}]}]
+17:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://corp-factoring.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"コラム\",\"item\":\"https://corp-factoring.com/articles/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"基礎知識・審査・法律\",\"item\":\"https://corp-factoring.com/topics/kiso/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"ファクタリングの英語表記は「factoring」｜契約で使う用語の対訳と通知の例文\",\"item\":\"https://corp-factoring.com/articles/article-factoring-eigo/\"}]}"}}]
+18:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"ファクタリングの英語表記は「factoring」｜契約で使う用語の対訳と通知の例文\",\"description\":\"ファクタリングの英語表記は「factoring」｜契約で使う用語の対訳と通知の例文について、公式情報や公的資料をもとに解説しています。\",\"dateModified\":\"2026-12-16\",\"author\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com/about\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://corp-factoring.com/images/logo.png\"}},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://corp-factoring.com/articles/article-factoring-eigo\"}}"}}]
+19:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"ファクタリングとファイナンスは英語でどう違いますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"financingは資金を調達すること全般を指し、融資も含みます。factoringは売掛金を売る取引に限った言葉です。借入と区別したいときは sale of receivables と補うと伝わりやすくなります。\"}},{\"@type\":\"Question\",\"name\":\"「請求書買取」は英語で何と言いますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"OCCの手引きは、売掛金を買い取ることを purchase receivables と表しています。請求書を強調する場合は purchase of invoices と書けますが、買い取る対象は請求書という紙ではなく、代金を受け取る権利です。\"}},{\"@type\":\"Question\",\"name\":\"ファクタリング手数料の英語は何ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"factoring fee と書けば伝わります。OCCの手引きは、factorが売掛金を割り引いた金額（at a discount）で買うと説明しているため、契約書では discount という語で書かれている場合もあります。\"}},{\"@type\":\"Question\",\"name\":\"給与ファクタリングは英語で何と言いますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"対応する一般的な英語は、今回の資料では確認できませんでした。日本では、給与を対象とした買取りをうたう取引は貸金業に当たるとされているため、事業者の売掛金のfactoringとは分けて説明してください。詳しくは[ファクタリングと給料ファクタリングの違い](/articles/article-factoring-kyuuryo-chigai/)をご覧ください。\"}}]}"}}]
+1a:["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング ノンリコース, ファクタリング リコース, ファクタリング 償還請求権"}]
+1b:["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"ノンリコース/リコースの違いとは｜ファクタリングの償還請求権を解説"}]
+1c:["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]
+1d:["$","span",null,{"className":"text-white/30","children":"|"}]
+1e:["$","$L10",null,{"href":"/privacy/","className":"text-blue-100/80 hover:text-white transition","children":"プライバシーポリシー"}]
+1f:["$","span",null,{"className":"text-white/30","children":"|"}]
+20:["$","$L10",null,{"href":"/content-policy/","className":"text-blue-100/80 hover:text-white transition","children":"記事の制作ポリシー"}]
+21:["$","div",null,{"className":"border-t border-white/15 pt-6 text-center","children":["$","p",null,{"className":"text-blue-100/80 text-sm","children":"© 2026 ファクタリング比較ナビ. All rights reserved."}]}]
+a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+22:I[27201,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"IconMark"]
+7:null
+c:[["$","title","0",{"children":"ファクタリングの英語表記は「factoring」｜契約で使う用語の対訳と通知の例文｜ファクタリング比較ナビ"}],["$","meta","1",{"name":"description","content":"ファクタリングは英語でfactoringと書きます。売掛金、譲渡人、償還請求権、債権譲渡通知などの対訳を、UNIDROITのモデル法とアメリカの銀行監督当局の手引きで確認しました。取引先や海外本社に説明するときの例文も掲載しています。"}],["$","meta","2",{"name":"keywords","content":"ファクタリング,法人,おすすめ,比較,手数料,審査,即日"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://corp-factoring.com/articles/article-factoring-eigo/"}],["$","meta","5",{"property":"og:title","content":"ファクタリングの英語表記は「factoring」｜契約で使う用語の対訳と通知の例文｜ファクタリング比較ナビ"}],["$","meta","6",{"property":"og:description","content":"ファクタリングは英語でfactoringと書きます。売掛金、譲渡人、償還請求権、債権譲渡通知などの対訳を、UNIDROITのモデル法とアメリカの銀行監督当局の手引きで確認しました。取引先や海外本社に説明するときの例文も掲載しています。"}],["$","meta","7",{"property":"og:url","content":"https://corp-factoring.com/articles/article-factoring-eigo/"}],["$","meta","8",{"property":"og:image","content":"https://corp-factoring.com/og-default.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"ファクタリング比較ナビ"}],["$","meta","12",{"property":"og:type","content":"article"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"ファクタリング会社おすすめ比較15選【法人向け】手数料・即日入金・審査で選ぶ"}],["$","meta","15",{"name":"twitter:description","content":"ファクタリング会社の手数料・審査・入金スピードを、公式サイトの情報をもとに比較しています。"}],["$","meta","16",{"name":"twitter:image","content":"https://corp-factoring.com/og-default.png"}],["$","link","17",{"rel":"icon","href":"/icon.png?icon.17d9g_7ysl2ux.png","sizes":"512x512","type":"image/png"}],["$","$L22","18",{}]]
