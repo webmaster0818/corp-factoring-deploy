@@ -1,0 +1,258 @@
+1:"$Sreact.fragment"
+2:I[70119,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],"Header"]
+3:I[522016,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],""]
+17:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+:HL["/images/logo-88.webp","image"]
+4:T297c,<p>借入依存度（借入金依存度）とは、<strong>会社の総資産のうち、借入金でまかなっている割合</strong>です。「借入金÷総資産（総資本）×100」で計算します。財務省の統計から当サイトが計算した全産業（金融業・保険業を除く）の値は、2022年度で<strong>28.3%</strong>、資本金1,000万円未満の会社に限ると<strong>60.2%</strong>でした。</p>
+<p>公的に定められた「安全な比率」は、今回確認した資料にはありませんでした。会社の規模と業種で水準が大きく違うため、この記事では近い条件の数字と比べられるように表にまとめています（2026年12月16日確認）。</p>
+<hr>
+<h2>計算式は2通りある</h2>
+<table>
+<thead>
+<tr>
+<th>分子に使う金額</th>
+<th>計算式</th>
+<th>社債の扱い</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有利子負債（J-Net21の式）</td>
+<td>借入金依存度＝有利子負債÷総資本×100</td>
+<td>利息の付く負債のため含める</td>
+</tr>
+<tr>
+<td>借入金だけ（この記事の表で使う式）</td>
+<td>（短期借入金＋長期借入金）÷総資本×100</td>
+<td>含めない</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://j-net21.smrj.go.jp/solution/handbook/finance/treasury.html">J-Net21「財務の基礎知識」</a>（2026年12月16日確認）。借入金だけの式は、決算書から計算しやすいように当サイトが使用しているものです。</p>
+<p>総資本は、負債と純資産の合計で、総資産と同じ額になります。社債を発行していない会社では、どちらの式でも同じ結果です。ほかの会社の数字と比べるときは、分子に何が入っているかを先に確認してください。</p>
+<h3>計算例</h3>
+<p>短期借入金800万円、長期借入金2,200万円、総資産6,000万円の会社の場合</p>
+<p>（800万円＋2,200万円）÷6,000万円×100 ＝ <strong>50.0%</strong></p>
+<hr>
+<h2>会社の規模別の借入依存度</h2>
+<table>
+<thead>
+<tr>
+<th>資本金</th>
+<th>借入金（短期＋長期）</th>
+<th>総資産</th>
+<th>借入依存度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1,000万円未満</td>
+<td>88兆2,822億円</td>
+<td>146兆7,262億円</td>
+<td>60.2%</td>
+</tr>
+<tr>
+<td>1,000万円以上5,000万円未満</td>
+<td>135兆7,559億円</td>
+<td>387兆7,549億円</td>
+<td>35.0%</td>
+</tr>
+<tr>
+<td>5,000万円以上1億円未満</td>
+<td>49兆7,187億円</td>
+<td>175兆9,528億円</td>
+<td>28.3%</td>
+</tr>
+<tr>
+<td>1億円以上10億円未満</td>
+<td>63兆4,109億円</td>
+<td>282兆7,540億円</td>
+<td>22.4%</td>
+</tr>
+<tr>
+<td>10億円以上</td>
+<td>257兆5,089億円</td>
+<td>1,105兆3,024億円</td>
+<td>23.3%</td>
+</tr>
+<tr>
+<td>全規模</td>
+<td>594兆6,765億円</td>
+<td>2,098兆4,902億円</td>
+<td>28.3%</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://www.mof.go.jp/pri/publication/zaikin_geppo/hyou/g859/859.html">財務省「財政金融統計月報」第859号 法人企業統計年報特集（令和4年度）</a>の「業種別，規模別資産・負債・純資産及び損益表」（2026年12月16日確認）。借入依存度は当サイトの計算です。金融業・保険業は含みません。</p>
+<p>全規模に固定負債の社債119兆8,417億円を加えて計算すると、34.0%になります。社債の大部分は資本金10億円以上の会社が発行しているため、中小企業では2つの式の差はわずかです。</p>
+<p>資本金1,000万円未満の会社の借入金には、銀行以外の「その他の借入金」も27兆1,484億円含まれています。この項目は金融機関以外からの借入れで、代表者が会社に貸したお金が入っている会社では、銀行からの借入だけで計算した比率も分けて見ておくと実態が分かります。</p>
+<hr>
+<h2>業種別の借入依存度</h2>
+<table>
+<thead>
+<tr>
+<th>業種</th>
+<th>全規模</th>
+<th>資本金1,000万円未満</th>
+<th>資本金1,000万円以上5,000万円未満</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>製造業</td>
+<td>20.7%</td>
+<td>61.1%</td>
+<td>35.1%</td>
+</tr>
+<tr>
+<td>建設業</td>
+<td>22.9%</td>
+<td>50.0%</td>
+<td>29.1%</td>
+</tr>
+<tr>
+<td>情報通信業</td>
+<td>19.5%</td>
+<td>30.4%</td>
+<td>15.9%</td>
+</tr>
+<tr>
+<td>運輸業、郵便業</td>
+<td>30.3%</td>
+<td>68.2%</td>
+<td>33.4%</td>
+</tr>
+<tr>
+<td>卸売業</td>
+<td>23.8%</td>
+<td>61.6%</td>
+<td>27.1%</td>
+</tr>
+<tr>
+<td>小売業</td>
+<td>30.0%</td>
+<td>57.8%</td>
+<td>37.0%</td>
+</tr>
+<tr>
+<td>不動産業、物品賃貸業</td>
+<td>49.9%</td>
+<td>62.6%</td>
+<td>48.6%</td>
+</tr>
+<tr>
+<td>宿泊業、飲食サービス業</td>
+<td>63.3%</td>
+<td>82.3%</td>
+<td>64.3%</td>
+</tr>
+<tr>
+<td>医療、福祉業</td>
+<td>50.9%</td>
+<td>64.2%</td>
+<td>50.7%</td>
+</tr>
+</tbody>
+</table>
+<p>出典：上の表と同じ資料の業種別の表から当サイトが計算しました（令和4年度、2026年12月16日確認）。</p>
+<p>建物や車両などの設備が必要な業種は高く、設備の少ない情報通信業は低くなっています。宿泊業・飲食サービス業の数字は、感染症の影響が残っていた2022年度の値である点にもご注意ください。</p>
+<hr>
+<h2>自社の数字の読み方</h2>
+<ul>
+<li><strong>同じ業種・近い規模の値と比べる</strong>：全規模の28.3%だけを基準にすると、小規模の会社はほとんどが高く見えます。</li>
+<li><strong>前期と比べる</strong>：総資産が減ったために比率が上がったのか、借入が増えたのかを分けて確認します。</li>
+<li><strong>返済能力と合わせて見る</strong>：比率が低くても、毎年の返済額が利益と減価償却費の合計を超えていれば返済は続きません。</li>
+</ul>
+<p>資産の多い少ないに左右されない見方として、借入金が月商の何か月分かを計算する方法があります。年度ごとの実績と返済能力の計算は<a href="/articles/article-kariire-gendogaku/">会社の借入限度額</a>に掲載しています。</p>
+<h3>自己資本比率との関係</h3>
+<p>借入依存度と自己資本比率の合計は、100%にはなりません。総資本には、買掛金、支払手形、未払金、社債など、借入金でも純資産でもない負債が含まれるためです。買掛金の多い会社では、借入依存度が低くても自己資本比率が高いとは限りません。</p>
+<p>財務省によると、全産業の自己資本比率は2024年度で42.1%でした（<a href="https://www.mof.go.jp/pri/reference/ssc/zaimu/zaimu01_09.pdf">財務省「法人企業統計からみえる企業の財務指標」自己資本比率（PDF）</a>・2026年12月16日確認）。</p>
+<hr>
+<h2>借入依存度を下げる方法と比率の変化</h2>
+<p>借入金3,000万円、総資産6,000万円（50.0%）の会社で、それぞれの方法をとった場合の変化を計算しました。</p>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>借入金</th>
+<th>総資産</th>
+<th>借入依存度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>余っている現金500万円で返済する</td>
+<td>2,500万円</td>
+<td>5,500万円</td>
+<td>45.5%</td>
+</tr>
+<tr>
+<td>売掛金500万円の回収を早めて返済に充てる</td>
+<td>2,500万円</td>
+<td>5,500万円</td>
+<td>45.5%</td>
+</tr>
+<tr>
+<td>500万円の増資を受け、現金で持つ</td>
+<td>3,000万円</td>
+<td>6,500万円</td>
+<td>46.2%</td>
+</tr>
+<tr>
+<td>売掛金500万円を手数料5%で売り、現金で持つ</td>
+<td>3,000万円</td>
+<td>5,975万円</td>
+<td>50.2%</td>
+</tr>
+</tbody>
+</table>
+<p>当サイトの試算で、税金は考慮していません。</p>
+<p>最後の行のように、売掛金を売って現金に換えただけでは借入依存度は下がりません。ファクタリングは借入金を増やさずに資金を用意できますが、<strong>比率を下げるには、受け取った資金を返済に充てる</strong>必要があります。手元の現金を減らしすぎると支払いに困るため、<a href="/articles/article-shikinguri-toha/">資金繰り</a>の予定を確認したうえで返済額を決めてください。</p>
+<hr>
+<h2>よくある質問</h2>
+<p><strong>Q: 借入依存度は何％以下なら安全ですか？</strong>
+A: 一律の基準は、今回確認した公的な資料にはありませんでした。上の表の同じ業種・規模の値を目安にし、返済に回せる利益があるかを合わせて確認してください。</p>
+<p><strong>Q: 銀行の審査で借入依存度は見られますか？</strong>
+A: 審査の計算式は公表されていませんが、財務の安全性と債務返済能力は審査の対象です。見られる項目は<a href="/articles/article-ginkou-yushi-shinsa/">銀行融資の審査</a>で説明しています。</p>
+<p><strong>Q: 役員から借りたお金も含めますか？</strong>
+A: 貸借対照表の借入金に計上していれば、計算に含まれます。銀行に説明するときは、金融機関からの借入と役員からの借入を分けた内訳を添えると伝わりやすくなります。</p>
+<p><strong>Q: 借入がない会社は0%になりますか？</strong>
+A: はい。短期借入金と長期借入金がどちらもなければ0%です。買掛金や未払金は、この計算の借入金には含みません。</p>
+<hr>
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.mof.go.jp/pri/publication/zaikin_geppo/hyou/g859/859.html">財務省「財政金融統計月報」第859号 法人企業統計年報特集（令和4年度）</a></li>
+<li><a href="https://j-net21.smrj.go.jp/solution/handbook/finance/treasury.html">J-Net21「財務の基礎知識」</a></li>
+<li><a href="https://www.mof.go.jp/pri/reference/ssc/zaimu/zaimu01_09.pdf">財務省「法人企業統計からみえる企業の財務指標」自己資本比率（PDF）</a></li>
+</ul>
+<p>2026年12月16日確認。</p>
+<hr>
+<h2>関連記事</h2>
+<ul>
+<li><a href="/articles/article-kariire-gendogaku/">会社の借入限度額はいくらか</a></li>
+<li><a href="/articles/article-ginkou-kakuzuke/">銀行の格付けとは</a></li>
+<li><a href="/articles/article-ginkou-karikae/">銀行の借り換え</a></li>
+<li><a href="/articles/article-shikinguri-toha/">資金繰りとは</a></li>
+<li><a href="/articles/article-tanki-choki-kariirekin/">短期借入金と長期借入金の違い</a></li>
+</ul>
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-gray-50","children":[["$","$L2",null,{}],["$","header",null,{"className":"page-head","children":["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-4 pb-9 sm:pb-11","children":[["$","nav",null,{"className":"crumbs mb-7","children":[["$","$L3",null,{"href":"/","children":"ホーム"}]," > ",["$","$L3",null,{"href":"/articles","children":"コラム"}],[" > ",["$","$L3",null,{"href":"/topics/kojin","children":"個人事業主・フリーランス"}]]," > ",["$","span",null,{"className":"text-gray-600","children":["借入依存度とは｜計算式と規模別・業種別の実データ、下げる方法","..."]}]]}],["$","p",null,{"className":"page-label mb-3","children":"個人事業主・フリーランス"}],["$","h1",null,{"className":"text-[23px] sm:text-[30px] font-bold text-ink leading-[1.5] tracking-[0.01em] mb-5","children":"借入依存度とは｜計算式と規模別・業種別の実データ、下げる方法"}],["$","div",null,{"className":"flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-gray-500","children":[["$","span",null,{"className":"num","children":["更新日: ","2026年12月16日"]}],["$","span",null,{"className":"bg-white border border-line text-ink/80 text-xs font-medium px-2.5 py-0.5 rounded-sm","children":"借入依存度, 借入金依存度, 借入依存度 計算, 借入依存度 目安"}]]}],false]}]}],["$","main",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 pb-10","children":[["$","article",null,{"children":[false,null,["$","div",null,{"className":"prose prose-gray max-w-none prose-headings:text-gray-900 prose-headings:font-bold prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:pb-2 prose-h2:border-b prose-h2:border-gray-200 prose-h3:text-lg prose-h3:mt-8 prose-h3:mb-3 prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-4 prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-gray-900 prose-ul:my-4 prose-li:text-gray-700 prose-table:border-collapse prose-th:bg-gray-100 prose-th:p-3 prose-td:p-3 prose-td:border prose-td:border-gray-200 prose-blockquote:border-l-4 prose-blockquote:border-blue-400 prose-blockquote:bg-blue-50 prose-blockquote:p-4 prose-blockquote:rounded-r-lg prose-hr:my-8","dangerouslySetInnerHTML":{"__html":"$4"}}]]}],false,"$L5","$L6",false,false,"$L7","$L8"]}],"$L9","$La","$Lb","$Lc"]}],["$Ld"],"$Le"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"m_PRLB1AgY-nKQv2n02qM"}
+5:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-5","children":"おすすめファクタリング会社"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L3","bizpay",{"href":"/companies/bizpay","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"ビジペイ"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","要見積もり"," ／ ","最短60分"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L3","chatwork-sakibarai",{"href":"/companies/chatwork-sakibarai","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"Chatwork 先払い"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","10%"," ／ ","最短即日"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L3","mufg-factor",{"href":"/companies/mufg-factor","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"三菱ＵＦＪファクター"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","0.8%"," ／ ","取引申込受付の翌営業日から4営業日後"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}]]}]]}]
+6:["$","div",null,{"className":"mt-12 bg-[#1B3A5C] rounded-md p-8 text-white text-center","children":[["$","h2",null,{"className":"text-xl font-bold mb-3","children":"条件に合うファクタリング会社を診断できます"}],["$","p",null,{"className":"text-blue-200 mb-6 text-sm","children":"いくつかの質問に回答すると、条件に合うファクタリング会社を表示します"}],["$","$L3",null,{"href":"/#diagnosis","className":"inline-block bg-cta text-white px-8 py-3 rounded-md font-bold text-sm hover:bg-cta-hover transition","children":"無料診断を始める →"}]]}]
+7:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-4","children":"関連記事"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L3","article-kojin-shikin-chotatsu",{"href":"/articles/article-kojin-shikin-chotatsu","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"個人事業主 資金調達, 個人事業主 融資"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"個人事業主の資金調達と融資｜公庫・制度融資・共済・補助金・売掛金を書類で比べる"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-sogyo-yushi",{"href":"/articles/article-sogyo-yushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"創業融資, 開業資金, 制度融資"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"創業融資と開業資金｜日本公庫・自治体の制度融資の条件と必要額の見積もり方"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-sogyo-shikin-chotatsu",{"href":"/articles/article-sogyo-shikin-chotatsu","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"創業 資金調達, 創業期 資金調達, 創業 出資 借入 違い, 会社設立 資本金 資金調達"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"創業の資金調達｜法人の借入と出資の違い、持株比率と資本金の決め方"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-kariire-risoku-keisan",{"href":"/articles/article-kariire-risoku-keisan","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"借入 利息 計算, 借入金 利息 計算方法, 融資 利息 計算"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"借入の利息の計算方法｜日割り計算・元金均等と元利均等の違いと利息制限法の上限を試算で確認"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-proper-yushi",{"href":"/articles/article-proper-yushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"プロパー融資, プロパー融資 とは, プロパー融資 保証協会 違い"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"プロパー融資とは｜保証付き融資との違い・向いている会社と審査で見られる点"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-touza-kashikoshi",{"href":"/articles/article-touza-kashikoshi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":["$Lf","$L10","$L11"]}]]}]]}]
+8:["$","div",null,{"className":"mt-8 text-center space-x-6","children":[["$","$L3",null,{"href":"/topics/kojin","className":"text-[#1B3A5C] hover:underline text-sm font-medium transition","children":["個人事業主・フリーランス","の記事一覧を見る →"]}],["$","$L3",null,{"href":"/articles","className":"text-gray-500 hover:text-gray-700 text-sm transition","children":"← コラム一覧に戻る"}]]}]
+9:["$","footer",null,{"className":"bg-ink text-white py-12 mt-16 border-t border-white/10","children":["$","div",null,{"className":"container mx-auto px-4 max-w-6xl","children":[["$","div",null,{"className":"grid md:grid-cols-4 gap-8 mb-8","children":[["$","div",null,{"children":[["$","div",null,{"className":"flex items-center gap-2.5 mb-4","children":[["$","img",null,{"src":"/images/logo-88.webp","alt":"ファクタリング比較ナビ ロゴ","className":"w-11 h-11","width":"44","height":"44"}],["$","span",null,{"className":"text-lg font-bold text-white","children":"ファクタリング比較ナビ"}]]}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed","children":"法人・個人事業主向けのファクタリング会社を、手数料・審査・入金スピードの観点から比較する情報サイトです。各社の公式サイトで公開されている情報をもとに掲載しています。"}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"サイトマップ"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L3",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"ランキング"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#comparison","className":"text-blue-100/80 hover:text-white transition","children":"比較表"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#diagnosis","className":"text-blue-100/80 hover:text-white transition","children":"診断ツール"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/fees","className":"text-blue-100/80 hover:text-white transition","children":"手数料比較"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles","className":"text-blue-100/80 hover:text-white transition","children":"コラム"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/kiso","className":"text-blue-100/80 hover:text-white transition","children":"基礎知識・審査・法律"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/hikaku","className":"text-blue-100/80 hover:text-white transition","children":"比較・おすすめ"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/gyoushu","className":"text-blue-100/80 hover:text-white transition","children":"業種別ファクタリング"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/kojin","className":"text-blue-100/80 hover:text-white transition","children":"個人事業主・フリーランス"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/guide/trouble/","className":"text-blue-100/80 hover:text-white transition","children":"トラブル・法務ガイド"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#faq","className":"text-blue-100/80 hover:text-white transition","children":"よくある質問"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/about/","className":"text-blue-100/80 hover:text-white transition","children":"運営者情報"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"人気コラム"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-toha","className":"text-blue-100/80 hover:text-white transition","children":"ファクタリングとは？"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-merit-demerit","className":"text-blue-100/80 hover:text-white transition","children":"メリット・デメリット"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/fees/","className":"text-blue-100/80 hover:text-white transition","children":"手数料の相場・比較"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"おすすめ15選"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-sokujitsu","className":"text-blue-100/80 hover:text-white transition","children":"即日対応15選"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-kuchikomi","className":"text-blue-100/80 hover:text-white transition","children":"口コミ・評判"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"お問い合わせ"}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed mb-4","children":"掲載内容に関するご質問・ご指摘は、こちらからお問い合わせください。"}],["$","$L3",null,{"href":"/#contact","className":"inline-block border border-white/40 text-white px-6 py-2.5 rounded-md font-bold text-sm hover:bg-white/10 transition","children":"お問い合わせ"}]]}]]}],["$","div",null,{"className":"border-t border-white/15 pt-6 pb-2","children":["$","div",null,{"className":"flex flex-wrap justify-center gap-4 text-sm","children":[["$","$L3",null,{"href":"/terms/","className":"text-blue-100/80 hover:text-white transition","children":"利用規約"}],"$L12","$L13","$L14","$L15"]}]}],"$L16"]}]}]
+a:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://corp-factoring.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"コラム\",\"item\":\"https://corp-factoring.com/articles/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"個人事業主・フリーランス\",\"item\":\"https://corp-factoring.com/topics/kojin/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"借入依存度とは｜計算式と規模別・業種別の実データ、下げる方法\",\"item\":\"https://corp-factoring.com/articles/article-kariire-izondo/\"}]}"}}]
+b:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"借入依存度とは｜計算式と規模別・業種別の実データ、下げる方法\",\"description\":\"借入依存度とは｜計算式と規模別・業種別の実データ、下げる方法について、公式情報や公的資料をもとに解説しています。\",\"datePublished\":\"2026-12-16\",\"dateModified\":\"2026-12-16\",\"author\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com/about\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://corp-factoring.com/images/logo.png\"}},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://corp-factoring.com/articles/article-kariire-izondo\"}}"}}]
+c:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"借入依存度は何％以下なら安全ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"一律の基準は、今回確認した公的な資料にはありませんでした。上の表の同じ業種・規模の値を目安にし、返済に回せる利益があるかを合わせて確認してください。\"}},{\"@type\":\"Question\",\"name\":\"銀行の審査で借入依存度は見られますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"審査の計算式は公表されていませんが、財務の安全性と債務返済能力は審査の対象です。見られる項目は[銀行融資の審査](/articles/article-ginkou-yushi-shinsa/)で説明しています。\"}},{\"@type\":\"Question\",\"name\":\"役員から借りたお金も含めますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"貸借対照表の借入金に計上していれば、計算に含まれます。銀行に説明するときは、金融機関からの借入と役員からの借入を分けた内訳を添えると伝わりやすくなります。\"}},{\"@type\":\"Question\",\"name\":\"借入がない会社は0%になりますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい。短期借入金と長期借入金がどちらもなければ0%です。買掛金や未払金は、この計算の借入金には含みません。\"}}]}"}}]
+d:["$","script","script-0",{"src":"/_next/static/chunks/16pabsu137r7v.js","async":true}]
+e:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+f:["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"当座貸越, 当座貸越 とは, 当座貸越 金利"}]
+10:["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"当座貸越とは｜仕組みと金利の平均・手形貸付や証書貸付との違い・保証制度の要件"}]
+11:["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]
+12:["$","span",null,{"className":"text-white/30","children":"|"}]
+13:["$","$L3",null,{"href":"/privacy/","className":"text-blue-100/80 hover:text-white transition","children":"プライバシーポリシー"}]
+14:["$","span",null,{"className":"text-white/30","children":"|"}]
+15:["$","$L3",null,{"href":"/content-policy/","className":"text-blue-100/80 hover:text-white transition","children":"記事の制作ポリシー"}]
+16:["$","div",null,{"className":"border-t border-white/15 pt-6 text-center","children":["$","p",null,{"className":"text-blue-100/80 text-sm","children":"© 2026 ファクタリング比較ナビ. All rights reserved."}]}]
+19:null

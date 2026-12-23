@@ -1,0 +1,269 @@
+1:"$Sreact.fragment"
+2:I[70119,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],"Header"]
+3:I[522016,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],""]
+17:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+:HL["/images/logo-88.webp","image"]
+4:T3351,<p>銀行融資の担保とは、<strong>返済ができなくなったときに、銀行がほかの債権者より先に回収に充てられる財産</strong>です。事業資金では土地や建物に抵当権または根抵当権を設定する方法が代表的で、売掛金や在庫を担保にする方法もあります。2026年5月25日からは、会社の事業全体を担保にする「企業価値担保権」も使えるようになりました。</p>
+<p>担保があれば必ず借りられるわけではなく、担保がなくても受けられる融資もあります。この記事では、担保の種類、費用、完済後の手続きを法令と公式資料でご説明します（2026年12月16日確認）。</p>
+<hr>
+<h2>担保にできる主な資産</h2>
+<table>
+<thead>
+<tr>
+<th>資産</th>
+<th>担保の方法</th>
+<th>事業への影響</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>土地・建物</td>
+<td>抵当権、根抵当権</td>
+<td>設定後も自社で使い続けられる</td>
+</tr>
+<tr>
+<td>預金</td>
+<td>質権など</td>
+<td>担保にした預金は自由に引き出せない</td>
+</tr>
+<tr>
+<td>売掛金</td>
+<td>譲渡担保（債権譲渡登記を使うことがある）</td>
+<td>売掛先の状況を定期的に報告する</td>
+</tr>
+<tr>
+<td>在庫・機械</td>
+<td>譲渡担保（動産譲渡登記を使うことがある）</td>
+<td>在庫の量や評価を定期的に報告する</td>
+</tr>
+<tr>
+<td>会社の総財産</td>
+<td>企業価値担保権</td>
+<td>通常の事業の範囲で財産を使える</td>
+</tr>
+</tbody>
+</table>
+<p>抵当権は、財産の占有を移さずに設定する担保です（民法第369条）。質権は、担保にする物を債権者に渡すことが前提になります（民法第342条）。工場や店舗を使いながら借りられるのは、抵当権を設定するためです。</p>
+<p>売掛金や在庫を担保にする融資（ABL）と、売掛金の売却との違いは<a href="/articles/article-factoring-vs-abl/">ファクタリングとABLの違い</a>で説明しています。</p>
+<hr>
+<h2>抵当権と根抵当権の違い</h2>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>抵当権</th>
+<th>根抵当権</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>担保する対象</td>
+<td>特定の借入（例：2026年12月に借りた3,000万円）</td>
+<td>一定の範囲の取引から生じる借入</td>
+</tr>
+<tr>
+<td>上限</td>
+<td>その借入の残りの額など</td>
+<td>設定時に決めた極度額まで</td>
+</tr>
+<tr>
+<td>繰り返しの借入</td>
+<td>新しく借りるたびに設定が必要</td>
+<td>極度額の範囲で設定し直さずに担保できる</td>
+</tr>
+<tr>
+<td>全額を返済したとき</td>
+<td>担保する借入がなくなり、抵当権は効力を失う</td>
+<td>元本が確定する前は、残高が0円でも根抵当権は残る</td>
+</tr>
+<tr>
+<td>向いている使い方</td>
+<td>設備資金など1回の長期の借入</td>
+<td>運転資金など繰り返しの借入</td>
+</tr>
+</tbody>
+</table>
+<p>根拠となる条文は民法第369条と第398条の2です。「向いている使い方」は当サイトの整理です。</p>
+<p>根抵当権を設定した側は、設定から3年を過ぎると、担保する元本の確定を請求できます。この場合、請求から2週間が経過した時点で元本が確定します（民法第398条の19）。確定すると、その後の新しい借入はその根抵当権では担保されません。</p>
+<p>同じ不動産に複数の抵当権がある場合、順位は登記の前後で決まります（民法第373条）。後の順位の銀行は、先の順位の銀行が回収した残りからしか回収できないため、すでに担保に入っている不動産では借りられる額が小さくなります。</p>
+<p>出典：<a href="https://laws.e-gov.go.jp/law/129AC0000000089">e-Gov法令検索「民法」</a>（2026年12月16日確認）</p>
+<hr>
+<h2>担保の設定にかかる費用</h2>
+<p>不動産の抵当権の設定登記には、登録免許税がかかります。税率は、抵当権では債権金額、根抵当権では極度金額の<strong>1,000分の4（0.4%）</strong>です。</p>
+<table>
+<thead>
+<tr>
+<th>債権金額・極度金額</th>
+<th>登録免許税</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1,000万円</td>
+<td>4万円</td>
+</tr>
+<tr>
+<td>3,000万円</td>
+<td>12万円</td>
+</tr>
+<tr>
+<td>5,000万円</td>
+<td>20万円</td>
+</tr>
+<tr>
+<td>1億円</td>
+<td>40万円</td>
+</tr>
+</tbody>
+</table>
+<p>完済後に登記を消す場合は、不動産1個につき1,000円です。土地1筆と建物1棟なら2,000円になります。ほかに、司法書士に依頼する場合の報酬や、登記事項証明書の手数料がかかります。特別な軽減措置がある場合は、税額が異なります。</p>
+<p>出典：<a href="https://laws.e-gov.go.jp/law/342AC0000000035">e-Gov法令検索「登録免許税法」別表第一</a>（2026年12月16日確認）。金額は当サイトの計算です。</p>
+<hr>
+<h2>担保の有無で金利はどのくらい違うか：公庫の例</h2>
+<p>民間の銀行の金利は会社ごとに決まるため、一律には比べられません。日本政策金融公庫の国民生活事業は、担保の有無で分けた利率を公表しています。</p>
+<table>
+<thead>
+<tr>
+<th>利率の名称</th>
+<th>無担保（税務申告を2期終えている方）</th>
+<th>有担保</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基準利率</td>
+<td>3.85〜5.45%</td>
+<td>2.85〜5.05%</td>
+</tr>
+<tr>
+<td>特別利率A</td>
+<td>3.45〜5.05%</td>
+<td>2.45〜4.65%</td>
+</tr>
+<tr>
+<td>特別利率B</td>
+<td>3.20〜4.80%</td>
+<td>2.25〜4.40%</td>
+</tr>
+<tr>
+<td>特別利率C</td>
+<td>2.95〜4.55%</td>
+<td>2.20〜4.15%</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://www.jfc.go.jp/n/rate/index.html">日本政策金融公庫「国民生活事業（主要利率一覧表）」</a>（2026年12月1日現在の年利、2026年12月16日確認）</p>
+<p>基準利率の下限では1.0ポイントの差があります。1,000万円を借りている期間の利息にすると、1年で約10万円の違いです。設定費用と比べて、借りる期間が長いほど担保を付ける効果が大きくなります。利息の計算は<a href="/articles/article-kariire-risoku-keisan/">借入の利息の計算方法</a>をご覧ください。</p>
+<hr>
+<h2>企業価値担保権とは（2026年5月25日施行）</h2>
+<p>企業価値担保権は、「事業性融資の推進等に関する法律」で新しくできた担保です。土地や建物を持たない会社でも、事業の将来性をもとに融資を受けやすくすることを目的としています。</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>内容</th>
+<th>条文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>担保の対象</td>
+<td>会社の総財産（将来、会社の財産になるものを含む）</td>
+<td>第7条</td>
+</tr>
+<tr>
+<td>使える事業者</td>
+<td>会社法上の会社（個人事業主は対象外）</td>
+<td>第2条・第6条</td>
+</tr>
+<tr>
+<td>設定の方法</td>
+<td>企業価値担保権信託会社との信託契約</td>
+<td>第8条</td>
+</tr>
+<tr>
+<td>登記</td>
+<td>本店の所在地の商業登記簿に登記する</td>
+<td>第15条</td>
+</tr>
+<tr>
+<td>財産の使用</td>
+<td>設定後も使用・処分できる。事業譲渡など通常の範囲を超える処分は、担保権者の同意が必要</td>
+<td>第20条</td>
+</tr>
+<tr>
+<td>個人保証</td>
+<td>経営者などの個人保証を付けた場合、その権利の行使が原則として制限される</td>
+<td>第12条</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://laws.e-gov.go.jp/law/506AC0000000052">e-Gov法令検索「事業性融資の推進等に関する法律」</a>、<a href="https://www.fsa.go.jp/policy/kigyoukachi-tanpo/seido_gaiyou.pdf">金融庁「企業価値担保権」制度の概要（PDF）</a>（2026年12月16日確認）</p>
+<p>金融庁の資料は、主な活用例として、スタートアップへの融資、地域の中小・中堅企業への融資、事業再生・事業承継などを挙げ、既存の借入を借り換えてまとめるか、借入のない企業に行う融資の類型と説明しています。利用を扱うかどうかは各金融機関の判断のため、取引銀行に取扱いの有無を確認してください。</p>
+<hr>
+<h2>担保がない場合の借り方</h2>
+<p>金融庁の監督指針は、健全な融資慣行について「できる限り担保・保証に頼ることなく」、借り手の経営状況、資金使途、回収可能性等を総合的に判断して行うものとしています。担保がない会社は、次の方法から検討します。</p>
+<ol>
+<li><strong>信用保証協会の保証付き融資</strong>：無担保保険の限度額は8,000万円です。仕組みは<a href="/articles/article-shinyou-hoshou-kyoukai/">信用保証協会とは</a>で説明しています。</li>
+<li><strong>日本政策金融公庫の無担保の融資</strong>：上の表の無担保の利率が目安になります。</li>
+<li><strong>取引実績によるプロパー融資</strong>：<a href="/articles/article-ginkou-yushi-shinsa/">審査で見られる点</a>に沿って、決算書と資金計画を準備します。</li>
+<li><strong>借入以外の方法</strong>：売掛金の売却は担保を設定しない取引です。手数料と入金日を確認して比較します。</li>
+</ol>
+<p>出典：<a href="https://www.fsa.go.jp/common/law/guide/chusho/02b.html">金融庁「中小・地域金融機関向けの総合的な監督指針」II-3-2-1</a>（2026年12月16日確認）</p>
+<hr>
+<h2>担保を提供する前に確認すること</h2>
+<ul>
+<li>担保にする財産の所有者は誰か。代表者個人や親族の不動産を使う場合は、所有者本人の同意が必要です。</li>
+<li>抵当権か根抵当権か。根抵当権なら、極度額と担保する取引の範囲を契約書で確認します。</li>
+<li>追加の担保を求められるのはどのような場合か。</li>
+<li>完済した後の抹消の手続きと費用を誰が行うか。</li>
+<li>ほかの銀行への<a href="/articles/article-ginkou-karikae/">借り換え</a>を予定していないか。担保の抹消と再設定の費用がかかります。</li>
+</ul>
+<hr>
+<h2>よくある質問</h2>
+<p><strong>Q: 担保の評価額はどのように決まりますか？</strong>
+A: 金融機関が、財産の時価に一定の割合を掛けるなどして決めます。割合は金融機関や財産によって異なるため、相談時に評価額と融資できる額の両方を確認してください。</p>
+<p><strong>Q: 担保と保証人の違いは何ですか？</strong>
+A: 担保は財産から回収する方法、保証人は別の人や会社に返済の義務を負ってもらう方法です。両方を求められる場合もあります。</p>
+<p><strong>Q: 返済が遅れたら、すぐに担保を処分されますか？</strong>
+A: 契約の内容によります。延滞が続くと期限の利益を失い、残りの借入の一括返済を求められ、その後に競売などの手続きに進む流れが一般的です。遅れる見込みになった時点で、延滞の前に銀行に相談してください。</p>
+<p><strong>Q: 担保に入れた不動産は売却できますか？</strong>
+A: 抵当権が付いていても所有者は売却できますが、買主は抵当権のない状態を求めるのが通常です。売却代金で返済し、抹消の手続きを同時に行う方法を銀行と打ち合わせます。</p>
+<hr>
+<h2>出典</h2>
+<ul>
+<li>e-Gov法令検索<a href="https://laws.e-gov.go.jp/law/129AC0000000089">「民法」</a>・<a href="https://laws.e-gov.go.jp/law/342AC0000000035">「登録免許税法」</a>・<a href="https://laws.e-gov.go.jp/law/506AC0000000052">「事業性融資の推進等に関する法律」</a></li>
+<li>金融庁<a href="https://www.fsa.go.jp/policy/kigyoukachi-tanpo/seido_gaiyou.pdf">「制度の概要（企業価値担保権）」（PDF）</a>・<a href="https://www.fsa.go.jp/common/law/guide/chusho/02b.html">「中小・地域金融機関向けの総合的な監督指針」</a></li>
+<li><a href="https://www.jfc.go.jp/n/rate/index.html">日本政策金融公庫「国民生活事業（主要利率一覧表）」</a></li>
+</ul>
+<p>2026年12月16日確認。</p>
+<hr>
+<h2>関連記事</h2>
+<ul>
+<li><a href="/articles/article-ginkou-yushi-shinsa/">銀行融資の審査で見られる点と必要書類</a></li>
+<li><a href="/articles/article-proper-yushi/">プロパー融資とは</a></li>
+<li><a href="/articles/article-factoring-vs-abl/">ファクタリングとABLの違い</a></li>
+<li><a href="/articles/article-nonbank-toha/">ノンバンクとは</a></li>
+<li><a href="/articles/article-setsubi-toushi-shikin/">設備投資の資金調達</a></li>
+</ul>
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-gray-50","children":[["$","$L2",null,{}],["$","header",null,{"className":"page-head","children":["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-4 pb-9 sm:pb-11","children":[["$","nav",null,{"className":"crumbs mb-7","children":[["$","$L3",null,{"href":"/","children":"ホーム"}]," > ",["$","$L3",null,{"href":"/articles","children":"コラム"}],[" > ",["$","$L3",null,{"href":"/topics/kojin","children":"個人事業主・フリーランス"}]]," > ",["$","span",null,{"className":"text-gray-600","children":["銀行融資の担保とは｜担保にできる資産、抵当権と根抵当権の違い","..."]}]]}],["$","p",null,{"className":"page-label mb-3","children":"個人事業主・フリーランス"}],["$","h1",null,{"className":"text-[23px] sm:text-[30px] font-bold text-ink leading-[1.5] tracking-[0.01em] mb-5","children":"銀行融資の担保とは｜担保にできる資産、抵当権と根抵当権の違い、企業価値担保権"}],["$","div",null,{"className":"flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-gray-500","children":[["$","span",null,{"className":"num","children":["更新日: ","2026年12月16日"]}],["$","span",null,{"className":"bg-white border border-line text-ink/80 text-xs font-medium px-2.5 py-0.5 rounded-sm","children":"銀行 担保, 銀行融資 担保, 抵当権 根抵当権 違い, 企業価値担保権"}]]}],false]}]}],["$","main",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 pb-10","children":[["$","article",null,{"children":[false,null,["$","div",null,{"className":"prose prose-gray max-w-none prose-headings:text-gray-900 prose-headings:font-bold prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:pb-2 prose-h2:border-b prose-h2:border-gray-200 prose-h3:text-lg prose-h3:mt-8 prose-h3:mb-3 prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-4 prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-gray-900 prose-ul:my-4 prose-li:text-gray-700 prose-table:border-collapse prose-th:bg-gray-100 prose-th:p-3 prose-td:p-3 prose-td:border prose-td:border-gray-200 prose-blockquote:border-l-4 prose-blockquote:border-blue-400 prose-blockquote:bg-blue-50 prose-blockquote:p-4 prose-blockquote:rounded-r-lg prose-hr:my-8","dangerouslySetInnerHTML":{"__html":"$4"}}]]}],false,"$L5","$L6",false,false,"$L7","$L8"]}],"$L9","$La","$Lb","$Lc"]}],["$Ld"],"$Le"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"m_PRLB1AgY-nKQv2n02qM"}
+5:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-5","children":"おすすめファクタリング会社"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L3","jtc",{"href":"/companies/jtc","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"JTC"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","1.2%〜10%"," ／ ","最短即日"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L3","yen-today",{"href":"/companies/yen-today","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"¥Today（エントゥデイ）"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","要見積もり"," ／ ","審査後最短30分"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L3","no1",{"href":"/companies/no1","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"株式会社No.1"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","0.5%〜15%"," ／ ","最短30分"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}]]}]]}]
+6:["$","div",null,{"className":"mt-12 bg-[#1B3A5C] rounded-md p-8 text-white text-center","children":[["$","h2",null,{"className":"text-xl font-bold mb-3","children":"条件に合うファクタリング会社を診断できます"}],["$","p",null,{"className":"text-blue-200 mb-6 text-sm","children":"いくつかの質問に回答すると、条件に合うファクタリング会社を表示します"}],["$","$L3",null,{"href":"/#diagnosis","className":"inline-block bg-cta text-white px-8 py-3 rounded-md font-bold text-sm hover:bg-cta-hover transition","children":"無料診断を始める →"}]]}]
+7:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-4","children":"関連記事"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L3","article-kojin-shikin-chotatsu",{"href":"/articles/article-kojin-shikin-chotatsu","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"個人事業主 資金調達, 個人事業主 融資"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"個人事業主の資金調達と融資｜公庫・制度融資・共済・補助金・売掛金を書類で比べる"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-sogyo-yushi",{"href":"/articles/article-sogyo-yushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"創業融資, 開業資金, 制度融資"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"創業融資と開業資金｜日本公庫・自治体の制度融資の条件と必要額の見積もり方"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-sogyo-shikin-chotatsu",{"href":"/articles/article-sogyo-shikin-chotatsu","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"創業 資金調達, 創業期 資金調達, 創業 出資 借入 違い, 会社設立 資本金 資金調達"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"創業の資金調達｜法人の借入と出資の違い、持株比率と資本金の決め方"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-kariire-risoku-keisan",{"href":"/articles/article-kariire-risoku-keisan","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"借入 利息 計算, 借入金 利息 計算方法, 融資 利息 計算"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"借入の利息の計算方法｜日割り計算・元金均等と元利均等の違いと利息制限法の上限を試算で確認"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-proper-yushi",{"href":"/articles/article-proper-yushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"プロパー融資, プロパー融資 とは, プロパー融資 保証協会 違い"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"プロパー融資とは｜保証付き融資との違い・向いている会社と審査で見られる点"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-touza-kashikoshi",{"href":"/articles/article-touza-kashikoshi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":["$Lf","$L10","$L11"]}]]}]]}]
+8:["$","div",null,{"className":"mt-8 text-center space-x-6","children":[["$","$L3",null,{"href":"/topics/kojin","className":"text-[#1B3A5C] hover:underline text-sm font-medium transition","children":["個人事業主・フリーランス","の記事一覧を見る →"]}],["$","$L3",null,{"href":"/articles","className":"text-gray-500 hover:text-gray-700 text-sm transition","children":"← コラム一覧に戻る"}]]}]
+9:["$","footer",null,{"className":"bg-ink text-white py-12 mt-16 border-t border-white/10","children":["$","div",null,{"className":"container mx-auto px-4 max-w-6xl","children":[["$","div",null,{"className":"grid md:grid-cols-4 gap-8 mb-8","children":[["$","div",null,{"children":[["$","div",null,{"className":"flex items-center gap-2.5 mb-4","children":[["$","img",null,{"src":"/images/logo-88.webp","alt":"ファクタリング比較ナビ ロゴ","className":"w-11 h-11","width":"44","height":"44"}],["$","span",null,{"className":"text-lg font-bold text-white","children":"ファクタリング比較ナビ"}]]}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed","children":"法人・個人事業主向けのファクタリング会社を、手数料・審査・入金スピードの観点から比較する情報サイトです。各社の公式サイトで公開されている情報をもとに掲載しています。"}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"サイトマップ"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L3",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"ランキング"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#comparison","className":"text-blue-100/80 hover:text-white transition","children":"比較表"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#diagnosis","className":"text-blue-100/80 hover:text-white transition","children":"診断ツール"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/fees","className":"text-blue-100/80 hover:text-white transition","children":"手数料比較"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles","className":"text-blue-100/80 hover:text-white transition","children":"コラム"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/kiso","className":"text-blue-100/80 hover:text-white transition","children":"基礎知識・審査・法律"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/hikaku","className":"text-blue-100/80 hover:text-white transition","children":"比較・おすすめ"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/gyoushu","className":"text-blue-100/80 hover:text-white transition","children":"業種別ファクタリング"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/kojin","className":"text-blue-100/80 hover:text-white transition","children":"個人事業主・フリーランス"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/guide/trouble/","className":"text-blue-100/80 hover:text-white transition","children":"トラブル・法務ガイド"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#faq","className":"text-blue-100/80 hover:text-white transition","children":"よくある質問"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/about/","className":"text-blue-100/80 hover:text-white transition","children":"運営者情報"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"人気コラム"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-toha","className":"text-blue-100/80 hover:text-white transition","children":"ファクタリングとは？"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-merit-demerit","className":"text-blue-100/80 hover:text-white transition","children":"メリット・デメリット"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/fees/","className":"text-blue-100/80 hover:text-white transition","children":"手数料の相場・比較"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"おすすめ15選"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-sokujitsu","className":"text-blue-100/80 hover:text-white transition","children":"即日対応15選"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-kuchikomi","className":"text-blue-100/80 hover:text-white transition","children":"口コミ・評判"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"お問い合わせ"}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed mb-4","children":"掲載内容に関するご質問・ご指摘は、こちらからお問い合わせください。"}],["$","$L3",null,{"href":"/#contact","className":"inline-block border border-white/40 text-white px-6 py-2.5 rounded-md font-bold text-sm hover:bg-white/10 transition","children":"お問い合わせ"}]]}]]}],["$","div",null,{"className":"border-t border-white/15 pt-6 pb-2","children":["$","div",null,{"className":"flex flex-wrap justify-center gap-4 text-sm","children":[["$","$L3",null,{"href":"/terms/","className":"text-blue-100/80 hover:text-white transition","children":"利用規約"}],"$L12","$L13","$L14","$L15"]}]}],"$L16"]}]}]
+a:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://corp-factoring.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"コラム\",\"item\":\"https://corp-factoring.com/articles/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"個人事業主・フリーランス\",\"item\":\"https://corp-factoring.com/topics/kojin/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"銀行融資の担保とは｜担保にできる資産、抵当権と根抵当権の違い、企業価値担保権\",\"item\":\"https://corp-factoring.com/articles/article-ginkou-tanpo/\"}]}"}}]
+b:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"銀行融資の担保とは｜担保にできる資産、抵当権と根抵当権の違い、企業価値担保権\",\"description\":\"銀行融資の担保とは｜担保にできる資産、抵当権と根抵当権の違い、企業価値担保権について、公式情報や公的資料をもとに解説しています。\",\"datePublished\":\"2026-12-16\",\"dateModified\":\"2026-12-16\",\"author\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com/about\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://corp-factoring.com/images/logo.png\"}},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://corp-factoring.com/articles/article-ginkou-tanpo\"}}"}}]
+c:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"担保の評価額はどのように決まりますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"金融機関が、財産の時価に一定の割合を掛けるなどして決めます。割合は金融機関や財産によって異なるため、相談時に評価額と融資できる額の両方を確認してください。\"}},{\"@type\":\"Question\",\"name\":\"担保と保証人の違いは何ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"担保は財産から回収する方法、保証人は別の人や会社に返済の義務を負ってもらう方法です。両方を求められる場合もあります。\"}},{\"@type\":\"Question\",\"name\":\"返済が遅れたら、すぐに担保を処分されますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"契約の内容によります。延滞が続くと期限の利益を失い、残りの借入の一括返済を求められ、その後に競売などの手続きに進む流れが一般的です。遅れる見込みになった時点で、延滞の前に銀行に相談してください。\"}},{\"@type\":\"Question\",\"name\":\"担保に入れた不動産は売却できますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"抵当権が付いていても所有者は売却できますが、買主は抵当権のない状態を求めるのが通常です。売却代金で返済し、抹消の手続きを同時に行う方法を銀行と打ち合わせます。\"}}]}"}}]
+d:["$","script","script-0",{"src":"/_next/static/chunks/16pabsu137r7v.js","async":true}]
+e:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+f:["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"当座貸越, 当座貸越 とは, 当座貸越 金利"}]
+10:["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"当座貸越とは｜仕組みと金利の平均・手形貸付や証書貸付との違い・保証制度の要件"}]
+11:["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]
+12:["$","span",null,{"className":"text-white/30","children":"|"}]
+13:["$","$L3",null,{"href":"/privacy/","className":"text-blue-100/80 hover:text-white transition","children":"プライバシーポリシー"}]
+14:["$","span",null,{"className":"text-white/30","children":"|"}]
+15:["$","$L3",null,{"href":"/content-policy/","className":"text-blue-100/80 hover:text-white transition","children":"記事の制作ポリシー"}]
+16:["$","div",null,{"className":"border-t border-white/15 pt-6 text-center","children":["$","p",null,{"className":"text-blue-100/80 text-sm","children":"© 2026 ファクタリング比較ナビ. All rights reserved."}]}]
+19:null

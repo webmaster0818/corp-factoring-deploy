@@ -1,0 +1,228 @@
+1:"$Sreact.fragment"
+2:I[70119,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],"Header"]
+3:I[522016,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],""]
+17:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+:HL["/images/logo-88.webp","image"]
+4:T32bd,<p>貸倒引当金とは、売掛金・貸付金などの金銭債権が将来回収できなくなる損失に備えて、その見込額を費用として計上し、資産の部で債権から控除する形で表示する勘定です（<a href="https://laws.e-gov.go.jp/law/418M60000010013">会社計算規則78条</a>。債権の金額から直接控除して残高だけを表示する方法も認められています）。</p>
+<p>法人税では、貸倒引当金への繰入額を損金にできる法人が限られています。資本金1億円以下の普通法人（大法人の完全支配関係にある法人などを除く）、公益法人等・協同組合等、人格のない社団等、銀行・保険会社などです（法人税法52条1項）。中小法人は、過去の貸倒れの実績で計算する方法に代えて、業種ごとの<strong>法定繰入率</strong>で計算することもできます（租税特別措置法57条の9）。</p>
+<p>この記事では、法人税法・租税特別措置法（e-Gov法令検索）と国税庁のタックスアンサーをもとに、繰り入れの計算の考え方と対象になる債権を説明します（2026年12月14日確認）。</p>
+<hr>
+<h2>法人税で貸倒引当金を繰り入れできる法人</h2>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>主な内容</th>
+<th>根拠</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>中小法人等</td>
+<td>資本金または出資金の額が1億円以下の普通法人（投資法人・特定目的会社、大法人の完全支配関係にある法人、大通算法人などを除く）、資本または出資を有しない法人</td>
+<td>法人税法52条1項1号イ</td>
+</tr>
+<tr>
+<td>公益法人等・協同組合等</td>
+<td>公益法人等、協同組合等</td>
+<td>同号ロ</td>
+</tr>
+<tr>
+<td>人格のない社団等</td>
+<td>人格のない社団等</td>
+<td>同号ハ</td>
+</tr>
+<tr>
+<td>金融機関等</td>
+<td>銀行・保険会社、これらに準ずる法人</td>
+<td>同項2号</td>
+</tr>
+<tr>
+<td>一定の金融取引を行う法人</td>
+<td>リース資産の対価の債権など、金融に関する取引の金銭債権を持つ法人（対象の債権が限られる）</td>
+<td>同項3号</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://laws.e-gov.go.jp/law/340AC0000000034">法人税法52条</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5501.htm">国税庁 タックスアンサー No.5501</a>（2026年12月14日確認）</p>
+<p>上の表に当たらない法人（資本金1億円を超える一般の事業会社など）は、会計上で貸倒引当金を計上していても、法人税の計算では繰入額を損金にできません。確定申告書に繰入額の損金算入に関する明細を記載することも要件です（法人税法52条3項）。繰り入れて損金に算入した金額は、翌事業年度に益金に算入します（同条10項）。</p>
+<hr>
+<h2>個別評価と一括評価の違い</h2>
+<p>貸倒引当金の繰入限度額は、<strong>個別評価金銭債権</strong>と<strong>一括評価金銭債権</strong>に分けて計算します（国税庁 タックスアンサー No.5501）。</p>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>対象</th>
+<th>繰入限度額の考え方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>個別評価金銭債権</td>
+<td>更生計画認可の決定で弁済が猶予された債権など、政令で定める事実が生じて一部に損失が見込まれる債権</td>
+<td>取立てや弁済の見込みがないと認められる部分の金額を基礎に、政令で定める方法で計算</td>
+</tr>
+<tr>
+<td>一括評価金銭債権</td>
+<td>売掛金・貸付金その他これらに準ずる金銭債権のうち、個別評価金銭債権を除いたもの</td>
+<td>期末の帳簿価額の合計額 × 貸倒実績率（原則）。中小法人等は法定繰入率も選べる</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://laws.e-gov.go.jp/law/340AC0000000034">法人税法52条1項・2項</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5501.htm">国税庁 タックスアンサー No.5501</a>（2026年12月14日確認）</p>
+<p>原則の貸倒実績率は、過去3年間の貸倒損失の発生額をもとに計算し、小数点以下4位未満を切り上げます（国税庁 タックスアンサー No.5501）。</p>
+<hr>
+<h2>中小法人の法定繰入率</h2>
+<p>中小法人等は、一括評価金銭債権の帳簿価額の合計額に、主たる事業ごとの割合を掛けた金額を繰入限度額とすることができます。</p>
+<table>
+<thead>
+<tr>
+<th>主たる事業</th>
+<th>法定繰入率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>卸売業および小売業（飲食店業・料理店業を含み、割賦販売小売業を除く）</td>
+<td>1,000分の10</td>
+</tr>
+<tr>
+<td>製造業（電気業・ガス業・熱供給業・水道業・修理業を含む）</td>
+<td>1,000分の8</td>
+</tr>
+<tr>
+<td>金融業および保険業</td>
+<td>1,000分の3</td>
+</tr>
+<tr>
+<td>割賦販売小売業、包括信用購入あっせん業、個別信用購入あっせん業</td>
+<td>1,000分の7</td>
+</tr>
+<tr>
+<td>上記以外の事業</td>
+<td>1,000分の6</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://laws.e-gov.go.jp/law/332CO0000000043">租税特別措置法施行令33条の7第4項</a>、<a href="https://laws.e-gov.go.jp/law/332AC0000000026">租税特別措置法57条の9</a>、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5501.htm">国税庁 タックスアンサー No.5501</a>（2026年12月14日確認）</p>
+<p>国税庁によると、割賦販売小売業等の1,000分の7は令和3年4月1日以後に開始した事業年度の割合で、それより前に開始した事業年度は1,000分の13です。また、前3事業年度の所得金額の年平均額が15億円を超える法人などの「適用除外事業者」は、法定繰入率を使えません。</p>
+<h3>計算例</h3>
+<p>卸売業の中小法人で、期末の一括評価金銭債権が5,000万円の場合、法定繰入率による繰入限度額は次のとおりです。</p>
+<p>5,000万円 × 10/1,000 ＝ 50万円</p>
+<p>金額は計算の方法を示すための仮の数字です。債務者から受け入れた保証金などがあり、実質的に債権とみられない部分がある場合は、その金額を差し引いて計算します（租税特別措置法施行令33条の7第2項）。実際の計算は税理士にご確認ください。</p>
+<hr>
+<h2>一括評価の対象になる債権・ならない債権</h2>
+<table>
+<thead>
+<tr>
+<th>対象になる主なもの</th>
+<th>対象にならない主なもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>売掛金、貸付金</td>
+<td>預貯金とその未収利子、未収配当</td>
+</tr>
+<tr>
+<td>未収の譲渡代金・加工料・請負金・手数料・地代家賃などで益金に算入されたもの</td>
+<td>保証金、敷金、預け金</td>
+</tr>
+<tr>
+<td>他人のために立替払をした立替金</td>
+<td>手付金、前渡金</td>
+</tr>
+<tr>
+<td>保証債務を履行した場合の求償権</td>
+<td>前払給料・概算払旅費など、将来精算される費用の仮払金</td>
+</tr>
+<tr>
+<td>売掛金などの代わりに受け取った手形で、裏書譲渡（割引を含む）したもの（注記などで金額が確認できる場合）</td>
+<td>仕入割戻しの未収金</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5500.htm">国税庁 タックスアンサー No.5500</a>（2026年12月14日確認。表は主な項目の抜粋です）</p>
+<p>完全支配関係がある他の法人に対する金銭債権も、対象から除かれます（法人税法52条9項2号）。</p>
+<hr>
+<h2>貸倒引当金と貸倒損失の違い</h2>
+<p>貸倒引当金は「まだ回収できるかもしれないが、損失が見込まれる」段階の見込額です。これに対して<strong>貸倒損失</strong>は、実際に回収できなくなった債権を損金にする処理です。国税庁の法人税基本通達9-6-1から9-6-3は、貸倒れとして扱う場面を次のように定めています。</p>
+<table>
+<thead>
+<tr>
+<th>場面</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>法律上の切捨て（9-6-1）</td>
+<td>更生計画・再生計画の認可、特別清算の協定の認可などで切り捨てられた金額、書面で明らかにした債務免除額など</td>
+</tr>
+<tr>
+<td>全額が回収できないことが明らか（9-6-2）</td>
+<td>債務者の資産状況・支払能力からみて全額が回収できない場合。担保物は処分した後</td>
+</tr>
+<tr>
+<td>取引停止後1年以上など（9-6-3）</td>
+<td>継続取引の債務者との取引を停止してから1年以上経過した売掛債権など（備忘価額を残す）</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://www.nta.go.jp/law/tsutatsu/kihon/hojin/09/09_06_01.htm">国税庁 法人税基本通達 第9章第6節第1款</a>（2026年12月14日確認）</p>
+<p>回収の手順と貸倒損失の詳しい扱いは<a href="/articles/article-urikakekin-kaishu-funou/">売掛金が回収不能になったときの対処</a>で説明しています。</p>
+<hr>
+<h2>ファクタリングで売った売掛金の扱い</h2>
+<p>ファクタリングで売却した売掛金は、自社の債権ではなくなるため、売却した後は自社の一括評価金銭債権には含まれないのが一般的な扱いです。償還請求権のない契約であれば、売掛先が払えなくなったときの損失は買い取った会社が負担します。償還請求権のある契約では、自社が支払を求められる可能性が残るため、処理は契約の内容によって変わります。契約書の条項を税理士と一緒に確認してください。</p>
+<p>売掛先の倒産に備える方法は<a href="/articles/article-factoring-vs-shinyou-hoken/">ファクタリングと取引信用保険の違い</a>と<a href="/articles/article-factoring-shoufuri/">償還請求権とは</a>をご覧ください。</p>
+<hr>
+<h2>よくある質問</h2>
+<p><strong>Q: 資本金1億円を超える会社は貸倒引当金を計上できませんか？</strong>
+A: 会計上の計上は会計基準に従って行います。法人税法52条で繰入額を損金に算入できる法人に当たらない場合は、法人税の計算上、繰入額を損金にできません（申告書で加算します）。</p>
+<p><strong>Q: 法定繰入率と貸倒実績率は、どちらを使えばよいですか？</strong>
+A: 中小法人等は、両方の方法で計算して、繰入限度額が大きい方を選ぶことができます。実際に選ぶ方法は税理士にご確認ください。</p>
+<p><strong>Q: 貸倒引当金は毎年計算し直しますか？</strong>
+A: はい。損金に算入した繰入額は翌事業年度に益金に算入し（法人税法52条10項）、その事業年度末の債権の額で改めて繰入額を計算します（洗替え）。</p>
+<p><strong>Q: 個人事業主も貸倒引当金を使えますか？</strong>
+A: 個人事業主は所得税法の規定によります。この記事は法人税の取扱いを説明しています。個人の場合は国税庁の所得税の案内または税理士にご確認ください。</p>
+<hr>
+<h2>出典</h2>
+<ul>
+<li><a href="https://laws.e-gov.go.jp/law/340AC0000000034">e-Gov法令検索 法人税法52条</a></li>
+<li><a href="https://laws.e-gov.go.jp/law/332AC0000000026">e-Gov法令検索 租税特別措置法57条の9</a>・<a href="https://laws.e-gov.go.jp/law/332CO0000000043">同施行令33条の7</a></li>
+<li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5500.htm">国税庁 タックスアンサー No.5500</a>・<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5501.htm">No.5501</a></li>
+<li><a href="https://www.nta.go.jp/law/tsutatsu/kihon/hojin/09/09_06_01.htm">国税庁 法人税基本通達 第9章第6節第1款</a></li>
+</ul>
+<p>いずれも2026年12月14日確認。</p>
+<hr>
+<h2>関連記事</h2>
+<ul>
+<li><a href="/articles/article-urikakekin-kaishu-funou/">売掛金が回収不能になったときの対処</a></li>
+<li><a href="/articles/article-uketori-tegata/">受取手形とは｜仕訳・割引や裏書の処理</a></li>
+<li><a href="/articles/article-factoring-kanjokamoku/">ファクタリングの勘定科目・仕訳方法</a></li>
+<li><a href="/articles/article-tokubetsu-seisan/">特別清算とは｜破産との違い</a></li>
+<li><a href="/articles/article-furyou-saiken/">不良債権とは</a></li>
+<li><a href="/articles/article-urikakekin-nenreihyo/">売掛金年齢表の作り方</a></li>
+</ul>
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-gray-50","children":[["$","$L2",null,{}],["$","header",null,{"className":"page-head","children":["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-4 pb-9 sm:pb-11","children":[["$","nav",null,{"className":"crumbs mb-7","children":[["$","$L3",null,{"href":"/","children":"ホーム"}]," > ",["$","$L3",null,{"href":"/articles","children":"コラム"}],[" > ",["$","$L3",null,{"href":"/topics/kiso","children":"基礎知識・審査・法律"}]]," > ",["$","span",null,{"className":"text-gray-600","children":["貸倒引当金とは｜法人税で繰り入れできる法人・法定繰入率・対象","..."]}]]}],["$","p",null,{"className":"page-label mb-3","children":"基礎知識・審査・法律"}],["$","h1",null,{"className":"text-[23px] sm:text-[30px] font-bold text-ink leading-[1.5] tracking-[0.01em] mb-5","children":"貸倒引当金とは｜法人税で繰り入れできる法人・法定繰入率・対象になる債権"}],["$","div",null,{"className":"flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-gray-500","children":[["$","span",null,{"className":"num","children":["更新日: ","2026年12月14日"]}],["$","span",null,{"className":"bg-white border border-line text-ink/80 text-xs font-medium px-2.5 py-0.5 rounded-sm","children":"貸倒引当金, 貸倒引当金 法定繰入率, 貸倒引当金 中小法人"}]]}],false]}]}],["$","main",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 pb-10","children":[["$","article",null,{"children":[false,null,["$","div",null,{"className":"prose prose-gray max-w-none prose-headings:text-gray-900 prose-headings:font-bold prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:pb-2 prose-h2:border-b prose-h2:border-gray-200 prose-h3:text-lg prose-h3:mt-8 prose-h3:mb-3 prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-4 prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-gray-900 prose-ul:my-4 prose-li:text-gray-700 prose-table:border-collapse prose-th:bg-gray-100 prose-th:p-3 prose-td:p-3 prose-td:border prose-td:border-gray-200 prose-blockquote:border-l-4 prose-blockquote:border-blue-400 prose-blockquote:bg-blue-50 prose-blockquote:p-4 prose-blockquote:rounded-r-lg prose-hr:my-8","dangerouslySetInnerHTML":{"__html":"$4"}}]]}],false,"$L5","$L6",false,false,"$L7","$L8"]}],"$L9","$La","$Lb","$Lc"]}],["$Ld"],"$Le"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"m_PRLB1AgY-nKQv2n02qM"}
+5:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-5","children":"おすすめファクタリング会社"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L3","wit",{"href":"/companies/wit","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"ウィット"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","要見積もり"," ／ ","最短2時間"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L3","kensetsukun",{"href":"/companies/kensetsukun","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"けんせつくん"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","2%〜（上限は要問い合わせ）"," ／ ","最短2時間"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L3","factors",{"href":"/companies/factors","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"ファクターズ"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","要見積もり"," ／ ","最短4時間"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}]]}]]}]
+6:["$","div",null,{"className":"mt-12 bg-[#1B3A5C] rounded-md p-8 text-white text-center","children":[["$","h2",null,{"className":"text-xl font-bold mb-3","children":"条件に合うファクタリング会社を診断できます"}],["$","p",null,{"className":"text-blue-200 mb-6 text-sm","children":"いくつかの質問に回答すると、条件に合うファクタリング会社を表示します"}],["$","$L3",null,{"href":"/#diagnosis","className":"inline-block bg-cta text-white px-8 py-3 rounded-md font-bold text-sm hover:bg-cta-hover transition","children":"無料診断を始める →"}]]}]
+7:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-4","children":"関連記事"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L3","article-factoring-invoice-mitouroku",{"href":"/articles/article-factoring-invoice-mitouroku","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング インボイス 未登録, ファクタリング 免税事業者, ファクタリング インボイス 影響"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"インボイス未登録でもファクタリングは使える？審査と手数料への影響"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-factoring-kanjokamoku",{"href":"/articles/article-factoring-kanjokamoku","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 勘定科目, ファクタリング 仕訳 方法"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"ファクタリングの勘定科目・仕訳方法を解説｜2社間・3社間別パターンあり"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-factoring-kessansho",{"href":"/articles/article-factoring-kessansho","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 決算書 影響"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"ファクタリングは決算書にどのように影響するか｜BS・PL への計上方法と注意点"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-keijo-rieki-minus",{"href":"/articles/article-keijo-rieki-minus","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"経常利益 マイナス, 経常損失, 経常赤字"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"経常利益がマイナスとは｜営業利益との組み合わせで分かる原因と銀行への説明"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-nouzei-shikin",{"href":"/articles/article-nouzei-shikin","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"納税資金, 納税資金 準備, 納税資金 積立, 消費税 中間納付 資金"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"納税資金の準備方法｜法人税・消費税の納付月と中間納付額の計算、積立ての進め方"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-factoring-houjinzei",{"href":"/articles/article-factoring-houjinzei","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":["$Lf","$L10","$L11"]}]]}]]}]
+8:["$","div",null,{"className":"mt-8 text-center space-x-6","children":[["$","$L3",null,{"href":"/topics/kiso","className":"text-[#1B3A5C] hover:underline text-sm font-medium transition","children":["基礎知識・審査・法律","の記事一覧を見る →"]}],["$","$L3",null,{"href":"/articles","className":"text-gray-500 hover:text-gray-700 text-sm transition","children":"← コラム一覧に戻る"}]]}]
+9:["$","footer",null,{"className":"bg-ink text-white py-12 mt-16 border-t border-white/10","children":["$","div",null,{"className":"container mx-auto px-4 max-w-6xl","children":[["$","div",null,{"className":"grid md:grid-cols-4 gap-8 mb-8","children":[["$","div",null,{"children":[["$","div",null,{"className":"flex items-center gap-2.5 mb-4","children":[["$","img",null,{"src":"/images/logo-88.webp","alt":"ファクタリング比較ナビ ロゴ","className":"w-11 h-11","width":"44","height":"44"}],["$","span",null,{"className":"text-lg font-bold text-white","children":"ファクタリング比較ナビ"}]]}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed","children":"法人・個人事業主向けのファクタリング会社を、手数料・審査・入金スピードの観点から比較する情報サイトです。各社の公式サイトで公開されている情報をもとに掲載しています。"}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"サイトマップ"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L3",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"ランキング"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#comparison","className":"text-blue-100/80 hover:text-white transition","children":"比較表"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#diagnosis","className":"text-blue-100/80 hover:text-white transition","children":"診断ツール"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/fees","className":"text-blue-100/80 hover:text-white transition","children":"手数料比較"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles","className":"text-blue-100/80 hover:text-white transition","children":"コラム"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/kiso","className":"text-blue-100/80 hover:text-white transition","children":"基礎知識・審査・法律"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/hikaku","className":"text-blue-100/80 hover:text-white transition","children":"比較・おすすめ"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/gyoushu","className":"text-blue-100/80 hover:text-white transition","children":"業種別ファクタリング"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/kojin","className":"text-blue-100/80 hover:text-white transition","children":"個人事業主・フリーランス"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/guide/trouble/","className":"text-blue-100/80 hover:text-white transition","children":"トラブル・法務ガイド"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#faq","className":"text-blue-100/80 hover:text-white transition","children":"よくある質問"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/about/","className":"text-blue-100/80 hover:text-white transition","children":"運営者情報"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"人気コラム"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-toha","className":"text-blue-100/80 hover:text-white transition","children":"ファクタリングとは？"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-merit-demerit","className":"text-blue-100/80 hover:text-white transition","children":"メリット・デメリット"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/fees/","className":"text-blue-100/80 hover:text-white transition","children":"手数料の相場・比較"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"おすすめ15選"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-sokujitsu","className":"text-blue-100/80 hover:text-white transition","children":"即日対応15選"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-kuchikomi","className":"text-blue-100/80 hover:text-white transition","children":"口コミ・評判"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"お問い合わせ"}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed mb-4","children":"掲載内容に関するご質問・ご指摘は、こちらからお問い合わせください。"}],["$","$L3",null,{"href":"/#contact","className":"inline-block border border-white/40 text-white px-6 py-2.5 rounded-md font-bold text-sm hover:bg-white/10 transition","children":"お問い合わせ"}]]}]]}],["$","div",null,{"className":"border-t border-white/15 pt-6 pb-2","children":["$","div",null,{"className":"flex flex-wrap justify-center gap-4 text-sm","children":[["$","$L3",null,{"href":"/terms/","className":"text-blue-100/80 hover:text-white transition","children":"利用規約"}],"$L12","$L13","$L14","$L15"]}]}],"$L16"]}]}]
+a:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://corp-factoring.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"コラム\",\"item\":\"https://corp-factoring.com/articles/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"基礎知識・審査・法律\",\"item\":\"https://corp-factoring.com/topics/kiso/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"貸倒引当金とは｜法人税で繰り入れできる法人・法定繰入率・対象になる債権\",\"item\":\"https://corp-factoring.com/articles/article-kashidaore-hikiatekin/\"}]}"}}]
+b:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"貸倒引当金とは｜法人税で繰り入れできる法人・法定繰入率・対象になる債権\",\"description\":\"貸倒引当金とは｜法人税で繰り入れできる法人・法定繰入率・対象になる債権について、公式情報や公的資料をもとに解説しています。\",\"datePublished\":\"2026-12-14\",\"dateModified\":\"2026-12-14\",\"author\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com/about\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://corp-factoring.com/images/logo.png\"}},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://corp-factoring.com/articles/article-kashidaore-hikiatekin\"}}"}}]
+c:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"資本金1億円を超える会社は貸倒引当金を計上できませんか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"会計上の計上は会計基準に従って行います。法人税法52条で繰入額を損金に算入できる法人に当たらない場合は、法人税の計算上、繰入額を損金にできません（申告書で加算します）。\"}},{\"@type\":\"Question\",\"name\":\"法定繰入率と貸倒実績率は、どちらを使えばよいですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"中小法人等は、両方の方法で計算して、繰入限度額が大きい方を選ぶことができます。実際に選ぶ方法は税理士にご確認ください。\"}},{\"@type\":\"Question\",\"name\":\"貸倒引当金は毎年計算し直しますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"はい。損金に算入した繰入額は翌事業年度に益金に算入し（法人税法52条10項）、その事業年度末の債権の額で改めて繰入額を計算します（洗替え）。\"}},{\"@type\":\"Question\",\"name\":\"個人事業主も貸倒引当金を使えますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"個人事業主は所得税法の規定によります。この記事は法人税の取扱いを説明しています。個人の場合は国税庁の所得税の案内または税理士にご確認ください。\"}}]}"}}]
+d:["$","script","script-0",{"src":"/_next/static/chunks/16pabsu137r7v.js","async":true}]
+e:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+f:["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 法人税"}]
+10:["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"ファクタリングと法人税の関係｜損金算入の可否と節税効果"}]
+11:["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]
+12:["$","span",null,{"className":"text-white/30","children":"|"}]
+13:["$","$L3",null,{"href":"/privacy/","className":"text-blue-100/80 hover:text-white transition","children":"プライバシーポリシー"}]
+14:["$","span",null,{"className":"text-white/30","children":"|"}]
+15:["$","$L3",null,{"href":"/content-policy/","className":"text-blue-100/80 hover:text-white transition","children":"記事の制作ポリシー"}]
+16:["$","div",null,{"className":"border-t border-white/15 pt-6 text-center","children":["$","p",null,{"className":"text-blue-100/80 text-sm","children":"© 2026 ファクタリング比較ナビ. All rights reserved."}]}]
+19:null

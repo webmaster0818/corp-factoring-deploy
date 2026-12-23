@@ -1,0 +1,341 @@
+1:"$Sreact.fragment"
+2:I[339756,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default"]
+3:I[837457,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default"]
+5:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+9:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"ViewportBoundary"]
+b:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"MetadataBoundary"]
+d:I[168027,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default",1]
+:HL["/_next/static/chunks/06xuf_l9~yhwc.css","style"]
+0:{"P":null,"c":["","articles","article-keiei-safety-kyosai",""],"q":"","i":false,"f":[[["",{"children":["articles",{"children":[["slug","article-keiei-safety-kyosai","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/06xuf_l9~yhwc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0x.73w57rn4ou.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0i.l9589uvx0j.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ja","children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta",null,{"httpEquiv":"Cache-Control","content":"no-cache, no-store, must-revalidate"}],["$","meta",null,{"httpEquiv":"Pragma","content":"no-cache"}],["$","meta",null,{"httpEquiv":"Expires","content":"0"}]]}],["$","body",null,{"className":"antialiased","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com\",\"logo\":\"https://corp-factoring.com/images/logo.png\"}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com\"}"}}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L4",[["$","script","script-0",{"src":"/_next/static/chunks/16pabsu137r7v.js","async":true,"nonce":"$undefined"}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],{},null,false,null]},null,false,"$@8"]},null,false,"$@8"]},null,false,null],["$","$1","h",{"children":[null,["$","$L9",null,{"children":"$La"}],["$","div",null,{"hidden":true,"children":["$","$Lb",null,{"children":["$","$6",null,{"name":"Next.Metadata","children":"$Lc"}]}]}],null]}],false]],"m":"$undefined","G":["$d",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/06xuf_l9~yhwc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"m_PRLB1AgY-nKQv2n02qM"}
+e:[]
+8:"$We"
+f:I[70119,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],"Header"]
+10:I[522016,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],""]
+11:T3901,<p>経営セーフティ共済とは、中小企業倒産防止共済法にもとづき独立行政法人中小企業基盤整備機構（中小機構）が運営する<strong>中小企業倒産防止共済制度</strong>の愛称です。取引先事業者が倒産し、売掛金などの回収が困難になったときに、<strong>無担保・無保証人で、掛金総額の10倍（最高8,000万円）まで共済金を借り入れられます</strong>。掛金は法人の場合は損金、個人事業主の場合は事業所得の必要経費に算入できます。</p>
+<p>制度は昭和53年4月に始まりました。この記事では、中小機構の公式サイトと共済サポートnaviの案内をもとに、加入資格・掛金・借入れの条件・解約手当金を説明します（2026年12月15日確認）。</p>
+<hr>
+<h2>制度の要点</h2>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中小機構の案内</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>運営</td>
+<td>独立行政法人 中小企業基盤整備機構（中小企業倒産防止共済法にもとづく制度）</td>
+</tr>
+<tr>
+<td>共済金の借入れ</td>
+<td>無担保・無保証人。「回収困難となった売掛金債権等の額」と「納付された掛金総額の10倍（最高8,000万円）」のいずれか少ない額</td>
+</tr>
+<tr>
+<td>借入れの時期</td>
+<td>取引先の倒産後、その事業者との取引の確認が済み次第</td>
+</tr>
+<tr>
+<td>掛金月額</td>
+<td>5,000円〜20万円（5,000円単位）。積立は800万円まで</td>
+</tr>
+<tr>
+<td>税務</td>
+<td>法人は損金、個人事業主は事業所得の必要経費に算入できる</td>
+</tr>
+<tr>
+<td>解約手当金</td>
+<td>掛金を12か月以上納めていれば掛金総額の8割以上、40か月以上で掛金全額（12か月未満は掛け捨て）</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://www.smrj.go.jp/kyosai/tkyosai/features/index.html">中小機構「経営セーフティ共済とは 制度の概要」</a>、<a href="https://kyosai-web.smrj.go.jp/tkyosai/know/index.html">共済サポートnavi「経営セーフティ共済の魅力」</a>（2026年12月15日確認）</p>
+<p>令和6年10月1日以降に共済契約を解約して再加入する場合、解約の日から2年を経過する日までの間に支出する掛金は、必要経費または損金の額に算入できません。</p>
+<hr>
+<h2>加入できる事業者</h2>
+<p>加入できるのは、引き続き1年以上事業を行っている中小企業者で、資本金・出資の総額または常時使用する従業員数のどちらかが次の表に該当する会社・個人事業主です（個人事業主は従業員数で判定）。</p>
+<table>
+<thead>
+<tr>
+<th>業種</th>
+<th>資本金の額または出資の総額</th>
+<th>常時使用する従業員数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>製造業、建設業、運輸業、その他の業種</td>
+<td>3億円以下</td>
+<td>300人以下</td>
+</tr>
+<tr>
+<td>卸売業</td>
+<td>1億円以下</td>
+<td>100人以下</td>
+</tr>
+<tr>
+<td>サービス業</td>
+<td>5,000万円以下</td>
+<td>100人以下</td>
+</tr>
+<tr>
+<td>小売業</td>
+<td>5,000万円以下</td>
+<td>50人以下</td>
+</tr>
+<tr>
+<td>ゴム製品製造業（自動車または航空機用タイヤおよびチューブ製造業と工業用ベルト製造業を除く）</td>
+<td>3億円以下</td>
+<td>900人以下</td>
+</tr>
+<tr>
+<td>ソフトウェア業または情報処理サービス業</td>
+<td>3億円以下</td>
+<td>300人以下</td>
+</tr>
+<tr>
+<td>旅館業</td>
+<td>5,000万円以下</td>
+<td>200人以下</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://kyosai-web.smrj.go.jp/tkyosai/entry/index_01.html">共済サポートnavi「経営セーフティ共済の加入資格」</a>（2026年12月15日確認）</p>
+<ul>
+<li>会社は株式会社・特例有限会社・合名会社・合資会社・合同会社・士業法人などが対象です。医療法人・農事組合法人・NPO法人・外国法人等は加入できません</li>
+<li>法人税（個人事業主は所得税）を滞納している方、重複して加入しようとする方などは加入できません</li>
+<li>一般消費者を取引先とする事業者、金融業者、不動産業者など、取引先事業者に対する売掛金債権等が生じない業種は、貸付けの対象とならない場合があります</li>
+</ul>
+<hr>
+<h2>共済金を借り入れるための要件と借入条件</h2>
+<p>共済金の借入れは、<strong>直接の取引先事業者の倒産</strong>によって、売掛金債権や前渡金返還請求権の回収が困難になった場合が対象です。</p>
+<table>
+<thead>
+<tr>
+<th>要件・条件</th>
+<th>中小機構の案内</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>加入期間</td>
+<td>取引先の「倒産」が、加入から6か月以上経過した後に生じたこと</td>
+</tr>
+<tr>
+<td>納付月数</td>
+<td>加入から倒産の事態が生じるまでに、6か月分以上の掛金を納付していること</td>
+</tr>
+<tr>
+<td>請求の期限</td>
+<td>取引先の倒産の事態が生じてから6か月以内に借入手続きをすること</td>
+</tr>
+<tr>
+<td>対象になる倒産</td>
+<td>法的整理（破産・再生・更生・特別清算の申立て）、取引停止処分、私的整理（弁護士等による支払停止の通知）、でんさいネットの取引停止処分、災害による不渡り、災害によるでんさいの支払不能、特定非常災害による支払不能</td>
+</tr>
+<tr>
+<td>対象にならない例</td>
+<td>夜逃げ</td>
+</tr>
+<tr>
+<td>利子</td>
+<td>無利子。ただし借入金額の10分の1に相当する額が、納付した掛金から控除され、その掛金の権利が消滅する</td>
+</tr>
+<tr>
+<td>償還期間（6か月の据置期間を含む）</td>
+<td>5,000万円未満は5年（54回均等分割）、5,000万円以上6,500万円未満は6年（66回）、6,500万円以上8,000万円以下は7年（78回）</td>
+</tr>
+<tr>
+<td>違約金</td>
+<td>償還期日までに償還しなかったときは年14.6%</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://kyosai-web.smrj.go.jp/customer/tkyosai/loan/index.html">共済サポートnavi「共済金の借入れについて」</a>、<a href="https://kyosai-web.smrj.go.jp/customer/tkyosai/loan/index_03.html">同「共済金の借入条件」</a>（2026年12月15日確認）</p>
+<p>被害額に含まれるのは、倒産した取引先との商品・役務の取引で生じた売掛金債権と前渡金返還請求権です。一般消費者に対する債権、貸付金債権、融通手形にもとづく債権、不動産の賃貸借にもとづく債権は含まれません。倒産した取引先に買掛金などの債務がある場合は、被害額と相殺されます。</p>
+<p>借入請求額が少額で、50万円と月間の総取引額の20%のいずれにも達しない場合などは、借入れできません。請求後には取引事実や被害額を確認する審査があり、審査の結果、借入れできない場合もあります。取引先の倒産時に売掛金をどう扱うかは<a href="/articles/article-factoring-urikakesaki-tousan/">売掛先が倒産したときのファクタリング</a>もご覧ください。</p>
+<hr>
+<h2>取引先が倒産していなくても使える一時貸付金</h2>
+<p>一時貸付金は、取引先が倒産していなくても、共済契約者が臨時に事業資金を必要とする場合に借り入れられる制度です。</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中小機構の案内</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>借入限度額</td>
+<td>機構解約時に支払われる解約手当金の95%の範囲内</td>
+</tr>
+<tr>
+<td>借入額</td>
+<td>限度額の範囲内で30万円以上・5万円単位</td>
+</tr>
+<tr>
+<td>使途</td>
+<td>事業資金（運転資金、設備資金）</td>
+</tr>
+<tr>
+<td>借入期間・返済</td>
+<td>1年・期限一括償還（同額・減額・増額の借換が可能）</td>
+</tr>
+<tr>
+<td>利率</td>
+<td>金融情勢等により変動（令和6年4月1日時点は年0.9%）。利息は借入時に一括前払い</td>
+</tr>
+<tr>
+<td>利用できる方</td>
+<td>加入後12か月を経過し、納付月数が12か月以上の方</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://kyosai-web.smrj.go.jp/customer/tkyosai/tmploan/index.html">共済サポートnavi「一時貸付金制度」</a>（2026年12月15日確認）</p>
+<p>一時貸付金の利用中に共済金の借入れを受けると、共済金の貸付額から一時貸付金の額が差し引かれます。</p>
+<hr>
+<h2>掛金の納付と税務</h2>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>中小機構の案内</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>納付方法</td>
+<td>毎月27日（土・日・祝日の場合は翌営業日）に口座振替。前納もできる</td>
+</tr>
+<tr>
+<td>増額・減額</td>
+<td>5,000円単位で増減できる（減額には一定の理由が必要）</td>
+</tr>
+<tr>
+<td>掛止め</td>
+<td>掛金総額が掛金月額の40倍以上に達している場合、払込みを止められる</td>
+</tr>
+<tr>
+<td>前納の税務</td>
+<td>前納の期間が1年以内なら、支払った日の属する年分（事業年度）の必要経費または損金に算入できる</td>
+</tr>
+<tr>
+<td>申告の手続き（法人）</td>
+<td>「特定の基金に対する負担金等の損金算入に関する明細書」と「適用額明細書」を確定申告書に添付する</td>
+</tr>
+<tr>
+<td>個人事業の注意</td>
+<td>事業所得以外の収入（不動産所得等）の必要経費には算入できない</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://kyosai-web.smrj.go.jp/customer/tkyosai/installment/index.html">共済サポートnavi「経営セーフティ共済の掛金」</a>（2026年12月15日確認）</p>
+<hr>
+<h2>解約手当金の支給率</h2>
+<p>解約手当金は、掛金納付月数に応じて、掛金総額に次の支給率を掛けた額です。</p>
+<table>
+<thead>
+<tr>
+<th>掛金を納付した月数</th>
+<th>任意解約</th>
+<th>みなし解約</th>
+<th>機構解約</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1か月〜11か月</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>12か月〜23か月</td>
+<td>80%</td>
+<td>85%</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>24か月〜29か月</td>
+<td>85%</td>
+<td>90%</td>
+<td>80%</td>
+</tr>
+<tr>
+<td>30か月〜35か月</td>
+<td>90%</td>
+<td>95%</td>
+<td>85%</td>
+</tr>
+<tr>
+<td>36か月〜39か月</td>
+<td>95%</td>
+<td>100%</td>
+<td>90%</td>
+</tr>
+<tr>
+<td>40か月〜</td>
+<td>100%</td>
+<td>100%</td>
+<td>95%</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://kyosai-web.smrj.go.jp/customer/tkyosai/cancellation/index.html">共済サポートnavi「共済契約の解約」</a>（2026年12月15日確認）</p>
+<p>みなし解約は、共済契約者の死亡・解散・事業の全部譲渡などの場合です。機構解約は、掛金を12か月分以上滞納したときなどに中小機構が行う解約です。掛金総額からは、共済金貸付額の10分の1に相当する額などが差し引かれます。</p>
+<hr>
+<h2>よくある質問</h2>
+<p><strong>Q: 経営セーフティ共済で借りられるのはいくらまでですか？</strong>
+A: 回収困難となった売掛金債権等の額と、掛金総額（前納掛金を除く）の10倍に相当する額のいずれか少ない額の範囲内です。すでに借り入れている共済金の残高を含めて8,000万円が限度です。</p>
+<p><strong>Q: 加入してすぐに取引先が倒産した場合も借りられますか？</strong>
+A: 取引先の倒産が加入から6か月以上経過した後に生じ、6か月分以上の掛金を納付していることが要件です。この要件を満たさない場合は借り入れられません。</p>
+<p><strong>Q: 共済金の借入れに利息はかかりますか？</strong>
+A: 共済金は無利子です。ただし、借入金額の10分の1に相当する額が納付した掛金から控除され、その掛金の権利は消滅します。</p>
+<p><strong>Q: 取引先が夜逃げした場合は対象になりますか？</strong>
+A: 中小機構の案内では、夜逃げは制度上の取引先事業者の「倒産」に該当しません。</p>
+<p><strong>Q: 解約すると掛金は戻りますか？</strong>
+A: 自己都合の任意解約でも、掛金を12か月以上納めていれば掛金総額の80%以上、40か月以上納めていれば100%の解約手当金を受け取れます。12か月未満は掛け捨てです。</p>
+<hr>
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.smrj.go.jp/kyosai/tkyosai/features/index.html">中小機構「経営セーフティ共済とは 制度の概要」</a></li>
+<li><a href="https://kyosai-web.smrj.go.jp/tkyosai/know/index.html">共済サポートnavi「経営セーフティ共済の魅力」</a></li>
+<li><a href="https://kyosai-web.smrj.go.jp/tkyosai/entry/index_01.html">共済サポートnavi「経営セーフティ共済の加入資格」</a></li>
+<li><a href="https://kyosai-web.smrj.go.jp/customer/tkyosai/loan/index.html">共済サポートnavi「共済金の借入れについて」</a></li>
+<li><a href="https://kyosai-web.smrj.go.jp/customer/tkyosai/loan/index_03.html">共済サポートnavi「共済金の借入条件」</a></li>
+<li><a href="https://kyosai-web.smrj.go.jp/customer/tkyosai/tmploan/index.html">共済サポートnavi「一時貸付金制度」</a></li>
+<li><a href="https://kyosai-web.smrj.go.jp/customer/tkyosai/installment/index.html">共済サポートnavi「経営セーフティ共済の掛金」</a></li>
+<li><a href="https://kyosai-web.smrj.go.jp/customer/tkyosai/cancellation/index.html">共済サポートnavi「共済契約の解約」</a></li>
+</ul>
+<p>2026年12月15日確認。ご利用前に、中小機構の公式サイトにて最新情報をご確認ください。</p>
+<hr>
+<h2>関連記事</h2>
+<ul>
+<li><a href="/articles/article-urikakekin-kaishu-funou/">売掛金が回収不能になったときの対処</a></li>
+<li><a href="/articles/article-factoring-urikakesaki-tousan/">売掛先が倒産したときのファクタリング</a></li>
+<li><a href="/articles/article-kashidaore-hikiatekin/">貸倒引当金とは</a></li>
+<li><a href="/articles/article-shiteki-seiri/">私的整理とは</a></li>
+</ul>
+4:["$","div",null,{"className":"min-h-screen bg-gray-50","children":[["$","$Lf",null,{}],["$","header",null,{"className":"page-head","children":["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-4 pb-9 sm:pb-11","children":[["$","nav",null,{"className":"crumbs mb-7","children":[["$","$L10",null,{"href":"/","children":"ホーム"}]," > ",["$","$L10",null,{"href":"/articles","children":"コラム"}],[" > ",["$","$L10",null,{"href":"/topics/kiso","children":"基礎知識・審査・法律"}]]," > ",["$","span",null,{"className":"text-gray-600","children":["経営セーフティ共済とは｜加入資格・掛金・共済金の借入条件と解","..."]}]]}],["$","p",null,{"className":"page-label mb-3","children":"基礎知識・審査・法律"}],["$","h1",null,{"className":"text-[23px] sm:text-[30px] font-bold text-ink leading-[1.5] tracking-[0.01em] mb-5","children":"経営セーフティ共済とは｜加入資格・掛金・共済金の借入条件と解約手当金を中小機構の案内で確認"}],["$","div",null,{"className":"flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-gray-500","children":[["$","span",null,{"className":"num","children":["更新日: ","2026年12月15日"]}],["$","span",null,{"className":"bg-white border border-line text-ink/80 text-xs font-medium px-2.5 py-0.5 rounded-sm","children":"経営セーフティ共済, 倒産防止共済, 中小企業倒産防止共済"}]]}],false]}]}],["$","main",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 pb-10","children":[["$","article",null,{"children":[false,null,["$","div",null,{"className":"prose prose-gray max-w-none prose-headings:text-gray-900 prose-headings:font-bold prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:pb-2 prose-h2:border-b prose-h2:border-gray-200 prose-h3:text-lg prose-h3:mt-8 prose-h3:mb-3 prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-4 prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-gray-900 prose-ul:my-4 prose-li:text-gray-700 prose-table:border-collapse prose-th:bg-gray-100 prose-th:p-3 prose-td:p-3 prose-td:border prose-td:border-gray-200 prose-blockquote:border-l-4 prose-blockquote:border-blue-400 prose-blockquote:bg-blue-50 prose-blockquote:p-4 prose-blockquote:rounded-r-lg prose-hr:my-8","dangerouslySetInnerHTML":{"__html":"$11"}}]]}],false,"$L12","$L13",false,false,"$L14","$L15"]}],"$L16","$L17","$L18","$L19"]}]
+:HL["/images/logo-88.webp","image"]
+12:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-5","children":"おすすめファクタリング会社"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L10","goodplus",{"href":"/companies/goodplus","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"GoodPlus"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","10%"," ／ ","最短即日（審査最短30分・公式トップ）"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L10","next-one",{"href":"/companies/next-one","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"ネクストワン"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","5%〜10%"," ／ ","最短即日"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L10","kkt",{"href":"/companies/kkt","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"KKT"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","3.7%〜（上限は要問い合わせ）"," ／ ","最短即日"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}]]}]]}]
+13:["$","div",null,{"className":"mt-12 bg-[#1B3A5C] rounded-md p-8 text-white text-center","children":[["$","h2",null,{"className":"text-xl font-bold mb-3","children":"条件に合うファクタリング会社を診断できます"}],["$","p",null,{"className":"text-blue-200 mb-6 text-sm","children":"いくつかの質問に回答すると、条件に合うファクタリング会社を表示します"}],["$","$L10",null,{"href":"/#diagnosis","className":"inline-block bg-cta text-white px-8 py-3 rounded-md font-bold text-sm hover:bg-cta-hover transition","children":"無料診断を始める →"}]]}]
+14:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-4","children":"関連記事"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L10","article-factoring-kaisha-shurui",{"href":"/articles/article-factoring-kaisha-shurui","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 銀行系, ファクタリング 独立系, ファクタリング 上場企業"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"銀行系・独立系・上場企業系のファクタリング会社の違い｜運営会社の確かめ方"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-factoring-yatte-ikenai",{"href":"/articles/article-factoring-yatte-ikenai","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 使い込み, ファクタリング やってはいけない, ファクタリング 架空債権, ファクタリング 請求書 偽造"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"ファクタリングでやってはいけないこと｜架空債権・請求書の偽造・入金の使い込み"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-factoring-jiko-hasan",{"href":"/articles/article-factoring-jiko-hasan","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 自己破産, ファクタリング 倒産, ファクタリング 破産 売掛金"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"ファクタリング利用中に自己破産・倒産したら？売掛金と契約の扱い"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-factoring-shiharai-okure",{"href":"/articles/article-factoring-shiharai-okure","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 払えない, ファクタリング 支払い 遅れ, ファクタリング 滞納"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"ファクタリングの支払いが遅れたら？滞納時に起きることと相談の手順"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-factoring-tasha-riyouchu",{"href":"/articles/article-factoring-tasha-riyouchu","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 他社利用中, ファクタリング 併用, ファクタリング 二重譲渡"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"ファクタリングは他社利用中でも使える？併用・追加利用の条件と二重譲渡の線引き"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-factoring-sashiosae",{"href":"/articles/article-factoring-sashiosae","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":["$L1a","$L1b","$L1c"]}]]}]]}]
+15:["$","div",null,{"className":"mt-8 text-center space-x-6","children":[["$","$L10",null,{"href":"/topics/kiso","className":"text-[#1B3A5C] hover:underline text-sm font-medium transition","children":["基礎知識・審査・法律","の記事一覧を見る →"]}],["$","$L10",null,{"href":"/articles","className":"text-gray-500 hover:text-gray-700 text-sm transition","children":"← コラム一覧に戻る"}]]}]
+16:["$","footer",null,{"className":"bg-ink text-white py-12 mt-16 border-t border-white/10","children":["$","div",null,{"className":"container mx-auto px-4 max-w-6xl","children":[["$","div",null,{"className":"grid md:grid-cols-4 gap-8 mb-8","children":[["$","div",null,{"children":[["$","div",null,{"className":"flex items-center gap-2.5 mb-4","children":[["$","img",null,{"src":"/images/logo-88.webp","alt":"ファクタリング比較ナビ ロゴ","className":"w-11 h-11","width":"44","height":"44"}],["$","span",null,{"className":"text-lg font-bold text-white","children":"ファクタリング比較ナビ"}]]}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed","children":"法人・個人事業主向けのファクタリング会社を、手数料・審査・入金スピードの観点から比較する情報サイトです。各社の公式サイトで公開されている情報をもとに掲載しています。"}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"サイトマップ"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L10",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"ランキング"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#comparison","className":"text-blue-100/80 hover:text-white transition","children":"比較表"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#diagnosis","className":"text-blue-100/80 hover:text-white transition","children":"診断ツール"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/fees","className":"text-blue-100/80 hover:text-white transition","children":"手数料比較"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles","className":"text-blue-100/80 hover:text-white transition","children":"コラム"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/kiso","className":"text-blue-100/80 hover:text-white transition","children":"基礎知識・審査・法律"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/hikaku","className":"text-blue-100/80 hover:text-white transition","children":"比較・おすすめ"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/gyoushu","className":"text-blue-100/80 hover:text-white transition","children":"業種別ファクタリング"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/kojin","className":"text-blue-100/80 hover:text-white transition","children":"個人事業主・フリーランス"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/guide/trouble/","className":"text-blue-100/80 hover:text-white transition","children":"トラブル・法務ガイド"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#faq","className":"text-blue-100/80 hover:text-white transition","children":"よくある質問"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/about/","className":"text-blue-100/80 hover:text-white transition","children":"運営者情報"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"人気コラム"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-toha","className":"text-blue-100/80 hover:text-white transition","children":"ファクタリングとは？"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-merit-demerit","className":"text-blue-100/80 hover:text-white transition","children":"メリット・デメリット"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/fees/","className":"text-blue-100/80 hover:text-white transition","children":"手数料の相場・比較"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"おすすめ15選"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-sokujitsu","className":"text-blue-100/80 hover:text-white transition","children":"即日対応15選"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-kuchikomi","className":"text-blue-100/80 hover:text-white transition","children":"口コミ・評判"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"お問い合わせ"}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed mb-4","children":"掲載内容に関するご質問・ご指摘は、こちらからお問い合わせください。"}],["$","$L10",null,{"href":"/#contact","className":"inline-block border border-white/40 text-white px-6 py-2.5 rounded-md font-bold text-sm hover:bg-white/10 transition","children":"お問い合わせ"}]]}]]}],["$","div",null,{"className":"border-t border-white/15 pt-6 pb-2","children":["$","div",null,{"className":"flex flex-wrap justify-center gap-4 text-sm","children":[["$","$L10",null,{"href":"/terms/","className":"text-blue-100/80 hover:text-white transition","children":"利用規約"}],"$L1d","$L1e","$L1f","$L20"]}]}],"$L21"]}]}]
+17:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://corp-factoring.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"コラム\",\"item\":\"https://corp-factoring.com/articles/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"基礎知識・審査・法律\",\"item\":\"https://corp-factoring.com/topics/kiso/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"経営セーフティ共済とは｜加入資格・掛金・共済金の借入条件と解約手当金を中小機構の案内で確認\",\"item\":\"https://corp-factoring.com/articles/article-keiei-safety-kyosai/\"}]}"}}]
+18:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"経営セーフティ共済とは｜加入資格・掛金・共済金の借入条件と解約手当金を中小機構の案内で確認\",\"description\":\"経営セーフティ共済とは｜加入資格・掛金・共済金の借入条件と解約手当金を中小機構の案内で確認について、公式情報や公的資料をもとに解説しています。\",\"datePublished\":\"2026-12-15\",\"dateModified\":\"2026-12-15\",\"author\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com/about\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://corp-factoring.com/images/logo.png\"}},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://corp-factoring.com/articles/article-keiei-safety-kyosai\"}}"}}]
+19:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"経営セーフティ共済で借りられるのはいくらまでですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"回収困難となった売掛金債権等の額と、掛金総額（前納掛金を除く）の10倍に相当する額のいずれか少ない額の範囲内です。すでに借り入れている共済金の残高を含めて8,000万円が限度です。\"}},{\"@type\":\"Question\",\"name\":\"加入してすぐに取引先が倒産した場合も借りられますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"取引先の倒産が加入から6か月以上経過した後に生じ、6か月分以上の掛金を納付していることが要件です。この要件を満たさない場合は借り入れられません。\"}},{\"@type\":\"Question\",\"name\":\"共済金の借入れに利息はかかりますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"共済金は無利子です。ただし、借入金額の10分の1に相当する額が納付した掛金から控除され、その掛金の権利は消滅します。\"}},{\"@type\":\"Question\",\"name\":\"取引先が夜逃げした場合は対象になりますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"中小機構の案内では、夜逃げは制度上の取引先事業者の「倒産」に該当しません。\"}},{\"@type\":\"Question\",\"name\":\"解約すると掛金は戻りますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"自己都合の任意解約でも、掛金を12か月以上納めていれば掛金総額の80%以上、40か月以上納めていれば100%の解約手当金を受け取れます。12か月未満は掛け捨てです。\"}}]}"}}]
+1a:["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 差し押さえ, ファクタリング 差押え 売掛金, 税金滞納 差押え 売掛金"}]
+1b:["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"ファクタリングで差押えは起きる？売掛金・口座差押えの条件と回避策"}]
+1c:["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]
+1d:["$","span",null,{"className":"text-white/30","children":"|"}]
+1e:["$","$L10",null,{"href":"/privacy/","className":"text-blue-100/80 hover:text-white transition","children":"プライバシーポリシー"}]
+1f:["$","span",null,{"className":"text-white/30","children":"|"}]
+20:["$","$L10",null,{"href":"/content-policy/","className":"text-blue-100/80 hover:text-white transition","children":"記事の制作ポリシー"}]
+21:["$","div",null,{"className":"border-t border-white/15 pt-6 text-center","children":["$","p",null,{"className":"text-blue-100/80 text-sm","children":"© 2026 ファクタリング比較ナビ. All rights reserved."}]}]
+a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+22:I[27201,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"IconMark"]
+7:null
+c:[["$","title","0",{"children":"経営セーフティ共済とは｜加入資格・掛金・共済金の借入条件と解約手当金を中小機構の案内で確認｜ファクタリング比較ナビ"}],["$","meta","1",{"name":"description","content":"経営セーフティ共済（中小企業倒産防止共済）は、取引先が倒産したときに無担保・無保証人で掛金総額の10倍（最高8,000万円）まで借入れできる中小機構の共済制度です。加入資格、掛金、借入れの要件、一時貸付金、解約手当金の支給率を整理しました。"}],["$","meta","2",{"name":"keywords","content":"ファクタリング,法人,おすすめ,比較,手数料,審査,即日"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://corp-factoring.com/articles/article-keiei-safety-kyosai/"}],["$","meta","5",{"property":"og:title","content":"経営セーフティ共済とは｜加入資格・掛金・共済金の借入条件と解約手当金を中小機構の案内で確認｜ファクタリング比較ナビ"}],["$","meta","6",{"property":"og:description","content":"経営セーフティ共済（中小企業倒産防止共済）は、取引先が倒産したときに無担保・無保証人で掛金総額の10倍（最高8,000万円）まで借入れできる中小機構の共済制度です。加入資格、掛金、借入れの要件、一時貸付金、解約手当金の支給率を整理しました。"}],["$","meta","7",{"property":"og:url","content":"https://corp-factoring.com/articles/article-keiei-safety-kyosai/"}],["$","meta","8",{"property":"og:image","content":"https://corp-factoring.com/og-default.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"ファクタリング比較ナビ"}],["$","meta","12",{"property":"og:type","content":"article"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"ファクタリング会社おすすめ比較15選【法人向け】手数料・即日入金・審査で選ぶ"}],["$","meta","15",{"name":"twitter:description","content":"ファクタリング会社の手数料・審査・入金スピードを、公式サイトの情報をもとに比較しています。"}],["$","meta","16",{"name":"twitter:image","content":"https://corp-factoring.com/og-default.png"}],["$","link","17",{"rel":"icon","href":"/icon.png?icon.17d9g_7ysl2ux.png","sizes":"512x512","type":"image/png"}],["$","$L22","18",{}]]

@@ -1,0 +1,208 @@
+1:"$Sreact.fragment"
+2:I[70119,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],"Header"]
+3:I[522016,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],""]
+17:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+:HL["/images/logo-88.webp","image"]
+4:T2918,<p>会社の借入の借り換えとは、<strong>新しい借入で既存の借入を返済し、金利や返済期間などの条件を見直すこと</strong>です。複数の借入を一本化して返済期間を延ばすと、毎月の返済額を下げられる可能性があります。一方で、期間が延びる分、<strong>利息の総額は増える場合があります</strong>。</p>
+<p>この記事では、会社の事業資金の借り換えについて、計算例と使える制度、相談の手順を公的な資料で確認します（2026年12月16日確認）。住宅ローンの借り換えは対象としていません。</p>
+<hr>
+<h2>借り換えで毎月の返済額はどう変わるか</h2>
+<p>中小機構のJ-Net21は、3つの借入を一本化する例を次のように示しています。</p>
+<table>
+<thead>
+<tr>
+<th>借入</th>
+<th>残高</th>
+<th>毎月の元金返済</th>
+<th>残りの期間</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A銀行</td>
+<td>1,200万円</td>
+<td>25万円</td>
+<td>4年</td>
+</tr>
+<tr>
+<td>B銀行</td>
+<td>1,200万円</td>
+<td>50万円</td>
+<td>2年</td>
+</tr>
+<tr>
+<td>C銀行</td>
+<td>600万円</td>
+<td>25万円</td>
+<td>2年</td>
+</tr>
+<tr>
+<td>借り換え前の合計</td>
+<td>3,000万円</td>
+<td>100万円</td>
+<td>－</td>
+</tr>
+<tr>
+<td>借り換え後（A銀行に一本化）</td>
+<td>3,000万円</td>
+<td><strong>50万円</strong></td>
+<td>5年</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://j-net21.smrj.go.jp/solution/qa/financeqa/Q1542.html">J-Net21「返済条件の見直しや借換えで負担を和らげる方法を教えてください。」</a>（2026年12月16日確認）</p>
+<h3>同じ例で利息の総額を計算すると</h3>
+<p>J-Net21の例は元金だけを単純化したものです。元金均等返済と仮定し、当サイトで利息を加えて計算しました。</p>
+<table>
+<thead>
+<tr>
+<th>条件</th>
+<th>利息の総額</th>
+<th>借り換え前との差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>借り換え前（3つとも年2.5％）</td>
+<td>108万1,250円</td>
+<td>－</td>
+</tr>
+<tr>
+<td>借り換え後・年2.5％・5年</td>
+<td>190万6,250円</td>
+<td>＋82万5,000円</td>
+</tr>
+<tr>
+<td>借り換え後・年2.0％・5年</td>
+<td>152万5,000円</td>
+<td>＋44万3,750円</td>
+</tr>
+</tbody>
+</table>
+<p>この例では、金利が0.5ポイント下がっても、返済期間が延びるため利息の総額は増えます。利息の総額を借り換え前より少なくするには、年1.4％程度まで下がる必要があります。保証料や手数料は含めていません。金利は仮定の値で、実際の融資の条件を示すものではありません。</p>
+<p>毎月の返済額を下げることが目的か、費用を減らすことが目的かを、先に決めてから相談してください。</p>
+<hr>
+<h2>借り換えで使える公的な制度</h2>
+<table>
+<thead>
+<tr>
+<th>制度</th>
+<th>内容</th>
+<th>注意点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>借換保証制度（信用保証協会）</td>
+<td>複数の保証付き融資の債務の一本化などを促し、毎月の返済額の軽減を図る保証制度</td>
+<td>保証付き融資が対象。条件は各信用保証協会に確認する</td>
+</tr>
+<tr>
+<td>公庫融資借換特例制度（日本政策金融公庫 中小企業事業）</td>
+<td>経営環境変化対応資金など、決められた特別貸付を受けるときに、既存の公庫融資を借り換えられる</td>
+<td>原則として、借り換えのほかに新規の融資を利用する必要がある</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://www.zenshinhoren.or.jp/guarantee-system/hoshoseido/">全国信用保証協会連合会「さまざまな保証制度」</a>、<a href="https://www.jfc.go.jp/n/finance/search/58.html">日本政策金融公庫「公庫融資借換特例制度」</a>（2026年12月16日確認）</p>
+<p>公庫の特例制度では、返済期間は適用する貸付制度によって異なり、経営環境変化対応資金では10年以内（据置期間は原則1か月以内）です。対象にできない既存の融資もあり、事業の見通しなどの審査が行われます。この特例は公庫からの借入の借り換えを対象とするもので、民間の銀行からの借入の一本化とは異なります。</p>
+<hr>
+<h2>借り換え・条件変更・追加融資の違い</h2>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>内容</th>
+<th>向いている状況</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>借り換え</td>
+<td>新しい借入で既存の借入を返済する</td>
+<td>返済は続けられているが、毎月の負担や管理の手間を減らしたい</td>
+</tr>
+<tr>
+<td>条件変更（リスケジュール）</td>
+<td>既存の契約のまま、元本の据置や期間の延長を認めてもらう</td>
+<td>約定どおりの返済が難しくなりそうな場合</td>
+</tr>
+<tr>
+<td>追加融資</td>
+<td>既存の借入を残して新しく借りる</td>
+<td>入金の遅れなど、不足の原因が一時的な場合</td>
+</tr>
+</tbody>
+</table>
+<p>J-Net21は、いずれも金融機関の承諾や審査が必要で、返済条件の変更は、将来の新規融資や信用評価に影響する可能性もあるとしています。業績が悪化してからでは借り換えの審査も受けにくくなるため、資金繰り表で数か月先の不足が見えた段階で相談してください。「向いている状況」は当サイトの整理です。</p>
+<p>条件変更が<a href="/articles/article-ginkou-kakuzuke/">銀行の格付け</a>にどう関係するかは、債務者区分の定義で確認できます。</p>
+<hr>
+<h2>別の銀行に借り換える前に確認すること</h2>
+<ol>
+<li><strong>繰上返済の手数料</strong>：既存の契約書で、期日前に完済する場合の手数料や違約金の有無を確認します。</li>
+<li><strong>信用保証料</strong>：保証付き融資を完済する場合の保証料の扱いと、新しい融資でかかる保証料を確認します。</li>
+<li><strong>担保の手続き</strong>：不動産を担保にしている場合は、抵当権の抹消と新しい設定の登記費用がかかります。</li>
+<li><strong>経営者保証</strong>：新しい契約で個人保証が必要か、外せる条件があるかを尋ねます。</li>
+<li><strong>既存の銀行との関係</strong>：完済すると、その銀行との当座貸越や手形割引などの取引に影響しないかを確認します。</li>
+</ol>
+<p>借り換えの前に、現在の銀行へ金利や期間の見直しを相談する方法もあります。他行の条件が決まってから伝えるより、早い段階で相談するほうが調整しやすくなります。</p>
+<hr>
+<h2>相談で用意する資料</h2>
+<ul>
+<li>借入の一覧（借入先、残高、金利、毎月の返済額、最終期日、担保・保証の有無）</li>
+<li>直近の決算書と試算表</li>
+<li>月次の資金繰り表（借り換え前と借り換え後の2種類）</li>
+<li>返済計画と、収支を改善する取組み</li>
+</ul>
+<p>J-Net21は、借り換えの後の資金繰り表を作成し、毎月の返済額だけでなく、総返済額や手元資金への影響も含めて判断するよう案内しています。計画の作成が難しい場合は、<a href="/articles/article-nintei-shien-kikan/">認定経営革新等支援機関</a>や商工会議所などに相談できます。</p>
+<hr>
+<h2>ファクタリングは借り換えに使えるか</h2>
+<p>ファクタリングは売掛金の売却で、借入の条件を変えるものではありません。売却した代金を返済に充てると、翌月以降に入るはずだった売掛金が減るため、毎月の返済が重い状態の解消にはなりません。利用中のファクタリング会社を変更する場合は、<a href="/articles/article-factoring-norikae/">ファクタリングの乗り換え</a>をご覧ください。</p>
+<hr>
+<h2>よくある質問</h2>
+<p><strong>Q: 赤字でも借り換えはできますか？</strong>
+A: 審査によります。赤字の原因と改善の見通しを資料で示し、返済できる金額を説明する必要があります。難しい場合は、条件変更も含めて取引銀行に相談してください。</p>
+<p><strong>Q: 借入を一本化すると金利は下がりますか？</strong>
+A: 必ず下がるとは限りません。金利は会社の信用力、返済期間、担保や保証の有無で決まります。期間を延ばす場合は、金利が下がっても利息の総額が増えることがあります。</p>
+<p><strong>Q: プロパー融資を保証付き融資に借り換えられますか？</strong>
+A: 信用保証協会の制度と金融機関の判断によります。借換保証制度は複数の保証付き融資の一本化などを目的とした制度のため、対象になるかを信用保証協会に確認してください。</p>
+<p><strong>Q: 借り換えの直後に追加で借りられますか？</strong>
+A: 新しい審査が必要です。近いうちに設備投資や増加運転資金の予定がある場合は、借り換えの相談のときに合わせて伝えてください。</p>
+<hr>
+<h2>出典</h2>
+<ul>
+<li><a href="https://j-net21.smrj.go.jp/solution/qa/financeqa/Q1542.html">J-Net21「借入金の返済負担が大きいです。返済条件の見直しや借換えで負担を和らげる方法を教えてください。」</a></li>
+<li><a href="https://www.zenshinhoren.or.jp/guarantee-system/hoshoseido/">全国信用保証協会連合会「さまざまな保証制度」</a></li>
+<li><a href="https://www.jfc.go.jp/n/finance/search/58.html">日本政策金融公庫「公庫融資借換特例制度」</a></li>
+</ul>
+<p>2026年12月16日確認。</p>
+<hr>
+<h2>関連記事</h2>
+<ul>
+<li><a href="/articles/article-kariire-risoku-keisan/">借入の利息の計算方法</a></li>
+<li><a href="/articles/article-kariire-gendogaku/">会社の借入限度額はいくらか</a></li>
+<li><a href="/articles/article-shinyou-hoshou-kyoukai/">信用保証協会とは</a></li>
+<li><a href="/articles/article-shiharai-maniawanai/">支払いが間に合わないときの対応</a></li>
+<li><a href="/articles/article-risuke-ginkou/">銀行へのリスケの相談</a></li>
+</ul>
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-gray-50","children":[["$","$L2",null,{}],["$","header",null,{"className":"page-head","children":["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-4 pb-9 sm:pb-11","children":[["$","nav",null,{"className":"crumbs mb-7","children":[["$","$L3",null,{"href":"/","children":"ホーム"}]," > ",["$","$L3",null,{"href":"/articles","children":"コラム"}],[" > ",["$","$L3",null,{"href":"/topics/kojin","children":"個人事業主・フリーランス"}]]," > ",["$","span",null,{"className":"text-gray-600","children":["会社の借入を銀行で借り換えるには｜毎月の返済額と総返済額の計","..."]}]]}],["$","p",null,{"className":"page-label mb-3","children":"個人事業主・フリーランス"}],["$","h1",null,{"className":"text-[23px] sm:text-[30px] font-bold text-ink leading-[1.5] tracking-[0.01em] mb-5","children":"会社の借入を銀行で借り換えるには｜毎月の返済額と総返済額の計算例、使える制度"}],["$","div",null,{"className":"flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-gray-500","children":[["$","span",null,{"className":"num","children":["更新日: ","2026年12月16日"]}],["$","span",null,{"className":"bg-white border border-line text-ink/80 text-xs font-medium px-2.5 py-0.5 rounded-sm","children":"銀行 借り換え, 借り換え 法人, 借入 一本化, 借換保証"}]]}],false]}]}],["$","main",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 pb-10","children":[["$","article",null,{"children":[false,null,["$","div",null,{"className":"prose prose-gray max-w-none prose-headings:text-gray-900 prose-headings:font-bold prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:pb-2 prose-h2:border-b prose-h2:border-gray-200 prose-h3:text-lg prose-h3:mt-8 prose-h3:mb-3 prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-4 prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-gray-900 prose-ul:my-4 prose-li:text-gray-700 prose-table:border-collapse prose-th:bg-gray-100 prose-th:p-3 prose-td:p-3 prose-td:border prose-td:border-gray-200 prose-blockquote:border-l-4 prose-blockquote:border-blue-400 prose-blockquote:bg-blue-50 prose-blockquote:p-4 prose-blockquote:rounded-r-lg prose-hr:my-8","dangerouslySetInnerHTML":{"__html":"$4"}}]]}],false,"$L5","$L6",false,false,"$L7","$L8"]}],"$L9","$La","$Lb","$Lc"]}],["$Ld"],"$Le"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"m_PRLB1AgY-nKQv2n02qM"}
+5:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-5","children":"おすすめファクタリング会社"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L3","no1",{"href":"/companies/no1","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"株式会社No.1"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","0.5%〜15%"," ／ ","最短30分"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L3","ebank",{"href":"/companies/ebank","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"いーばんく（アクシアプラス）"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","4%〜（上限は要問い合わせ）"," ／ ","最短即日"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L3","invoice-factor",{"href":"/companies/invoice-factor","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"インボイスファクター"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","0.5%〜（上限は要問い合わせ）"," ／ ","最短2時間"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}]]}]]}]
+6:["$","div",null,{"className":"mt-12 bg-[#1B3A5C] rounded-md p-8 text-white text-center","children":[["$","h2",null,{"className":"text-xl font-bold mb-3","children":"条件に合うファクタリング会社を診断できます"}],["$","p",null,{"className":"text-blue-200 mb-6 text-sm","children":"いくつかの質問に回答すると、条件に合うファクタリング会社を表示します"}],["$","$L3",null,{"href":"/#diagnosis","className":"inline-block bg-cta text-white px-8 py-3 rounded-md font-bold text-sm hover:bg-cta-hover transition","children":"無料診断を始める →"}]]}]
+7:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-4","children":"関連記事"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L3","article-kojin-shikin-chotatsu",{"href":"/articles/article-kojin-shikin-chotatsu","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"個人事業主 資金調達, 個人事業主 融資"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"個人事業主の資金調達と融資｜公庫・制度融資・共済・補助金・売掛金を書類で比べる"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-sogyo-yushi",{"href":"/articles/article-sogyo-yushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"創業融資, 開業資金, 制度融資"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"創業融資と開業資金｜日本公庫・自治体の制度融資の条件と必要額の見積もり方"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-sogyo-shikin-chotatsu",{"href":"/articles/article-sogyo-shikin-chotatsu","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"創業 資金調達, 創業期 資金調達, 創業 出資 借入 違い, 会社設立 資本金 資金調達"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"創業の資金調達｜法人の借入と出資の違い、持株比率と資本金の決め方"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-kariire-risoku-keisan",{"href":"/articles/article-kariire-risoku-keisan","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"借入 利息 計算, 借入金 利息 計算方法, 融資 利息 計算"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"借入の利息の計算方法｜日割り計算・元金均等と元利均等の違いと利息制限法の上限を試算で確認"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-proper-yushi",{"href":"/articles/article-proper-yushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"プロパー融資, プロパー融資 とは, プロパー融資 保証協会 違い"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"プロパー融資とは｜保証付き融資との違い・向いている会社と審査で見られる点"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-touza-kashikoshi",{"href":"/articles/article-touza-kashikoshi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":["$Lf","$L10","$L11"]}]]}]]}]
+8:["$","div",null,{"className":"mt-8 text-center space-x-6","children":[["$","$L3",null,{"href":"/topics/kojin","className":"text-[#1B3A5C] hover:underline text-sm font-medium transition","children":["個人事業主・フリーランス","の記事一覧を見る →"]}],["$","$L3",null,{"href":"/articles","className":"text-gray-500 hover:text-gray-700 text-sm transition","children":"← コラム一覧に戻る"}]]}]
+9:["$","footer",null,{"className":"bg-ink text-white py-12 mt-16 border-t border-white/10","children":["$","div",null,{"className":"container mx-auto px-4 max-w-6xl","children":[["$","div",null,{"className":"grid md:grid-cols-4 gap-8 mb-8","children":[["$","div",null,{"children":[["$","div",null,{"className":"flex items-center gap-2.5 mb-4","children":[["$","img",null,{"src":"/images/logo-88.webp","alt":"ファクタリング比較ナビ ロゴ","className":"w-11 h-11","width":"44","height":"44"}],["$","span",null,{"className":"text-lg font-bold text-white","children":"ファクタリング比較ナビ"}]]}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed","children":"法人・個人事業主向けのファクタリング会社を、手数料・審査・入金スピードの観点から比較する情報サイトです。各社の公式サイトで公開されている情報をもとに掲載しています。"}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"サイトマップ"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L3",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"ランキング"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#comparison","className":"text-blue-100/80 hover:text-white transition","children":"比較表"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#diagnosis","className":"text-blue-100/80 hover:text-white transition","children":"診断ツール"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/fees","className":"text-blue-100/80 hover:text-white transition","children":"手数料比較"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles","className":"text-blue-100/80 hover:text-white transition","children":"コラム"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/kiso","className":"text-blue-100/80 hover:text-white transition","children":"基礎知識・審査・法律"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/hikaku","className":"text-blue-100/80 hover:text-white transition","children":"比較・おすすめ"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/gyoushu","className":"text-blue-100/80 hover:text-white transition","children":"業種別ファクタリング"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/kojin","className":"text-blue-100/80 hover:text-white transition","children":"個人事業主・フリーランス"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/guide/trouble/","className":"text-blue-100/80 hover:text-white transition","children":"トラブル・法務ガイド"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#faq","className":"text-blue-100/80 hover:text-white transition","children":"よくある質問"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/about/","className":"text-blue-100/80 hover:text-white transition","children":"運営者情報"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"人気コラム"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-toha","className":"text-blue-100/80 hover:text-white transition","children":"ファクタリングとは？"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-merit-demerit","className":"text-blue-100/80 hover:text-white transition","children":"メリット・デメリット"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/fees/","className":"text-blue-100/80 hover:text-white transition","children":"手数料の相場・比較"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"おすすめ15選"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-sokujitsu","className":"text-blue-100/80 hover:text-white transition","children":"即日対応15選"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-kuchikomi","className":"text-blue-100/80 hover:text-white transition","children":"口コミ・評判"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"お問い合わせ"}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed mb-4","children":"掲載内容に関するご質問・ご指摘は、こちらからお問い合わせください。"}],["$","$L3",null,{"href":"/#contact","className":"inline-block border border-white/40 text-white px-6 py-2.5 rounded-md font-bold text-sm hover:bg-white/10 transition","children":"お問い合わせ"}]]}]]}],["$","div",null,{"className":"border-t border-white/15 pt-6 pb-2","children":["$","div",null,{"className":"flex flex-wrap justify-center gap-4 text-sm","children":[["$","$L3",null,{"href":"/terms/","className":"text-blue-100/80 hover:text-white transition","children":"利用規約"}],"$L12","$L13","$L14","$L15"]}]}],"$L16"]}]}]
+a:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://corp-factoring.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"コラム\",\"item\":\"https://corp-factoring.com/articles/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"個人事業主・フリーランス\",\"item\":\"https://corp-factoring.com/topics/kojin/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"会社の借入を銀行で借り換えるには｜毎月の返済額と総返済額の計算例、使える制度\",\"item\":\"https://corp-factoring.com/articles/article-ginkou-karikae/\"}]}"}}]
+b:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"会社の借入を銀行で借り換えるには｜毎月の返済額と総返済額の計算例、使える制度\",\"description\":\"会社の借入を銀行で借り換えるには｜毎月の返済額と総返済額の計算例、使える制度について、公式情報や公的資料をもとに解説しています。\",\"datePublished\":\"2026-12-16\",\"dateModified\":\"2026-12-16\",\"author\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com/about\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://corp-factoring.com/images/logo.png\"}},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://corp-factoring.com/articles/article-ginkou-karikae\"}}"}}]
+c:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"赤字でも借り換えはできますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"審査によります。赤字の原因と改善の見通しを資料で示し、返済できる金額を説明する必要があります。難しい場合は、条件変更も含めて取引銀行に相談してください。\"}},{\"@type\":\"Question\",\"name\":\"借入を一本化すると金利は下がりますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"必ず下がるとは限りません。金利は会社の信用力、返済期間、担保や保証の有無で決まります。期間を延ばす場合は、金利が下がっても利息の総額が増えることがあります。\"}},{\"@type\":\"Question\",\"name\":\"プロパー融資を保証付き融資に借り換えられますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"信用保証協会の制度と金融機関の判断によります。借換保証制度は複数の保証付き融資の一本化などを目的とした制度のため、対象になるかを信用保証協会に確認してください。\"}},{\"@type\":\"Question\",\"name\":\"借り換えの直後に追加で借りられますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"新しい審査が必要です。近いうちに設備投資や増加運転資金の予定がある場合は、借り換えの相談のときに合わせて伝えてください。\"}}]}"}}]
+d:["$","script","script-0",{"src":"/_next/static/chunks/16pabsu137r7v.js","async":true}]
+e:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+f:["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"当座貸越, 当座貸越 とは, 当座貸越 金利"}]
+10:["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"当座貸越とは｜仕組みと金利の平均・手形貸付や証書貸付との違い・保証制度の要件"}]
+11:["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]
+12:["$","span",null,{"className":"text-white/30","children":"|"}]
+13:["$","$L3",null,{"href":"/privacy/","className":"text-blue-100/80 hover:text-white transition","children":"プライバシーポリシー"}]
+14:["$","span",null,{"className":"text-white/30","children":"|"}]
+15:["$","$L3",null,{"href":"/content-policy/","className":"text-blue-100/80 hover:text-white transition","children":"記事の制作ポリシー"}]
+16:["$","div",null,{"className":"border-t border-white/15 pt-6 text-center","children":["$","p",null,{"className":"text-blue-100/80 text-sm","children":"© 2026 ファクタリング比較ナビ. All rights reserved."}]}]
+19:null

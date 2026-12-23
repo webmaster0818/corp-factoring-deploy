@@ -1,0 +1,264 @@
+1:"$Sreact.fragment"
+2:I[339756,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default"]
+3:I[837457,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default"]
+5:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+9:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"ViewportBoundary"]
+b:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"MetadataBoundary"]
+d:I[168027,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"default",1]
+:HL["/_next/static/chunks/06xuf_l9~yhwc.css","style"]
+0:{"P":null,"c":["","articles","article-shikinguri-toha",""],"q":"","i":false,"f":[[["",{"children":["articles",{"children":[["slug","article-shikinguri-toha","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/06xuf_l9~yhwc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0x.73w57rn4ou.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0i.l9589uvx0j.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ja","children":[["$","head",null,{"children":[["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta",null,{"httpEquiv":"Cache-Control","content":"no-cache, no-store, must-revalidate"}],["$","meta",null,{"httpEquiv":"Pragma","content":"no-cache"}],["$","meta",null,{"httpEquiv":"Expires","content":"0"}]]}],["$","body",null,{"className":"antialiased","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com\",\"logo\":\"https://corp-factoring.com/images/logo.png\"}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com\"}"}}]]}]]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L4",[["$","script","script-0",{"src":"/_next/static/chunks/16pabsu137r7v.js","async":true,"nonce":"$undefined"}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],{},null,false,null]},null,false,"$@8"]},null,false,"$@8"]},null,false,null],["$","$1","h",{"children":[null,["$","$L9",null,{"children":"$La"}],["$","div",null,{"hidden":true,"children":["$","$Lb",null,{"children":["$","$6",null,{"name":"Next.Metadata","children":"$Lc"}]}]}],null]}],false]],"m":"$undefined","G":["$d",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/06xuf_l9~yhwc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"m_PRLB1AgY-nKQv2n02qM"}
+e:[]
+8:"$We"
+f:I[70119,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],"Header"]
+10:I[522016,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],""]
+11:T30a4,<p>資金繰りとは、<strong>会社に入ってくるお金と出ていくお金を管理し、支払いの日に現金が足りるようにすること</strong>です。中小機構のJ-Net21は「営業活動などで会社に入ってくるお金と、支払いなどで出ていくお金を管理すること」と説明しています。</p>
+<p>「資金繰りが苦しい」は、支払いの予定に対して手元の現金や預金が少ない状態を指します。赤字とは別の問題で、黒字の会社でも起こります。この記事では、資金繰りの意味と、利益が出ていても現金が減る仕組みを数字の例でご説明します（2026年12月16日確認）。</p>
+<p>出典：<a href="https://j-net21.smrj.go.jp/solution/handbook/finance/capital.html">J-Net21「資金繰り改善のための財務・資本戦略」</a></p>
+<hr>
+<h2>資金繰り・損益・キャッシュフロー計算書の違い</h2>
+<table>
+<thead>
+<tr>
+<th>用語</th>
+<th>見るもの</th>
+<th>対象の時期</th>
+<th>分かること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>資金繰り</td>
+<td>現金・預金の入金と出金</td>
+<td>主に将来</td>
+<td>支払日に現金が足りるか</td>
+</tr>
+<tr>
+<td>損益（損益計算書）</td>
+<td>売上と費用</td>
+<td>過去の一定期間</td>
+<td>利益が出たか</td>
+</tr>
+<tr>
+<td>キャッシュフロー計算書</td>
+<td>現金の増減</td>
+<td>過去の一定期間</td>
+<td>現金が増減した理由</td>
+</tr>
+</tbody>
+</table>
+<p>J-Net21は、キャッシュフロー計算書が過去の資金の流れを計算したものであるのに対し、資金繰り表は資金不足を防ぐために将来の流れを把握する資料だと説明しています。売上は請求した時点で計上されますが、資金繰りでは<strong>入金された日</strong>に初めて数えます。この日付の違いが、利益と現金の差になります。</p>
+<p>出典：<a href="https://j-net21.smrj.go.jp/solution/handbook/finance/table.html">J-Net21「資金繰り表を活用する」</a>（2026年12月16日確認）</p>
+<hr>
+<h2>黒字でも資金が足りなくなる例</h2>
+<p>毎月300万円を売り上げ、毎月20万円の利益が出る会社を仮定します。売上の入金は翌々月末、仕入代金180万円の支払いは翌月末、人件費などの経費100万円は当月末の支払いです。4月に事業を始め、手元の現金は250万円とします。</p>
+<table>
+<thead>
+<tr>
+<th>月</th>
+<th>その月の利益</th>
+<th>入金</th>
+<th>出金</th>
+<th>月末の現金</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4月</td>
+<td>20万円</td>
+<td>0円</td>
+<td>経費100万円</td>
+<td>150万円</td>
+</tr>
+<tr>
+<td>5月</td>
+<td>20万円</td>
+<td>0円</td>
+<td>経費100万円＋4月分の仕入180万円</td>
+<td><strong>−130万円</strong></td>
+</tr>
+<tr>
+<td>6月</td>
+<td>20万円</td>
+<td>4月分の売上300万円</td>
+<td>経費100万円＋5月分の仕入180万円</td>
+<td>−110万円</td>
+</tr>
+</tbody>
+</table>
+<p>当サイトの試算です。3か月の利益は合計60万円ですが、5月末の支払いには130万円足りません。6月以降も月に20万円ずつしか現金が増えないため、不足はすぐには解消しません。この例では、開始時に380万円以上の現金が必要だったことになります。</p>
+<p>入金が1か月早く、翌月末に受け取れる条件であれば、5月末の現金は150万円＋300万円−280万円で170万円となり、不足は起きません。<strong>利益の額ではなく、入金と支払いの順番</strong>が結果を分けています。先に支払う分として必要になる金額の計算は<a href="/articles/article-unten-shikin-keisan/">運転資金の計算方法</a>で説明しています。</p>
+<hr>
+<h2>資金繰りが悪化する主な原因</h2>
+<p>J-Net21は、資金繰りを悪化させる主な要因として次の項目を挙げています。右の列は、当サイトが整理した確認の方法です。</p>
+<table>
+<thead>
+<tr>
+<th>要因</th>
+<th>確認すること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>赤字経営</td>
+<td>月次の試算表で、赤字が何か月続いているか</td>
+</tr>
+<tr>
+<td>売上債権の回収が買入債務の支払いより遅い</td>
+<td>取引先ごとの入金日と、仕入先への支払日の差</td>
+</tr>
+<tr>
+<td>過剰な在庫</td>
+<td>半年以上動いていない商品の金額</td>
+</tr>
+<tr>
+<td>得意先の倒産、貸倒れ</td>
+<td>売上が1社に偏っていないか、入金の遅れがないか</td>
+</tr>
+<tr>
+<td>投資の失敗、無理な利益処分</td>
+<td>設備の支払いや配当が、手元の資金に対して大きすぎないか</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://j-net21.smrj.go.jp/solution/handbook/finance/cash-position.html">J-Net21「キャッシュポジションを高める」</a>（2026年12月16日確認）</p>
+<p>売上が伸びている時期も注意が必要です。仕入れや外注費の支払いが先に増え、増えた売上の入金は後になるためです。</p>
+<hr>
+<h2>手元資金はどのくらい必要か</h2>
+<p>J-Net21は、現金と流動性預金などの合計を、<strong>最低でも月商の1〜2か月分、できれば3か月分</strong>まで高めておくことが望ましいとされる、と紹介しています。</p>
+<p>実際の水準は、財務省の法人企業統計で確認できます。売上高に対する現金・預金と短期の有価証券の割合（手元流動性）を、月数に直した値は次のとおりです。</p>
+<table>
+<thead>
+<tr>
+<th>年度</th>
+<th>手元流動性</th>
+<th>月商に直した目安</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2021年度</td>
+<td>20.4%</td>
+<td>約2.4か月分</td>
+</tr>
+<tr>
+<td>2022年度</td>
+<td>19.7%</td>
+<td>約2.4か月分</td>
+</tr>
+<tr>
+<td>2023年度</td>
+<td>19.2%</td>
+<td>約2.3か月分</td>
+</tr>
+<tr>
+<td>2024年度</td>
+<td>18.9%</td>
+<td>約2.3か月分</td>
+</tr>
+<tr>
+<td>2025年度</td>
+<td>19.1%</td>
+<td>約2.3か月分</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf">財務省「年次別法人企業統計調査（令和7年度）」第10表（PDF）</a>（2026年12月16日確認）。月数は割合に12を掛けた当サイトの計算です。大企業を含む全産業の合計で、金融業・保険業は含みません。</p>
+<p>必要な額は、入金までの期間によって変わります。現金商売の店と、入金まで2か月かかる受託業では、同じ月商でも備える額が異なります。</p>
+<hr>
+<h2>中小企業の資金繰りの現状：日銀短観</h2>
+<p>日本銀行の短観は、資金繰りが「楽である」と答えた企業の割合から「苦しい」と答えた割合を引いた値を公表しています。</p>
+<table>
+<thead>
+<tr>
+<th>規模</th>
+<th>2026年9月調査</th>
+<th>2026年12月調査</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>大企業</td>
+<td>13</td>
+<td>11</td>
+</tr>
+<tr>
+<td>中堅企業</td>
+<td>15</td>
+<td>13</td>
+</tr>
+<tr>
+<td>中小企業</td>
+<td>8</td>
+<td>8</td>
+</tr>
+<tr>
+<td>全規模合計</td>
+<td>11</td>
+<td>11</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://www.boj.or.jp/statistics/tk/gaiyo/2026/tka2612.pdf">日本銀行「短観（概要）2026年12月」資金繰り判断・全産業（PDF）</a>（2026年12月16日確認）。単位は％ポイントです。</p>
+<p>どの規模も「楽である」が上回っていますが、中小企業の値は大企業や中堅企業より低くなっています。同じ調査の借入金利水準判断（「上昇」−「低下」）は中小企業で72でした。借入で不足を補う場合は、利息の負担が増えることも見込んでおく必要があります。</p>
+<hr>
+<h2>資金繰りを管理する手順</h2>
+<ol>
+<li><strong>現金の残高を確認する</strong>：すべての口座の残高を合計し、毎週同じ曜日に記録します。</li>
+<li><strong>入金と支払いの予定を日付順に並べる</strong>：売掛金の入金日、仕入れ、給与、家賃、税金、借入の返済を書き出します。</li>
+<li><strong>残高が最も少なくなる日を見つける</strong>：月末だけでなく、給与日や税金の納付日の残高も確認します。</li>
+<li><strong>足りない時期と金額を決める</strong>：不足する前に、取引先や金融機関への相談を始めます。</li>
+</ol>
+<p>表にまとめる方法と日本政策金融公庫の様式の使い方は、<a href="/articles/article-shikin-short-taisaku/">資金ショート対策と資金繰り表</a>に掲載しています。</p>
+<h3>改善の基本は「入金を早く、支払いを無理なく」</h3>
+<p>J-Net21は、売上債権の早期の回収、在庫の圧縮、仕入債務の支払期限の見直しの3つを原則としています。支払期限を延ばす交渉は、取適法（中小受託取引適正化法）の対象となる取引では法律の支払期日のルールに従う必要があります。期日のルールは<a href="/articles/article-kaikakekin/">買掛金とは</a>をご確認ください。</p>
+<p>売掛金を支払期日より前に現金にする方法には、<a href="/articles/article-factoring-shikinguri/">ファクタリング</a>もあります。手数料の分だけ受け取る額が減り、翌月以降に入るはずだった入金もなくなるため、その後の予定を表に反映してから判断してください。</p>
+<hr>
+<h2>よくある質問</h2>
+<p><strong>Q: 「資金繰りが悪い」と「赤字」は同じ意味ですか？</strong>
+A: 同じではありません。赤字は費用が売上などの収益を上回ること、資金繰りが悪いことは支払いに使う現金が足りないことです。赤字でも現金が残っている間は支払いができ、黒字でも入金が遅ければ不足します。詳しくは<a href="/articles/article-akaji-keiei/">赤字経営とは</a>をご覧ください。</p>
+<p><strong>Q: 資金繰りは誰が担当しますか？</strong>
+A: 法律で担当者は決まっていません。中小企業では経営者や経理の担当者が行うことが多く、資金繰り表の作成を税理士に依頼することもできます。</p>
+<p><strong>Q: 借入の返済は損益計算書に出ますか？</strong>
+A: 利息は費用として計上しますが、元金の返済は費用になりません。元金の分は利益の計算に表れないため、資金繰りでは別に見込んでおく必要があります。</p>
+<p><strong>Q: 資金繰りが苦しいとき、最初に相談する先はどこですか？</strong>
+A: 取引のある金融機関、日本政策金融公庫、商工会・商工会議所などがあります。支払期日が近い場合の順番は<a href="/articles/article-shiharai-maniawanai/">支払いが間に合わない時の初動</a>で説明しています。</p>
+<hr>
+<h2>出典</h2>
+<ul>
+<li>J-Net21<a href="https://j-net21.smrj.go.jp/solution/handbook/finance/capital.html">「資金繰り改善のための財務・資本戦略」</a>・<a href="https://j-net21.smrj.go.jp/solution/handbook/finance/table.html">「資金繰り表を活用する」</a>・<a href="https://j-net21.smrj.go.jp/solution/handbook/finance/cash-position.html">「キャッシュポジションを高める」</a></li>
+<li><a href="https://www.mof.go.jp/pri/reference/ssc/results/r7.pdf">財務省「年次別法人企業統計調査（令和7年度）」（PDF）</a></li>
+<li><a href="https://www.boj.or.jp/statistics/tk/gaiyo/2026/tka2612.pdf">日本銀行「短観（概要）2026年12月」（PDF）</a></li>
+</ul>
+<p>2026年12月16日確認。</p>
+<hr>
+<h2>関連記事</h2>
+<ul>
+<li><a href="/articles/article-unten-shikin-keisan/">運転資金の計算方法</a></li>
+<li><a href="/articles/article-shikin-short-taisaku/">資金ショート対策と資金繰り表</a></li>
+<li><a href="/articles/article-factoring-shikinguri/">ファクタリングで資金繰りを改善する方法</a></li>
+<li><a href="/articles/article-kariire-izondo/">借入依存度とは</a></li>
+<li><a href="/articles/article-nouzei-shikin/">納税資金の準備方法</a></li>
+</ul>
+4:["$","div",null,{"className":"min-h-screen bg-gray-50","children":[["$","$Lf",null,{}],["$","header",null,{"className":"page-head","children":["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-4 pb-9 sm:pb-11","children":[["$","nav",null,{"className":"crumbs mb-7","children":[["$","$L10",null,{"href":"/","children":"ホーム"}]," > ",["$","$L10",null,{"href":"/articles","children":"コラム"}],[" > ",["$","$L10",null,{"href":"/topics/kojin","children":"個人事業主・フリーランス"}]]," > ",["$","span",null,{"className":"text-gray-600","children":["資金繰りとは｜意味・損益との違いと資金が足りなくなる仕組み、","..."]}]]}],["$","p",null,{"className":"page-label mb-3","children":"個人事業主・フリーランス"}],["$","h1",null,{"className":"text-[23px] sm:text-[30px] font-bold text-ink leading-[1.5] tracking-[0.01em] mb-5","children":"資金繰りとは｜意味・損益との違いと資金が足りなくなる仕組み、手元資金の目安"}],["$","div",null,{"className":"flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-gray-500","children":[["$","span",null,{"className":"num","children":["更新日: ","2026年12月16日"]}],["$","span",null,{"className":"bg-white border border-line text-ink/80 text-xs font-medium px-2.5 py-0.5 rounded-sm","children":"資金繰りとは, 資金繰り 意味, 資金繰り 利益 違い"}]]}],false]}]}],["$","main",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 pb-10","children":[["$","article",null,{"children":[false,null,["$","div",null,{"className":"prose prose-gray max-w-none prose-headings:text-gray-900 prose-headings:font-bold prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:pb-2 prose-h2:border-b prose-h2:border-gray-200 prose-h3:text-lg prose-h3:mt-8 prose-h3:mb-3 prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-4 prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-gray-900 prose-ul:my-4 prose-li:text-gray-700 prose-table:border-collapse prose-th:bg-gray-100 prose-th:p-3 prose-td:p-3 prose-td:border prose-td:border-gray-200 prose-blockquote:border-l-4 prose-blockquote:border-blue-400 prose-blockquote:bg-blue-50 prose-blockquote:p-4 prose-blockquote:rounded-r-lg prose-hr:my-8","dangerouslySetInnerHTML":{"__html":"$11"}}]]}],false,"$L12","$L13",false,false,"$L14","$L15"]}],"$L16","$L17","$L18","$L19"]}]
+:HL["/images/logo-88.webp","image"]
+12:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-5","children":"おすすめファクタリング会社"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L10","nishinihon-factor",{"href":"/companies/nishinihon-factor","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"西日本ファクター"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","2.8%〜（上限は要問い合わせ）"," ／ ","最短即日（公式トップ・1,000万円まで）／最短1日（公式FAQ）"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L10","jigyoshikin-agent",{"href":"/companies/jigyoshikin-agent","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"事業資金エージェント"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","5%〜20%"," ／ ","最短2時間（申込LP）"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L10","escom",{"href":"/companies/escom","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"エスコム"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","5%〜（上限は要問い合わせ）"," ／ ","最短即日"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}]]}]]}]
+13:["$","div",null,{"className":"mt-12 bg-[#1B3A5C] rounded-md p-8 text-white text-center","children":[["$","h2",null,{"className":"text-xl font-bold mb-3","children":"条件に合うファクタリング会社を診断できます"}],["$","p",null,{"className":"text-blue-200 mb-6 text-sm","children":"いくつかの質問に回答すると、条件に合うファクタリング会社を表示します"}],["$","$L10",null,{"href":"/#diagnosis","className":"inline-block bg-cta text-white px-8 py-3 rounded-md font-bold text-sm hover:bg-cta-hover transition","children":"無料診断を始める →"}]]}]
+14:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-4","children":"関連記事"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L10","article-freelance-shikin",{"href":"/articles/article-freelance-shikin","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"フリーランス 資金繰り / 個人事業主 資金繰り / フリーランス 支払いサイト"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"フリーランスの資金繰り改善ガイド｜支払いサイトが長い場合の5つの対策"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-shikin-short-taisaku",{"href":"/articles/article-shikin-short-taisaku","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"資金ショート 対策, 資金ショート 兆候, 資金ショート 即日"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"資金ショート寸前の会社がやるべきこと｜兆候の見分け方と即日資金化の選択肢"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-factoring-kojin-jigyonushi",{"href":"/articles/article-factoring-kojin-jigyonushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 個人事業主"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"個人事業主のファクタリングおすすめ14選｜フリーランス・少額・即日対応を比較"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-factoring-kojin-kakutei",{"href":"/articles/article-factoring-kojin-kakutei","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 個人事業主 確定申告, 個人事業主 ファクタリング 税務"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"個人事業主のファクタリングと確定申告｜正しい経費処理・仕訳方法を解説"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-factoring-shougaku",{"href":"/articles/article-factoring-shougaku","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"ファクタリング 少額, ファクタリング 10万円, 小口 ファクタリング, 少額 ファクタリング 個人事業主"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"少額ファクタリング｜10万円以下から使える19社を下限額で比較・個人事業主も対象"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L10","article-seikyusho-genkinkan",{"href":"/articles/article-seikyusho-genkinkan","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":["$L1a","$L1b","$L1c"]}]]}]]}]
+15:["$","div",null,{"className":"mt-8 text-center space-x-6","children":[["$","$L10",null,{"href":"/topics/kojin","className":"text-[#1B3A5C] hover:underline text-sm font-medium transition","children":["個人事業主・フリーランス","の記事一覧を見る →"]}],["$","$L10",null,{"href":"/articles","className":"text-gray-500 hover:text-gray-700 text-sm transition","children":"← コラム一覧に戻る"}]]}]
+16:["$","footer",null,{"className":"bg-ink text-white py-12 mt-16 border-t border-white/10","children":["$","div",null,{"className":"container mx-auto px-4 max-w-6xl","children":[["$","div",null,{"className":"grid md:grid-cols-4 gap-8 mb-8","children":[["$","div",null,{"children":[["$","div",null,{"className":"flex items-center gap-2.5 mb-4","children":[["$","img",null,{"src":"/images/logo-88.webp","alt":"ファクタリング比較ナビ ロゴ","className":"w-11 h-11","width":"44","height":"44"}],["$","span",null,{"className":"text-lg font-bold text-white","children":"ファクタリング比較ナビ"}]]}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed","children":"法人・個人事業主向けのファクタリング会社を、手数料・審査・入金スピードの観点から比較する情報サイトです。各社の公式サイトで公開されている情報をもとに掲載しています。"}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"サイトマップ"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L10",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"ランキング"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#comparison","className":"text-blue-100/80 hover:text-white transition","children":"比較表"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#diagnosis","className":"text-blue-100/80 hover:text-white transition","children":"診断ツール"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/fees","className":"text-blue-100/80 hover:text-white transition","children":"手数料比較"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles","className":"text-blue-100/80 hover:text-white transition","children":"コラム"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/kiso","className":"text-blue-100/80 hover:text-white transition","children":"基礎知識・審査・法律"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/hikaku","className":"text-blue-100/80 hover:text-white transition","children":"比較・おすすめ"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/gyoushu","className":"text-blue-100/80 hover:text-white transition","children":"業種別ファクタリング"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/topics/kojin","className":"text-blue-100/80 hover:text-white transition","children":"個人事業主・フリーランス"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/guide/trouble/","className":"text-blue-100/80 hover:text-white transition","children":"トラブル・法務ガイド"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#faq","className":"text-blue-100/80 hover:text-white transition","children":"よくある質問"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/about/","className":"text-blue-100/80 hover:text-white transition","children":"運営者情報"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"人気コラム"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-toha","className":"text-blue-100/80 hover:text-white transition","children":"ファクタリングとは？"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-merit-demerit","className":"text-blue-100/80 hover:text-white transition","children":"メリット・デメリット"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/fees/","className":"text-blue-100/80 hover:text-white transition","children":"手数料の相場・比較"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"おすすめ15選"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-sokujitsu","className":"text-blue-100/80 hover:text-white transition","children":"即日対応15選"}]}],["$","li",null,{"children":["$","$L10",null,{"href":"/articles/article-factoring-kuchikomi","className":"text-blue-100/80 hover:text-white transition","children":"口コミ・評判"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"お問い合わせ"}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed mb-4","children":"掲載内容に関するご質問・ご指摘は、こちらからお問い合わせください。"}],["$","$L10",null,{"href":"/#contact","className":"inline-block border border-white/40 text-white px-6 py-2.5 rounded-md font-bold text-sm hover:bg-white/10 transition","children":"お問い合わせ"}]]}]]}],["$","div",null,{"className":"border-t border-white/15 pt-6 pb-2","children":["$","div",null,{"className":"flex flex-wrap justify-center gap-4 text-sm","children":[["$","$L10",null,{"href":"/terms/","className":"text-blue-100/80 hover:text-white transition","children":"利用規約"}],"$L1d","$L1e","$L1f","$L20"]}]}],"$L21"]}]}]
+17:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://corp-factoring.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"コラム\",\"item\":\"https://corp-factoring.com/articles/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"個人事業主・フリーランス\",\"item\":\"https://corp-factoring.com/topics/kojin/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"資金繰りとは｜意味・損益との違いと資金が足りなくなる仕組み、手元資金の目安\",\"item\":\"https://corp-factoring.com/articles/article-shikinguri-toha/\"}]}"}}]
+18:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"資金繰りとは｜意味・損益との違いと資金が足りなくなる仕組み、手元資金の目安\",\"description\":\"資金繰りとは｜意味・損益との違いと資金が足りなくなる仕組み、手元資金の目安について、公式情報や公的資料をもとに解説しています。\",\"datePublished\":\"2026-12-16\",\"dateModified\":\"2026-12-16\",\"author\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com/about\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://corp-factoring.com/images/logo.png\"}},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://corp-factoring.com/articles/article-shikinguri-toha\"}}"}}]
+19:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"「資金繰りが悪い」と「赤字」は同じ意味ですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"同じではありません。赤字は費用が売上などの収益を上回ること、資金繰りが悪いことは支払いに使う現金が足りないことです。赤字でも現金が残っている間は支払いができ、黒字でも入金が遅ければ不足します。詳しくは[赤字経営とは](/articles/article-akaji-keiei/)をご覧ください。\"}},{\"@type\":\"Question\",\"name\":\"資金繰りは誰が担当しますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"法律で担当者は決まっていません。中小企業では経営者や経理の担当者が行うことが多く、資金繰り表の作成を税理士に依頼することもできます。\"}},{\"@type\":\"Question\",\"name\":\"借入の返済は損益計算書に出ますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"利息は費用として計上しますが、元金の返済は費用になりません。元金の分は利益の計算に表れないため、資金繰りでは別に見込んでおく必要があります。\"}},{\"@type\":\"Question\",\"name\":\"資金繰りが苦しいとき、最初に相談する先はどこですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"取引のある金融機関、日本政策金融公庫、商工会・商工会議所などがあります。支払期日が近い場合の順番は[支払いが間に合わない時の初動](/articles/article-shiharai-maniawanai/)で説明しています。\"}}]}"}}]
+1a:["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"請求書 現金化 / 売掛金 現金化"}]
+1b:["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"請求書を現金化する方法3選｜売掛金を最短即日で資金化"}]
+1c:["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]
+1d:["$","span",null,{"className":"text-white/30","children":"|"}]
+1e:["$","$L10",null,{"href":"/privacy/","className":"text-blue-100/80 hover:text-white transition","children":"プライバシーポリシー"}]
+1f:["$","span",null,{"className":"text-white/30","children":"|"}]
+20:["$","$L10",null,{"href":"/content-policy/","className":"text-blue-100/80 hover:text-white transition","children":"記事の制作ポリシー"}]
+21:["$","div",null,{"className":"border-t border-white/15 pt-6 text-center","children":["$","p",null,{"className":"text-blue-100/80 text-sm","children":"© 2026 ファクタリング比較ナビ. All rights reserved."}]}]
+a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+22:I[27201,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"IconMark"]
+7:null
+c:[["$","title","0",{"children":"資金繰りとは｜意味・損益との違いと資金が足りなくなる仕組み、手元資金の目安｜ファクタリング比較ナビ"}],["$","meta","1",{"name":"description","content":"資金繰りとは、会社に入るお金と出ていくお金を管理し、支払いに必要な現金を切らさないようにすることです。利益が出ていても資金が不足する仕組みを数字の例で示し、キャッシュフロー計算書との違い、手元資金の目安、2026年12月の日銀短観の資金繰り判断を公的資料で確認できます。"}],["$","meta","2",{"name":"keywords","content":"ファクタリング,法人,おすすめ,比較,手数料,審査,即日"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://corp-factoring.com/articles/article-shikinguri-toha/"}],["$","meta","5",{"property":"og:title","content":"資金繰りとは｜意味・損益との違いと資金が足りなくなる仕組み、手元資金の目安｜ファクタリング比較ナビ"}],["$","meta","6",{"property":"og:description","content":"資金繰りとは、会社に入るお金と出ていくお金を管理し、支払いに必要な現金を切らさないようにすることです。利益が出ていても資金が不足する仕組みを数字の例で示し、キャッシュフロー計算書との違い、手元資金の目安、2026年12月の日銀短観の資金繰り判断を公的資料で確認できます。"}],["$","meta","7",{"property":"og:url","content":"https://corp-factoring.com/articles/article-shikinguri-toha/"}],["$","meta","8",{"property":"og:image","content":"https://corp-factoring.com/og-default.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"ファクタリング比較ナビ"}],["$","meta","12",{"property":"og:type","content":"article"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"ファクタリング会社おすすめ比較15選【法人向け】手数料・即日入金・審査で選ぶ"}],["$","meta","15",{"name":"twitter:description","content":"ファクタリング会社の手数料・審査・入金スピードを、公式サイトの情報をもとに比較しています。"}],["$","meta","16",{"name":"twitter:image","content":"https://corp-factoring.com/og-default.png"}],["$","link","17",{"rel":"icon","href":"/icon.png?icon.17d9g_7ysl2ux.png","sizes":"512x512","type":"image/png"}],["$","$L22","18",{}]]

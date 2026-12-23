@@ -1,0 +1,229 @@
+1:"$Sreact.fragment"
+2:I[70119,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],"Header"]
+3:I[522016,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js","/_next/static/chunks/16pabsu137r7v.js"],""]
+17:I[897367,["/_next/static/chunks/0x.73w57rn4ou.js","/_next/static/chunks/0i.l9589uvx0j.js"],"OutletBoundary"]
+18:"$Sreact.suspense"
+:HL["/images/logo-88.webp","image"]
+4:T2bda,<p>当座貸越とは、<strong>金融機関が当座預金取引先に対して、あらかじめ約定した一定の限度額の範囲内で貸越を行う取引</strong>です（日本銀行の用語解説）。限度額は「極度額」と呼ばれ、その範囲内であれば、契約した期間中に借入と返済を繰り返せます。</p>
+<p>2026年10月末の貸出残高に対する平均金利は、国内銀行の当座貸越で<strong>年2.247%</strong>でした。この記事では、金利の統計、ほかの貸出との違い、信用保証協会の保証制度の要件を公的な資料で確認します（2026年12月15日確認）。</p>
+<hr>
+<h2>当座貸越の平均金利</h2>
+<p>日本銀行「貸出約定平均金利の推移」（2026年10月）の、残高ベース（ストック）の金利です。</p>
+<table>
+<thead>
+<tr>
+<th>区分（年%）</th>
+<th>当座貸越</th>
+<th>短期（1年未満）</th>
+<th>長期（1年以上）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>国内銀行</td>
+<td>2.247</td>
+<td>1.666</td>
+<td>1.512</td>
+</tr>
+<tr>
+<td>都市銀行</td>
+<td>1.991</td>
+<td>1.885</td>
+<td>1.603</td>
+</tr>
+<tr>
+<td>地方銀行</td>
+<td>2.159</td>
+<td>1.553</td>
+<td>1.447</td>
+</tr>
+<tr>
+<td>第二地方銀行</td>
+<td>2.178</td>
+<td>1.706</td>
+<td>1.527</td>
+</tr>
+<tr>
+<td>信用金庫</td>
+<td>2.890</td>
+<td>2.272</td>
+<td>1.865</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf">日本銀行「貸出約定平均金利の推移（2026年10月）」（PDF）</a>（2026年12月15日確認）</p>
+<p>国内銀行の当座貸越は、2026年5月の年1.912%から10月の年2.247%へ上がっています。この統計は法人向けのほか個人向けや地方公共団体向けの貸出も含む平均のため、自社に適用される金利は取引金融機関にご確認ください。</p>
+<h3>利息の計算例</h3>
+<p>極度額1,000万円の当座貸越で300万円を20日間借りた場合、利息は借りた300万円に対してかかります。年2.247%とすると、3,000,000 × 0.02247 × 20 ÷ 365 ＝ 約3,694円です（当サイトによる試算）。使っていない枠の費用の有無は契約によって異なります。計算方法は<a href="/articles/article-kariire-risoku-keisan/">借入の利息の計算方法</a>で説明しています。</p>
+<hr>
+<h2>手形貸付・証書貸付・手形割引との違い</h2>
+<p>日本銀行の貸出統計は、銀行の貸出金を「割引手形」「手形貸付」「証書貸付」「当座貸越」の4種類に分けています。一般的な違いは次のとおりです。</p>
+<table>
+<thead>
+<tr>
+<th>種類</th>
+<th>借り方</th>
+<th>返し方</th>
+<th>主な用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>当座貸越</td>
+<td>極度額の範囲で、必要なときに必要な額を借りる</td>
+<td>随時、または約定による返済</td>
+<td>仕入や経費の支払いなど、増減する運転資金</td>
+</tr>
+<tr>
+<td>手形貸付</td>
+<td>借主が金融機関あてに約束手形を差し入れて借りる</td>
+<td>期日に一括、または分割</td>
+<td>短期の運転資金</td>
+</tr>
+<tr>
+<td>証書貸付</td>
+<td>金銭消費貸借契約書を交わして一度に借りる</td>
+<td>毎月の分割返済が中心</td>
+<td>設備資金、長期の運転資金</td>
+</tr>
+<tr>
+<td>手形割引</td>
+<td>受け取った手形を期日前に買い取ってもらう</td>
+<td>手形の決済による</td>
+<td>手形の早期資金化</td>
+</tr>
+</tbody>
+</table>
+<p>種類の分類の出典：<a href="https://www.boj.or.jp/statistics/outline/exp/exyo.htm">日本銀行「預金・現金・貸出金、預金者別預金、貸出先別貸出金」の解説</a>（2026年12月15日確認）。借り方・返し方・用途は当サイトが整理した一般的な説明で、実際の条件は契約によります。</p>
+<p>必要になる運転資金の額は<a href="/articles/article-unten-shikin-keisan/">運転資金の計算方法</a>で確認できます。</p>
+<hr>
+<h2>コミットメントラインとの違い</h2>
+<p>極度額の範囲で借りる契約には、コミットメントライン（特定融資枠契約）もあります。特定融資枠契約に関する法律第2条では、借主の意思表示によって借入を成立させる権利を得て、その対価として手数料を支払う契約とされています。</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>当座貸越</th>
+<th>コミットメントライン（特定融資枠契約）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>借主の範囲</td>
+<td>法律による一律の限定はなく、金融機関の審査による</td>
+<td>大会社、資本金3億円超の株式会社、純資産10億円超の株式会社、これらの子会社など、法律に定める者</td>
+</tr>
+<tr>
+<td>枠に対する手数料</td>
+<td>契約による</td>
+<td>支払う（利息制限法第3条などの「みなし利息」の規定は適用されない）</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://laws.e-gov.go.jp/law/411AC0100000004">e-Gov法令検索「特定融資枠契約に関する法律」第2条・第3条</a>（2026年12月15日確認）</p>
+<hr>
+<h2>信用保証協会の当座貸越根保証</h2>
+<p>中小企業は、信用保証協会の保証を付けて当座貸越を利用できる場合があります。東京信用保証協会の案内による概要は次のとおりです。</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>当貸1（貸付専用型）</th>
+<th>当貸2（事業者カードローン）</th>
+<th>当貸ホップ（東京の独自制度）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>融資限度額</td>
+<td>100万円以上2億8,000万円以内</td>
+<td>100万円以上2,000万円以内</td>
+<td>100万円以上3,000万円以内</td>
+</tr>
+<tr>
+<td>主な要件</td>
+<td>同一事業3年以上、2期以上の申告（決算）、申込金融機関と6か月以上の与信取引など</td>
+<td>同左</td>
+<td>法人で業歴3年以上、与信取引1年以上、自己資本比率15%以上、売上高1億円以上など</td>
+</tr>
+<tr>
+<td>資金使途</td>
+<td>運転・設備</td>
+<td>運転・設備</td>
+<td>運転・設備</td>
+</tr>
+<tr>
+<td>保証期間</td>
+<td>1年または2年</td>
+<td>1年または2年</td>
+<td>2年以内</td>
+</tr>
+<tr>
+<td>担保</td>
+<td>原則として5,000万円以内は無担保</td>
+<td>原則として5,000万円以内は無担保</td>
+<td>不要</td>
+</tr>
+</tbody>
+</table>
+<p>出典：<a href="https://www.cgc-tokyo.or.jp/institution/needs.files/cgc_touzakashikoshi_2023-4.pdf">東京信用保証協会「当座貸越根保証制度について」（PDF）</a>（2026年12月15日確認）</p>
+<p>当貸1と当貸2は全国統一の制度です。法人は、直前の決算について信用保証協会によるスコアリングが基準以上であることも要件です。金融機関によって取扱いの有無が異なるため、東京信用保証協会は事前に取引金融機関へ確認するよう案内しています。協会の仕組みは<a href="/articles/article-shinyou-hoshou-kyoukai/">信用保証協会とは</a>をご覧ください。</p>
+<hr>
+<h2>利用するときの確認事項</h2>
+<ul>
+<li><strong>契約の期間と更新</strong>：更新の時期に業績などの審査があり、条件が見直される場合があります。更新されない場合の返済方法も確認してください。</li>
+<li><strong>極度額の見直し</strong>：減額や利用停止の条件が契約書に書かれています。</li>
+<li><strong>常に上限まで使う状態</strong>：一時的な不足への備えとしての余力がなくなります。<a href="/articles/article-shikin-short-taisaku/">資金繰り表</a>で、返済できる月があるかを確認してください。</li>
+</ul>
+<p>業歴が短いなどの理由で枠を設定できない場合は、保証付きの証書貸付や、売掛金を売却するファクタリングも選択肢になります。費用と期間の違いは<a href="/articles/article-factoring-vs-ginkou/">ファクタリングと銀行融資の違い</a>で比較しています。</p>
+<hr>
+<h2>よくある質問</h2>
+<p><strong>Q: 当座貸越は当座預金がないと利用できませんか？</strong>
+A: 日本銀行の用語解説では、当座預金取引先に対する取引とされています。一方、信用保証協会の「当貸1（貸付専用型）」のように、貸付専用の口座で借入を行う形の商品もあります。必要な口座は金融機関にご確認ください。</p>
+<p><strong>Q: 当座貸越の金利はほかの融資より高いですか？</strong>
+A: 2026年10月末の国内銀行の平均では、当座貸越が年2.247%、短期貸出が年1.666%、長期貸出が年1.512%です。借りる期間が短ければ利息の総額は少なくなるため、金利だけでなく借りる日数も含めて比べてください。</p>
+<p><strong>Q: 極度額の全額に利息がかかりますか？</strong>
+A: 利息は、実際に借りている残高に対して計算するのが基本です。枠の設定に手数料がかかるかどうかは契約によります。</p>
+<p><strong>Q: 決算書ではどこに表示されますか？</strong>
+A: 決算日に借りている残高は、一般に短期借入金として負債に計上します。具体的な処理は税理士にご確認ください。</p>
+<hr>
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.boj.or.jp/statistics/outline/exp/exyaku.htm">日本銀行「貸出約定平均金利の推移」の解説（当座貸越の定義）</a></li>
+<li><a href="https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf">日本銀行「貸出約定平均金利の推移（2026年10月）」（PDF・2026年12月2日公表）</a></li>
+<li><a href="https://www.boj.or.jp/statistics/outline/exp/exyo.htm">日本銀行「預金・現金・貸出金、預金者別預金、貸出先別貸出金」の解説</a></li>
+<li><a href="https://www.cgc-tokyo.or.jp/institution/needs.files/cgc_touzakashikoshi_2023-4.pdf">東京信用保証協会「当座貸越根保証制度について」（PDF）</a></li>
+<li><a href="https://laws.e-gov.go.jp/law/411AC0100000004">e-Gov法令検索「特定融資枠契約に関する法律」第2条・第3条</a></li>
+</ul>
+<p>2026年12月15日確認。</p>
+<hr>
+<h2>関連記事</h2>
+<ul>
+<li><a href="/articles/article-unten-shikin-keisan/">運転資金の計算方法</a></li>
+<li><a href="/articles/article-proper-yushi/">プロパー融資とは</a></li>
+<li><a href="/articles/article-shinyou-hoshou-kyoukai/">信用保証協会とは</a></li>
+<li><a href="/articles/article-kariire-risoku-keisan/">借入の利息の計算方法</a></li>
+<li><a href="/articles/article-kariire-gendogaku/">会社の借入限度額はいくらか｜月商倍率の実データ</a></li>
+<li><a href="/articles/article-tanki-choki-kariirekin/">短期借入金と長期借入金の違い</a></li>
+<li><a href="/articles/article-shouyo-shikin/">賞与資金はいくら必要か</a></li>
+</ul>
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-gray-50","children":[["$","$L2",null,{}],["$","header",null,{"className":"page-head","children":["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-4 pb-9 sm:pb-11","children":[["$","nav",null,{"className":"crumbs mb-7","children":[["$","$L3",null,{"href":"/","children":"ホーム"}]," > ",["$","$L3",null,{"href":"/articles","children":"コラム"}],[" > ",["$","$L3",null,{"href":"/topics/kojin","children":"個人事業主・フリーランス"}]]," > ",["$","span",null,{"className":"text-gray-600","children":["当座貸越とは｜仕組みと金利の平均・手形貸付や証書貸付との違い","..."]}]]}],["$","p",null,{"className":"page-label mb-3","children":"個人事業主・フリーランス"}],["$","h1",null,{"className":"text-[23px] sm:text-[30px] font-bold text-ink leading-[1.5] tracking-[0.01em] mb-5","children":"当座貸越とは｜仕組みと金利の平均・手形貸付や証書貸付との違い・保証制度の要件"}],["$","div",null,{"className":"flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-gray-500","children":[["$","span",null,{"className":"num","children":["更新日: ","2026年12月15日"]}],["$","span",null,{"className":"bg-white border border-line text-ink/80 text-xs font-medium px-2.5 py-0.5 rounded-sm","children":"当座貸越, 当座貸越 とは, 当座貸越 金利"}]]}],false]}]}],["$","main",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 pb-10","children":[["$","article",null,{"children":[false,null,["$","div",null,{"className":"prose prose-gray max-w-none prose-headings:text-gray-900 prose-headings:font-bold prose-h2:text-xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:pb-2 prose-h2:border-b prose-h2:border-gray-200 prose-h3:text-lg prose-h3:mt-8 prose-h3:mb-3 prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-4 prose-a:text-blue-600 prose-a:no-underline hover:prose-a:underline prose-strong:text-gray-900 prose-ul:my-4 prose-li:text-gray-700 prose-table:border-collapse prose-th:bg-gray-100 prose-th:p-3 prose-td:p-3 prose-td:border prose-td:border-gray-200 prose-blockquote:border-l-4 prose-blockquote:border-blue-400 prose-blockquote:bg-blue-50 prose-blockquote:p-4 prose-blockquote:rounded-r-lg prose-hr:my-8","dangerouslySetInnerHTML":{"__html":"$4"}}]]}],false,"$L5","$L6",false,false,"$L7","$L8"]}],"$L9","$La","$Lb","$Lc"]}],["$Ld"],"$Le"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"m_PRLB1AgY-nKQv2n02qM"}
+5:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-5","children":"おすすめファクタリング会社"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L3","three-s",{"href":"/companies/three-s","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"スリーエス"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","2%〜19%"," ／ ","最短2時間（公式LP）／最短即日（公式Q&A）"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L3","sokuderu",{"href":"/companies/sokuderu","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"ソクデル"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","5%〜（上限は要問い合わせ）"," ／ ","最短60分（公式トップ）／最短即日（ご利用までの流れ）"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}],["$","$L3","jps",{"href":"/companies/jps","className":"bg-white border border-gray-200 rounded-lg p-4 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","div",null,{"className":"flex items-center justify-between mb-2","children":["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition","children":"JPS"}]}],["$","p",null,{"className":"text-xs text-gray-500 mb-2","children":["手数料 ","5%〜10%"," ／ ","最短60分"]}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"詳細を見る →"}]]}]]}]]}]
+6:["$","div",null,{"className":"mt-12 bg-[#1B3A5C] rounded-md p-8 text-white text-center","children":[["$","h2",null,{"className":"text-xl font-bold mb-3","children":"条件に合うファクタリング会社を診断できます"}],["$","p",null,{"className":"text-blue-200 mb-6 text-sm","children":"いくつかの質問に回答すると、条件に合うファクタリング会社を表示します"}],["$","$L3",null,{"href":"/#diagnosis","className":"inline-block bg-cta text-white px-8 py-3 rounded-md font-bold text-sm hover:bg-cta-hover transition","children":"無料診断を始める →"}]]}]
+7:["$","section",null,{"className":"mt-12","children":[["$","h2",null,{"className":"section-title section-title-sm mb-4","children":"関連記事"}],["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-4","children":[["$","$L3","article-kojin-shikin-chotatsu",{"href":"/articles/article-kojin-shikin-chotatsu","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"個人事業主 資金調達, 個人事業主 融資"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"個人事業主の資金調達と融資｜公庫・制度融資・共済・補助金・売掛金を書類で比べる"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-sogyo-yushi",{"href":"/articles/article-sogyo-yushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"創業融資, 開業資金, 制度融資"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"創業融資と開業資金｜日本公庫・自治体の制度融資の条件と必要額の見積もり方"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-sogyo-shikin-chotatsu",{"href":"/articles/article-sogyo-shikin-chotatsu","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"創業 資金調達, 創業期 資金調達, 創業 出資 借入 違い, 会社設立 資本金 資金調達"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"創業の資金調達｜法人の借入と出資の違い、持株比率と資本金の決め方"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-kariire-risoku-keisan",{"href":"/articles/article-kariire-risoku-keisan","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"借入 利息 計算, 借入金 利息 計算方法, 融資 利息 計算"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"借入の利息の計算方法｜日割り計算・元金均等と元利均等の違いと利息制限法の上限を試算で確認"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-proper-yushi",{"href":"/articles/article-proper-yushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":[["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"プロパー融資, プロパー融資 とは, プロパー融資 保証協会 違い"}],["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"プロパー融資とは｜保証付き融資との違い・向いている会社と審査で見られる点"}],["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]]}],["$","$L3","article-unten-shikin-yushi",{"href":"/articles/article-unten-shikin-yushi","className":"bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-[#1B3A5C]/30 transition group","children":["$Lf","$L10","$L11"]}]]}]]}]
+8:["$","div",null,{"className":"mt-8 text-center space-x-6","children":[["$","$L3",null,{"href":"/topics/kojin","className":"text-[#1B3A5C] hover:underline text-sm font-medium transition","children":["個人事業主・フリーランス","の記事一覧を見る →"]}],["$","$L3",null,{"href":"/articles","className":"text-gray-500 hover:text-gray-700 text-sm transition","children":"← コラム一覧に戻る"}]]}]
+9:["$","footer",null,{"className":"bg-ink text-white py-12 mt-16 border-t border-white/10","children":["$","div",null,{"className":"container mx-auto px-4 max-w-6xl","children":[["$","div",null,{"className":"grid md:grid-cols-4 gap-8 mb-8","children":[["$","div",null,{"children":[["$","div",null,{"className":"flex items-center gap-2.5 mb-4","children":[["$","img",null,{"src":"/images/logo-88.webp","alt":"ファクタリング比較ナビ ロゴ","className":"w-11 h-11","width":"44","height":"44"}],["$","span",null,{"className":"text-lg font-bold text-white","children":"ファクタリング比較ナビ"}]]}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed","children":"法人・個人事業主向けのファクタリング会社を、手数料・審査・入金スピードの観点から比較する情報サイトです。各社の公式サイトで公開されている情報をもとに掲載しています。"}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"サイトマップ"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L3",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"ランキング"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#comparison","className":"text-blue-100/80 hover:text-white transition","children":"比較表"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#diagnosis","className":"text-blue-100/80 hover:text-white transition","children":"診断ツール"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/fees","className":"text-blue-100/80 hover:text-white transition","children":"手数料比較"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles","className":"text-blue-100/80 hover:text-white transition","children":"コラム"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/kiso","className":"text-blue-100/80 hover:text-white transition","children":"基礎知識・審査・法律"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/hikaku","className":"text-blue-100/80 hover:text-white transition","children":"比較・おすすめ"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/gyoushu","className":"text-blue-100/80 hover:text-white transition","children":"業種別ファクタリング"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/topics/kojin","className":"text-blue-100/80 hover:text-white transition","children":"個人事業主・フリーランス"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/guide/trouble/","className":"text-blue-100/80 hover:text-white transition","children":"トラブル・法務ガイド"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#faq","className":"text-blue-100/80 hover:text-white transition","children":"よくある質問"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/about/","className":"text-blue-100/80 hover:text-white transition","children":"運営者情報"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"人気コラム"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-toha","className":"text-blue-100/80 hover:text-white transition","children":"ファクタリングとは？"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-merit-demerit","className":"text-blue-100/80 hover:text-white transition","children":"メリット・デメリット"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/fees/","className":"text-blue-100/80 hover:text-white transition","children":"手数料の相場・比較"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/#ranking","className":"text-blue-100/80 hover:text-white transition","children":"おすすめ15選"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-sokujitsu","className":"text-blue-100/80 hover:text-white transition","children":"即日対応15選"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/articles/article-factoring-kuchikomi","className":"text-blue-100/80 hover:text-white transition","children":"口コミ・評判"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"font-bold text-white mb-4","children":"お問い合わせ"}],["$","p",null,{"className":"text-blue-100/80 text-sm leading-relaxed mb-4","children":"掲載内容に関するご質問・ご指摘は、こちらからお問い合わせください。"}],["$","$L3",null,{"href":"/#contact","className":"inline-block border border-white/40 text-white px-6 py-2.5 rounded-md font-bold text-sm hover:bg-white/10 transition","children":"お問い合わせ"}]]}]]}],["$","div",null,{"className":"border-t border-white/15 pt-6 pb-2","children":["$","div",null,{"className":"flex flex-wrap justify-center gap-4 text-sm","children":[["$","$L3",null,{"href":"/terms/","className":"text-blue-100/80 hover:text-white transition","children":"利用規約"}],"$L12","$L13","$L14","$L15"]}]}],"$L16"]}]}]
+a:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://corp-factoring.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"コラム\",\"item\":\"https://corp-factoring.com/articles/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"個人事業主・フリーランス\",\"item\":\"https://corp-factoring.com/topics/kojin/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"当座貸越とは｜仕組みと金利の平均・手形貸付や証書貸付との違い・保証制度の要件\",\"item\":\"https://corp-factoring.com/articles/article-touza-kashikoshi/\"}]}"}}]
+b:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"当座貸越とは｜仕組みと金利の平均・手形貸付や証書貸付との違い・保証制度の要件\",\"description\":\"当座貸越とは｜仕組みと金利の平均・手形貸付や証書貸付との違い・保証制度の要件について、公式情報や公的資料をもとに解説しています。\",\"datePublished\":\"2026-12-15\",\"dateModified\":\"2026-12-15\",\"author\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"url\":\"https://corp-factoring.com/about\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"ファクタリング比較ナビ\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://corp-factoring.com/images/logo.png\"}},\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://corp-factoring.com/articles/article-touza-kashikoshi\"}}"}}]
+c:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"当座貸越は当座預金がないと利用できませんか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"日本銀行の用語解説では、当座預金取引先に対する取引とされています。一方、信用保証協会の「当貸1（貸付専用型）」のように、貸付専用の口座で借入を行う形の商品もあります。必要な口座は金融機関にご確認ください。\"}},{\"@type\":\"Question\",\"name\":\"当座貸越の金利はほかの融資より高いですか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"2026年10月末の国内銀行の平均では、当座貸越が年2.247%、短期貸出が年1.666%、長期貸出が年1.512%です。借りる期間が短ければ利息の総額は少なくなるため、金利だけでなく借りる日数も含めて比べてください。\"}},{\"@type\":\"Question\",\"name\":\"極度額の全額に利息がかかりますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"利息は、実際に借りている残高に対して計算するのが基本です。枠の設定に手数料がかかるかどうかは契約によります。\"}},{\"@type\":\"Question\",\"name\":\"決算書ではどこに表示されますか？\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"決算日に借りている残高は、一般に短期借入金として負債に計上します。具体的な処理は税理士にご確認ください。\"}}]}"}}]
+d:["$","script","script-0",{"src":"/_next/static/chunks/16pabsu137r7v.js","async":true}]
+e:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+f:["$","span",null,{"className":"inline-block bg-[#1B3A5C]/10 text-[#1B3A5C] text-xs font-medium px-2.5 py-1 rounded-sm mb-3","children":"運転資金 融資, 運転資金 借入, 増加運転資金"}]
+10:["$","h3",null,{"className":"text-sm font-bold text-gray-900 group-hover:text-[#1B3A5C] transition leading-snug mb-2","children":"運転資金の融資｜公庫・保証付き融資の限度額と返済期間、必要額の決め方"}]
+11:["$","span",null,{"className":"text-xs text-[#1B3A5C] font-medium group-hover:underline","children":"記事を読む →"}]
+12:["$","span",null,{"className":"text-white/30","children":"|"}]
+13:["$","$L3",null,{"href":"/privacy/","className":"text-blue-100/80 hover:text-white transition","children":"プライバシーポリシー"}]
+14:["$","span",null,{"className":"text-white/30","children":"|"}]
+15:["$","$L3",null,{"href":"/content-policy/","className":"text-blue-100/80 hover:text-white transition","children":"記事の制作ポリシー"}]
+16:["$","div",null,{"className":"border-t border-white/15 pt-6 text-center","children":["$","p",null,{"className":"text-blue-100/80 text-sm","children":"© 2026 ファクタリング比較ナビ. All rights reserved."}]}]
+19:null
